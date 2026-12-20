@@ -18712,6 +18712,7 @@ defined_text = {
 }
 defined_text = {
 	name = KBticket
+	text = { trigger = { check_variable = { kb_stake = 200 } } localization_key = YEF_KB_max }
 	text = { trigger = { check_variable = { kb_stake = 40 } } localization_key = YEF_KB_two }
 	text = { trigger = { check_variable = { kb_stake = 80 } } localization_key = YEF_KB_four }
 	text = {
@@ -18724,7 +18725,6 @@ defined_text = {
 }
 defined_text = {
 	name = KBpayout
-	text = { trigger = { has_country_flag = kb_practice } localization_key = YEF_KB_simulated }
 	text = {
 		trigger = {
 			check_variable = { kb_mode = 0 }
@@ -20431,4 +20431,670 @@ defined_text = {
 	text = { trigger = { check_variable = { kb_laureate = 226 } } localization_key = kb_name_226 }
 	text = { trigger = { check_variable = { kb_laureate = 227 } } localization_key = kb_name_227 }
 	text = { trigger = { check_variable = { kb_laureate = 228 } } localization_key = kb_name_228 }
+}
+
+defined_text = {
+	name = YEFKbRunner1
+	text = { trigger = { NOT = { has_country_flag = kb_running } } localization_key = "GFX_kb_idle0" }
+	text = { trigger = { check_variable = { kb_rank1 = 1 } check_variable = { kb_style1 = 1 } } localization_key = "GFX_kb1_1_1" }
+	text = { trigger = { check_variable = { kb_rank1 = 1 } check_variable = { kb_style1 = 2 } } localization_key = "GFX_kb1_1_2" }
+	text = { trigger = { check_variable = { kb_rank1 = 1 } check_variable = { kb_style1 = 3 } } localization_key = "GFX_kb1_1_3" }
+	text = { trigger = { check_variable = { kb_rank1 = 1 } check_variable = { kb_style1 = 4 } } localization_key = "GFX_kb1_1_4" }
+	text = { trigger = { check_variable = { kb_rank1 = 2 } check_variable = { kb_style1 = 1 } } localization_key = "GFX_kb1_2_1" }
+	text = { trigger = { check_variable = { kb_rank1 = 2 } check_variable = { kb_style1 = 2 } } localization_key = "GFX_kb1_2_2" }
+	text = { trigger = { check_variable = { kb_rank1 = 2 } check_variable = { kb_style1 = 3 } } localization_key = "GFX_kb1_2_3" }
+	text = { trigger = { check_variable = { kb_rank1 = 2 } check_variable = { kb_style1 = 4 } } localization_key = "GFX_kb1_2_4" }
+	text = { trigger = { check_variable = { kb_rank1 = 3 } check_variable = { kb_style1 = 1 } } localization_key = "GFX_kb1_3_1" }
+	text = { trigger = { check_variable = { kb_rank1 = 3 } check_variable = { kb_style1 = 2 } } localization_key = "GFX_kb1_3_2" }
+	text = { trigger = { check_variable = { kb_rank1 = 3 } check_variable = { kb_style1 = 3 } } localization_key = "GFX_kb1_3_3" }
+	text = { trigger = { check_variable = { kb_rank1 = 3 } check_variable = { kb_style1 = 4 } } localization_key = "GFX_kb1_3_4" }
+	text = { trigger = { check_variable = { kb_rank1 = 4 } check_variable = { kb_style1 = 1 } } localization_key = "GFX_kb1_4_1" }
+	text = { trigger = { check_variable = { kb_rank1 = 4 } check_variable = { kb_style1 = 2 } } localization_key = "GFX_kb1_4_2" }
+	text = { trigger = { check_variable = { kb_rank1 = 4 } check_variable = { kb_style1 = 3 } } localization_key = "GFX_kb1_4_3" }
+	text = { trigger = { check_variable = { kb_rank1 = 4 } check_variable = { kb_style1 = 4 } } localization_key = "GFX_kb1_4_4" }
+	text = { trigger = { check_variable = { kb_rank1 = 5 } check_variable = { kb_style1 = 1 } } localization_key = "GFX_kb1_5_1" }
+	text = { trigger = { check_variable = { kb_rank1 = 5 } check_variable = { kb_style1 = 2 } } localization_key = "GFX_kb1_5_2" }
+	text = { trigger = { check_variable = { kb_rank1 = 5 } check_variable = { kb_style1 = 3 } } localization_key = "GFX_kb1_5_3" }
+	text = { trigger = { check_variable = { kb_rank1 = 5 } check_variable = { kb_style1 = 4 } } localization_key = "GFX_kb1_5_4" }
+	text = { trigger = { check_variable = { kb_rank1 = 6 } check_variable = { kb_style1 = 1 } } localization_key = "GFX_kb1_6_1" }
+	text = { trigger = { check_variable = { kb_rank1 = 6 } check_variable = { kb_style1 = 2 } } localization_key = "GFX_kb1_6_2" }
+	text = { trigger = { check_variable = { kb_rank1 = 6 } check_variable = { kb_style1 = 3 } } localization_key = "GFX_kb1_6_3" }
+	text = { trigger = { check_variable = { kb_rank1 = 6 } check_variable = { kb_style1 = 4 } } localization_key = "GFX_kb1_6_4" }
+	text = { localization_key = "GFX_kb_idle0" }
+}
+
+defined_text = {
+	name = YEFKbRunner2
+	text = { trigger = { NOT = { has_country_flag = kb_running } } localization_key = "GFX_kb_idle1" }
+	text = { trigger = { check_variable = { kb_rank2 = 1 } check_variable = { kb_style2 = 1 } } localization_key = "GFX_kb2_1_1" }
+	text = { trigger = { check_variable = { kb_rank2 = 1 } check_variable = { kb_style2 = 2 } } localization_key = "GFX_kb2_1_2" }
+	text = { trigger = { check_variable = { kb_rank2 = 1 } check_variable = { kb_style2 = 3 } } localization_key = "GFX_kb2_1_3" }
+	text = { trigger = { check_variable = { kb_rank2 = 1 } check_variable = { kb_style2 = 4 } } localization_key = "GFX_kb2_1_4" }
+	text = { trigger = { check_variable = { kb_rank2 = 2 } check_variable = { kb_style2 = 1 } } localization_key = "GFX_kb2_2_1" }
+	text = { trigger = { check_variable = { kb_rank2 = 2 } check_variable = { kb_style2 = 2 } } localization_key = "GFX_kb2_2_2" }
+	text = { trigger = { check_variable = { kb_rank2 = 2 } check_variable = { kb_style2 = 3 } } localization_key = "GFX_kb2_2_3" }
+	text = { trigger = { check_variable = { kb_rank2 = 2 } check_variable = { kb_style2 = 4 } } localization_key = "GFX_kb2_2_4" }
+	text = { trigger = { check_variable = { kb_rank2 = 3 } check_variable = { kb_style2 = 1 } } localization_key = "GFX_kb2_3_1" }
+	text = { trigger = { check_variable = { kb_rank2 = 3 } check_variable = { kb_style2 = 2 } } localization_key = "GFX_kb2_3_2" }
+	text = { trigger = { check_variable = { kb_rank2 = 3 } check_variable = { kb_style2 = 3 } } localization_key = "GFX_kb2_3_3" }
+	text = { trigger = { check_variable = { kb_rank2 = 3 } check_variable = { kb_style2 = 4 } } localization_key = "GFX_kb2_3_4" }
+	text = { trigger = { check_variable = { kb_rank2 = 4 } check_variable = { kb_style2 = 1 } } localization_key = "GFX_kb2_4_1" }
+	text = { trigger = { check_variable = { kb_rank2 = 4 } check_variable = { kb_style2 = 2 } } localization_key = "GFX_kb2_4_2" }
+	text = { trigger = { check_variable = { kb_rank2 = 4 } check_variable = { kb_style2 = 3 } } localization_key = "GFX_kb2_4_3" }
+	text = { trigger = { check_variable = { kb_rank2 = 4 } check_variable = { kb_style2 = 4 } } localization_key = "GFX_kb2_4_4" }
+	text = { trigger = { check_variable = { kb_rank2 = 5 } check_variable = { kb_style2 = 1 } } localization_key = "GFX_kb2_5_1" }
+	text = { trigger = { check_variable = { kb_rank2 = 5 } check_variable = { kb_style2 = 2 } } localization_key = "GFX_kb2_5_2" }
+	text = { trigger = { check_variable = { kb_rank2 = 5 } check_variable = { kb_style2 = 3 } } localization_key = "GFX_kb2_5_3" }
+	text = { trigger = { check_variable = { kb_rank2 = 5 } check_variable = { kb_style2 = 4 } } localization_key = "GFX_kb2_5_4" }
+	text = { trigger = { check_variable = { kb_rank2 = 6 } check_variable = { kb_style2 = 1 } } localization_key = "GFX_kb2_6_1" }
+	text = { trigger = { check_variable = { kb_rank2 = 6 } check_variable = { kb_style2 = 2 } } localization_key = "GFX_kb2_6_2" }
+	text = { trigger = { check_variable = { kb_rank2 = 6 } check_variable = { kb_style2 = 3 } } localization_key = "GFX_kb2_6_3" }
+	text = { trigger = { check_variable = { kb_rank2 = 6 } check_variable = { kb_style2 = 4 } } localization_key = "GFX_kb2_6_4" }
+	text = { localization_key = "GFX_kb_idle1" }
+}
+
+defined_text = {
+	name = YEFKbRunner3
+	text = { trigger = { NOT = { has_country_flag = kb_running } } localization_key = "GFX_kb_idle2" }
+	text = { trigger = { check_variable = { kb_rank3 = 1 } check_variable = { kb_style3 = 1 } } localization_key = "GFX_kb3_1_1" }
+	text = { trigger = { check_variable = { kb_rank3 = 1 } check_variable = { kb_style3 = 2 } } localization_key = "GFX_kb3_1_2" }
+	text = { trigger = { check_variable = { kb_rank3 = 1 } check_variable = { kb_style3 = 3 } } localization_key = "GFX_kb3_1_3" }
+	text = { trigger = { check_variable = { kb_rank3 = 1 } check_variable = { kb_style3 = 4 } } localization_key = "GFX_kb3_1_4" }
+	text = { trigger = { check_variable = { kb_rank3 = 2 } check_variable = { kb_style3 = 1 } } localization_key = "GFX_kb3_2_1" }
+	text = { trigger = { check_variable = { kb_rank3 = 2 } check_variable = { kb_style3 = 2 } } localization_key = "GFX_kb3_2_2" }
+	text = { trigger = { check_variable = { kb_rank3 = 2 } check_variable = { kb_style3 = 3 } } localization_key = "GFX_kb3_2_3" }
+	text = { trigger = { check_variable = { kb_rank3 = 2 } check_variable = { kb_style3 = 4 } } localization_key = "GFX_kb3_2_4" }
+	text = { trigger = { check_variable = { kb_rank3 = 3 } check_variable = { kb_style3 = 1 } } localization_key = "GFX_kb3_3_1" }
+	text = { trigger = { check_variable = { kb_rank3 = 3 } check_variable = { kb_style3 = 2 } } localization_key = "GFX_kb3_3_2" }
+	text = { trigger = { check_variable = { kb_rank3 = 3 } check_variable = { kb_style3 = 3 } } localization_key = "GFX_kb3_3_3" }
+	text = { trigger = { check_variable = { kb_rank3 = 3 } check_variable = { kb_style3 = 4 } } localization_key = "GFX_kb3_3_4" }
+	text = { trigger = { check_variable = { kb_rank3 = 4 } check_variable = { kb_style3 = 1 } } localization_key = "GFX_kb3_4_1" }
+	text = { trigger = { check_variable = { kb_rank3 = 4 } check_variable = { kb_style3 = 2 } } localization_key = "GFX_kb3_4_2" }
+	text = { trigger = { check_variable = { kb_rank3 = 4 } check_variable = { kb_style3 = 3 } } localization_key = "GFX_kb3_4_3" }
+	text = { trigger = { check_variable = { kb_rank3 = 4 } check_variable = { kb_style3 = 4 } } localization_key = "GFX_kb3_4_4" }
+	text = { trigger = { check_variable = { kb_rank3 = 5 } check_variable = { kb_style3 = 1 } } localization_key = "GFX_kb3_5_1" }
+	text = { trigger = { check_variable = { kb_rank3 = 5 } check_variable = { kb_style3 = 2 } } localization_key = "GFX_kb3_5_2" }
+	text = { trigger = { check_variable = { kb_rank3 = 5 } check_variable = { kb_style3 = 3 } } localization_key = "GFX_kb3_5_3" }
+	text = { trigger = { check_variable = { kb_rank3 = 5 } check_variable = { kb_style3 = 4 } } localization_key = "GFX_kb3_5_4" }
+	text = { trigger = { check_variable = { kb_rank3 = 6 } check_variable = { kb_style3 = 1 } } localization_key = "GFX_kb3_6_1" }
+	text = { trigger = { check_variable = { kb_rank3 = 6 } check_variable = { kb_style3 = 2 } } localization_key = "GFX_kb3_6_2" }
+	text = { trigger = { check_variable = { kb_rank3 = 6 } check_variable = { kb_style3 = 3 } } localization_key = "GFX_kb3_6_3" }
+	text = { trigger = { check_variable = { kb_rank3 = 6 } check_variable = { kb_style3 = 4 } } localization_key = "GFX_kb3_6_4" }
+	text = { localization_key = "GFX_kb_idle2" }
+}
+
+defined_text = {
+	name = YEFKbRunner4
+	text = { trigger = { NOT = { has_country_flag = kb_running } } localization_key = "GFX_kb_idle3" }
+	text = { trigger = { check_variable = { kb_rank4 = 1 } check_variable = { kb_style4 = 1 } } localization_key = "GFX_kb4_1_1" }
+	text = { trigger = { check_variable = { kb_rank4 = 1 } check_variable = { kb_style4 = 2 } } localization_key = "GFX_kb4_1_2" }
+	text = { trigger = { check_variable = { kb_rank4 = 1 } check_variable = { kb_style4 = 3 } } localization_key = "GFX_kb4_1_3" }
+	text = { trigger = { check_variable = { kb_rank4 = 1 } check_variable = { kb_style4 = 4 } } localization_key = "GFX_kb4_1_4" }
+	text = { trigger = { check_variable = { kb_rank4 = 2 } check_variable = { kb_style4 = 1 } } localization_key = "GFX_kb4_2_1" }
+	text = { trigger = { check_variable = { kb_rank4 = 2 } check_variable = { kb_style4 = 2 } } localization_key = "GFX_kb4_2_2" }
+	text = { trigger = { check_variable = { kb_rank4 = 2 } check_variable = { kb_style4 = 3 } } localization_key = "GFX_kb4_2_3" }
+	text = { trigger = { check_variable = { kb_rank4 = 2 } check_variable = { kb_style4 = 4 } } localization_key = "GFX_kb4_2_4" }
+	text = { trigger = { check_variable = { kb_rank4 = 3 } check_variable = { kb_style4 = 1 } } localization_key = "GFX_kb4_3_1" }
+	text = { trigger = { check_variable = { kb_rank4 = 3 } check_variable = { kb_style4 = 2 } } localization_key = "GFX_kb4_3_2" }
+	text = { trigger = { check_variable = { kb_rank4 = 3 } check_variable = { kb_style4 = 3 } } localization_key = "GFX_kb4_3_3" }
+	text = { trigger = { check_variable = { kb_rank4 = 3 } check_variable = { kb_style4 = 4 } } localization_key = "GFX_kb4_3_4" }
+	text = { trigger = { check_variable = { kb_rank4 = 4 } check_variable = { kb_style4 = 1 } } localization_key = "GFX_kb4_4_1" }
+	text = { trigger = { check_variable = { kb_rank4 = 4 } check_variable = { kb_style4 = 2 } } localization_key = "GFX_kb4_4_2" }
+	text = { trigger = { check_variable = { kb_rank4 = 4 } check_variable = { kb_style4 = 3 } } localization_key = "GFX_kb4_4_3" }
+	text = { trigger = { check_variable = { kb_rank4 = 4 } check_variable = { kb_style4 = 4 } } localization_key = "GFX_kb4_4_4" }
+	text = { trigger = { check_variable = { kb_rank4 = 5 } check_variable = { kb_style4 = 1 } } localization_key = "GFX_kb4_5_1" }
+	text = { trigger = { check_variable = { kb_rank4 = 5 } check_variable = { kb_style4 = 2 } } localization_key = "GFX_kb4_5_2" }
+	text = { trigger = { check_variable = { kb_rank4 = 5 } check_variable = { kb_style4 = 3 } } localization_key = "GFX_kb4_5_3" }
+	text = { trigger = { check_variable = { kb_rank4 = 5 } check_variable = { kb_style4 = 4 } } localization_key = "GFX_kb4_5_4" }
+	text = { trigger = { check_variable = { kb_rank4 = 6 } check_variable = { kb_style4 = 1 } } localization_key = "GFX_kb4_6_1" }
+	text = { trigger = { check_variable = { kb_rank4 = 6 } check_variable = { kb_style4 = 2 } } localization_key = "GFX_kb4_6_2" }
+	text = { trigger = { check_variable = { kb_rank4 = 6 } check_variable = { kb_style4 = 3 } } localization_key = "GFX_kb4_6_3" }
+	text = { trigger = { check_variable = { kb_rank4 = 6 } check_variable = { kb_style4 = 4 } } localization_key = "GFX_kb4_6_4" }
+	text = { localization_key = "GFX_kb_idle3" }
+}
+
+defined_text = {
+	name = YEFKbRunner5
+	text = { trigger = { NOT = { has_country_flag = kb_running } } localization_key = "GFX_kb_idle4" }
+	text = { trigger = { check_variable = { kb_rank5 = 1 } check_variable = { kb_style5 = 1 } } localization_key = "GFX_kb5_1_1" }
+	text = { trigger = { check_variable = { kb_rank5 = 1 } check_variable = { kb_style5 = 2 } } localization_key = "GFX_kb5_1_2" }
+	text = { trigger = { check_variable = { kb_rank5 = 1 } check_variable = { kb_style5 = 3 } } localization_key = "GFX_kb5_1_3" }
+	text = { trigger = { check_variable = { kb_rank5 = 1 } check_variable = { kb_style5 = 4 } } localization_key = "GFX_kb5_1_4" }
+	text = { trigger = { check_variable = { kb_rank5 = 2 } check_variable = { kb_style5 = 1 } } localization_key = "GFX_kb5_2_1" }
+	text = { trigger = { check_variable = { kb_rank5 = 2 } check_variable = { kb_style5 = 2 } } localization_key = "GFX_kb5_2_2" }
+	text = { trigger = { check_variable = { kb_rank5 = 2 } check_variable = { kb_style5 = 3 } } localization_key = "GFX_kb5_2_3" }
+	text = { trigger = { check_variable = { kb_rank5 = 2 } check_variable = { kb_style5 = 4 } } localization_key = "GFX_kb5_2_4" }
+	text = { trigger = { check_variable = { kb_rank5 = 3 } check_variable = { kb_style5 = 1 } } localization_key = "GFX_kb5_3_1" }
+	text = { trigger = { check_variable = { kb_rank5 = 3 } check_variable = { kb_style5 = 2 } } localization_key = "GFX_kb5_3_2" }
+	text = { trigger = { check_variable = { kb_rank5 = 3 } check_variable = { kb_style5 = 3 } } localization_key = "GFX_kb5_3_3" }
+	text = { trigger = { check_variable = { kb_rank5 = 3 } check_variable = { kb_style5 = 4 } } localization_key = "GFX_kb5_3_4" }
+	text = { trigger = { check_variable = { kb_rank5 = 4 } check_variable = { kb_style5 = 1 } } localization_key = "GFX_kb5_4_1" }
+	text = { trigger = { check_variable = { kb_rank5 = 4 } check_variable = { kb_style5 = 2 } } localization_key = "GFX_kb5_4_2" }
+	text = { trigger = { check_variable = { kb_rank5 = 4 } check_variable = { kb_style5 = 3 } } localization_key = "GFX_kb5_4_3" }
+	text = { trigger = { check_variable = { kb_rank5 = 4 } check_variable = { kb_style5 = 4 } } localization_key = "GFX_kb5_4_4" }
+	text = { trigger = { check_variable = { kb_rank5 = 5 } check_variable = { kb_style5 = 1 } } localization_key = "GFX_kb5_5_1" }
+	text = { trigger = { check_variable = { kb_rank5 = 5 } check_variable = { kb_style5 = 2 } } localization_key = "GFX_kb5_5_2" }
+	text = { trigger = { check_variable = { kb_rank5 = 5 } check_variable = { kb_style5 = 3 } } localization_key = "GFX_kb5_5_3" }
+	text = { trigger = { check_variable = { kb_rank5 = 5 } check_variable = { kb_style5 = 4 } } localization_key = "GFX_kb5_5_4" }
+	text = { trigger = { check_variable = { kb_rank5 = 6 } check_variable = { kb_style5 = 1 } } localization_key = "GFX_kb5_6_1" }
+	text = { trigger = { check_variable = { kb_rank5 = 6 } check_variable = { kb_style5 = 2 } } localization_key = "GFX_kb5_6_2" }
+	text = { trigger = { check_variable = { kb_rank5 = 6 } check_variable = { kb_style5 = 3 } } localization_key = "GFX_kb5_6_3" }
+	text = { trigger = { check_variable = { kb_rank5 = 6 } check_variable = { kb_style5 = 4 } } localization_key = "GFX_kb5_6_4" }
+	text = { localization_key = "GFX_kb_idle4" }
+}
+
+defined_text = {
+	name = YEFKbRunner6
+	text = { trigger = { NOT = { has_country_flag = kb_running } } localization_key = "GFX_kb_idle5" }
+	text = { trigger = { check_variable = { kb_rank6 = 1 } check_variable = { kb_style6 = 1 } } localization_key = "GFX_kb6_1_1" }
+	text = { trigger = { check_variable = { kb_rank6 = 1 } check_variable = { kb_style6 = 2 } } localization_key = "GFX_kb6_1_2" }
+	text = { trigger = { check_variable = { kb_rank6 = 1 } check_variable = { kb_style6 = 3 } } localization_key = "GFX_kb6_1_3" }
+	text = { trigger = { check_variable = { kb_rank6 = 1 } check_variable = { kb_style6 = 4 } } localization_key = "GFX_kb6_1_4" }
+	text = { trigger = { check_variable = { kb_rank6 = 2 } check_variable = { kb_style6 = 1 } } localization_key = "GFX_kb6_2_1" }
+	text = { trigger = { check_variable = { kb_rank6 = 2 } check_variable = { kb_style6 = 2 } } localization_key = "GFX_kb6_2_2" }
+	text = { trigger = { check_variable = { kb_rank6 = 2 } check_variable = { kb_style6 = 3 } } localization_key = "GFX_kb6_2_3" }
+	text = { trigger = { check_variable = { kb_rank6 = 2 } check_variable = { kb_style6 = 4 } } localization_key = "GFX_kb6_2_4" }
+	text = { trigger = { check_variable = { kb_rank6 = 3 } check_variable = { kb_style6 = 1 } } localization_key = "GFX_kb6_3_1" }
+	text = { trigger = { check_variable = { kb_rank6 = 3 } check_variable = { kb_style6 = 2 } } localization_key = "GFX_kb6_3_2" }
+	text = { trigger = { check_variable = { kb_rank6 = 3 } check_variable = { kb_style6 = 3 } } localization_key = "GFX_kb6_3_3" }
+	text = { trigger = { check_variable = { kb_rank6 = 3 } check_variable = { kb_style6 = 4 } } localization_key = "GFX_kb6_3_4" }
+	text = { trigger = { check_variable = { kb_rank6 = 4 } check_variable = { kb_style6 = 1 } } localization_key = "GFX_kb6_4_1" }
+	text = { trigger = { check_variable = { kb_rank6 = 4 } check_variable = { kb_style6 = 2 } } localization_key = "GFX_kb6_4_2" }
+	text = { trigger = { check_variable = { kb_rank6 = 4 } check_variable = { kb_style6 = 3 } } localization_key = "GFX_kb6_4_3" }
+	text = { trigger = { check_variable = { kb_rank6 = 4 } check_variable = { kb_style6 = 4 } } localization_key = "GFX_kb6_4_4" }
+	text = { trigger = { check_variable = { kb_rank6 = 5 } check_variable = { kb_style6 = 1 } } localization_key = "GFX_kb6_5_1" }
+	text = { trigger = { check_variable = { kb_rank6 = 5 } check_variable = { kb_style6 = 2 } } localization_key = "GFX_kb6_5_2" }
+	text = { trigger = { check_variable = { kb_rank6 = 5 } check_variable = { kb_style6 = 3 } } localization_key = "GFX_kb6_5_3" }
+	text = { trigger = { check_variable = { kb_rank6 = 5 } check_variable = { kb_style6 = 4 } } localization_key = "GFX_kb6_5_4" }
+	text = { trigger = { check_variable = { kb_rank6 = 6 } check_variable = { kb_style6 = 1 } } localization_key = "GFX_kb6_6_1" }
+	text = { trigger = { check_variable = { kb_rank6 = 6 } check_variable = { kb_style6 = 2 } } localization_key = "GFX_kb6_6_2" }
+	text = { trigger = { check_variable = { kb_rank6 = 6 } check_variable = { kb_style6 = 3 } } localization_key = "GFX_kb6_6_3" }
+	text = { trigger = { check_variable = { kb_rank6 = 6 } check_variable = { kb_style6 = 4 } } localization_key = "GFX_kb6_6_4" }
+	text = { localization_key = "GFX_kb_idle5" }
+}
+
+defined_text = {
+	name = YEFArcTicket
+	text = { trigger = { check_variable = { arc_ticket = 1 } } localization_key = "YEF_ArcHorse_1" }
+	text = { trigger = { check_variable = { arc_ticket = 2 } } localization_key = "YEF_ArcHorse_2" }
+	text = { trigger = { check_variable = { arc_ticket = 3 } } localization_key = "YEF_ArcHorse_3" }
+	text = { trigger = { check_variable = { arc_ticket = 4 } } localization_key = "YEF_ArcHorse_4" }
+	text = { trigger = { check_variable = { arc_ticket = 5 } } localization_key = "YEF_ArcHorse_5" }
+	text = { trigger = { check_variable = { arc_ticket = 6 } } localization_key = "YEF_ArcHorse_6" }
+	text = { trigger = { check_variable = { arc_ticket = 7 } } localization_key = "YEF_ArcHorse_7" }
+	text = { trigger = { check_variable = { arc_ticket = 8 } } localization_key = "YEF_ArcHorse_8" }
+	text = { trigger = { check_variable = { arc_ticket = 9 } } localization_key = "YEF_ArcHorse_9" }
+	text = { trigger = { check_variable = { arc_ticket = 10 } } localization_key = "YEF_ArcHorse_10" }
+	text = { trigger = { check_variable = { arc_ticket = 11 } } localization_key = "YEF_ArcHorse_11" }
+	text = { trigger = { check_variable = { arc_ticket = 12 } } localization_key = "YEF_ArcHorse_12" }
+}
+
+defined_text = {
+	name = YEFArcWinner
+	text = { trigger = { check_variable = { arc_winner = 1 } } localization_key = "YEF_ArcHorse_1" }
+	text = { trigger = { check_variable = { arc_winner = 2 } } localization_key = "YEF_ArcHorse_2" }
+	text = { trigger = { check_variable = { arc_winner = 3 } } localization_key = "YEF_ArcHorse_3" }
+	text = { trigger = { check_variable = { arc_winner = 4 } } localization_key = "YEF_ArcHorse_4" }
+	text = { trigger = { check_variable = { arc_winner = 5 } } localization_key = "YEF_ArcHorse_5" }
+	text = { trigger = { check_variable = { arc_winner = 6 } } localization_key = "YEF_ArcHorse_6" }
+	text = { trigger = { check_variable = { arc_winner = 7 } } localization_key = "YEF_ArcHorse_7" }
+	text = { trigger = { check_variable = { arc_winner = 8 } } localization_key = "YEF_ArcHorse_8" }
+	text = { trigger = { check_variable = { arc_winner = 9 } } localization_key = "YEF_ArcHorse_9" }
+	text = { trigger = { check_variable = { arc_winner = 10 } } localization_key = "YEF_ArcHorse_10" }
+	text = { trigger = { check_variable = { arc_winner = 11 } } localization_key = "YEF_ArcHorse_11" }
+	text = { trigger = { check_variable = { arc_winner = 12 } } localization_key = "YEF_ArcHorse_12" }
+}
+
+defined_text = {
+	name = YEFArcSecond
+	text = { trigger = { check_variable = { arc_second = 1 } } localization_key = "YEF_ArcHorse_1" }
+	text = { trigger = { check_variable = { arc_second = 2 } } localization_key = "YEF_ArcHorse_2" }
+	text = { trigger = { check_variable = { arc_second = 3 } } localization_key = "YEF_ArcHorse_3" }
+	text = { trigger = { check_variable = { arc_second = 4 } } localization_key = "YEF_ArcHorse_4" }
+	text = { trigger = { check_variable = { arc_second = 5 } } localization_key = "YEF_ArcHorse_5" }
+	text = { trigger = { check_variable = { arc_second = 6 } } localization_key = "YEF_ArcHorse_6" }
+	text = { trigger = { check_variable = { arc_second = 7 } } localization_key = "YEF_ArcHorse_7" }
+	text = { trigger = { check_variable = { arc_second = 8 } } localization_key = "YEF_ArcHorse_8" }
+	text = { trigger = { check_variable = { arc_second = 9 } } localization_key = "YEF_ArcHorse_9" }
+	text = { trigger = { check_variable = { arc_second = 10 } } localization_key = "YEF_ArcHorse_10" }
+	text = { trigger = { check_variable = { arc_second = 11 } } localization_key = "YEF_ArcHorse_11" }
+	text = { trigger = { check_variable = { arc_second = 12 } } localization_key = "YEF_ArcHorse_12" }
+}
+
+defined_text = {
+	name = YEFArcQuote
+	text = { trigger = { check_variable = { arc_ticket = 1 } } localization_key = "YEF_ArcPay_1" }
+	text = { trigger = { check_variable = { arc_ticket = 2 } } localization_key = "YEF_ArcPay_2" }
+	text = { trigger = { check_variable = { arc_ticket = 3 } } localization_key = "YEF_ArcPay_3" }
+	text = { trigger = { check_variable = { arc_ticket = 4 } } localization_key = "YEF_ArcPay_4" }
+	text = { trigger = { check_variable = { arc_ticket = 5 } } localization_key = "YEF_ArcPay_5" }
+	text = { trigger = { check_variable = { arc_ticket = 6 } } localization_key = "YEF_ArcPay_6" }
+	text = { trigger = { check_variable = { arc_ticket = 7 } } localization_key = "YEF_ArcPay_7" }
+	text = { trigger = { check_variable = { arc_ticket = 8 } } localization_key = "YEF_ArcPay_8" }
+	text = { trigger = { check_variable = { arc_ticket = 9 } } localization_key = "YEF_ArcPay_9" }
+	text = { trigger = { check_variable = { arc_ticket = 10 } } localization_key = "YEF_ArcPay_10" }
+	text = { trigger = { check_variable = { arc_ticket = 11 } } localization_key = "YEF_ArcPay_11" }
+	text = { trigger = { check_variable = { arc_ticket = 12 } } localization_key = "YEF_ArcPay_12" }
+}
+
+defined_text = {
+	name = YEFArcStatus
+	text = { trigger = { has_country_flag = kb_arc_trial } localization_key = "YEFArcStatus_0" }
+	text = { localization_key = "YEFArcStatus_1" }
+}
+
+defined_text = {
+	name = YEFArcPace
+	text = { trigger = { check_variable = { arc_pace = 1 } } localization_key = "YEFArcPace_0" }
+	text = { localization_key = "YEFArcPace_1" }
+}
+
+defined_text = {
+	name = YEFArcGap
+	text = { trigger = { check_variable = { arc_gap = 1 } } localization_key = "YEFArcGap_0" }
+	text = { localization_key = "YEFArcGap_1" }
+}
+
+defined_text = {
+	name = YEFArcFinish
+	text = { trigger = { check_variable = { arc_blocked = 1 } } localization_key = "YEFArcFinish_0" }
+	text = { trigger = { check_variable = { arc_inside = 1 } } localization_key = "YEFArcFinish_1" }
+	text = { localization_key = "YEFArcFinish_2" }
+}
+
+defined_text = {
+	name = YEFArcPhoto
+	text = { trigger = { check_variable = { arc_photo = 1 } } localization_key = "YEFArcPhoto_0" }
+	text = { localization_key = "YEFArcPhoto_1" }
+}
+
+defined_text = {
+	name = YEFArcResult
+	text = { trigger = { check_variable = { arc_photo = 1 } } localization_key = "YEFArcResult_0" }
+	text = { localization_key = "YEFArcResult_1" }
+}
+
+defined_text = {
+	name = YEFArcTitle
+	text = { trigger = { check_variable = { arc_phase = 0 } } localization_key = "YEFArcTitle_0" }
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "YEFArcTitle_1" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "YEFArcTitle_2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } } localization_key = "YEFArcTitle_3" }
+	text = { localization_key = "YEFArcTitle_4" }
+}
+
+defined_text = {
+	name = YEFArcOrder1
+	text = { trigger = { check_variable = { arc_rank1 = 1 } } localization_key = "YEFArcOrder1_0" }
+	text = { trigger = { check_variable = { arc_rank1 = 2 } } localization_key = "YEFArcOrder1_1" }
+	text = { trigger = { check_variable = { arc_rank1 = 3 } } localization_key = "YEFArcOrder1_2" }
+	text = { localization_key = "YEFArcOrder1_3" }
+}
+
+defined_text = {
+	name = YEFArcMount1
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_1_0_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_1_1_0_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_13_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_1_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 2 } } localization_key = "GFX_YEF_Arc_3_1_0_2_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 3 } } localization_key = "GFX_YEF_Arc_3_1_0_3_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 4 } } localization_key = "GFX_YEF_Arc_3_1_0_4_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 5 } } localization_key = "GFX_YEF_Arc_3_1_0_5_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 6 } } localization_key = "GFX_YEF_Arc_3_1_0_6_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 7 } } localization_key = "GFX_YEF_Arc_3_1_0_7_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 8 } } localization_key = "GFX_YEF_Arc_3_1_0_8_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 9 } } localization_key = "GFX_YEF_Arc_3_1_0_9_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 10 } } localization_key = "GFX_YEF_Arc_3_1_0_10_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 11 } } localization_key = "GFX_YEF_Arc_3_1_0_11_lane1" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank1 = 12 } } localization_key = "GFX_YEF_Arc_3_1_0_12_lane1" }
+	text = { localization_key = "GFX_YEF_Arc_idle1" }
+}
+
+defined_text = {
+	name = YEFArcOrder2
+	text = { trigger = { check_variable = { arc_rank2 = 1 } } localization_key = "YEFArcOrder2_0" }
+	text = { trigger = { check_variable = { arc_rank2 = 2 } } localization_key = "YEFArcOrder2_1" }
+	text = { trigger = { check_variable = { arc_rank2 = 3 } } localization_key = "YEFArcOrder2_2" }
+	text = { localization_key = "YEFArcOrder2_3" }
+}
+
+defined_text = {
+	name = YEFArcMount2
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_1_0_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_1_1_0_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_13_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_1_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 2 } } localization_key = "GFX_YEF_Arc_3_1_0_2_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 3 } } localization_key = "GFX_YEF_Arc_3_1_0_3_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 4 } } localization_key = "GFX_YEF_Arc_3_1_0_4_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 5 } } localization_key = "GFX_YEF_Arc_3_1_0_5_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 6 } } localization_key = "GFX_YEF_Arc_3_1_0_6_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 7 } } localization_key = "GFX_YEF_Arc_3_1_0_7_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 8 } } localization_key = "GFX_YEF_Arc_3_1_0_8_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 9 } } localization_key = "GFX_YEF_Arc_3_1_0_9_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 10 } } localization_key = "GFX_YEF_Arc_3_1_0_10_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 11 } } localization_key = "GFX_YEF_Arc_3_1_0_11_lane2" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank2 = 12 } } localization_key = "GFX_YEF_Arc_3_1_0_12_lane2" }
+	text = { localization_key = "GFX_YEF_Arc_idle2" }
+}
+
+defined_text = {
+	name = YEFArcOrder3
+	text = { trigger = { check_variable = { arc_rank3 = 1 } } localization_key = "YEFArcOrder3_0" }
+	text = { trigger = { check_variable = { arc_rank3 = 2 } } localization_key = "YEFArcOrder3_1" }
+	text = { trigger = { check_variable = { arc_rank3 = 3 } } localization_key = "YEFArcOrder3_2" }
+	text = { localization_key = "YEFArcOrder3_3" }
+}
+
+defined_text = {
+	name = YEFArcMount3
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_2_0_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_2_2_0_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_13_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_1_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 2 } } localization_key = "GFX_YEF_Arc_3_2_0_2_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 3 } } localization_key = "GFX_YEF_Arc_3_2_0_3_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 4 } } localization_key = "GFX_YEF_Arc_3_2_0_4_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 5 } } localization_key = "GFX_YEF_Arc_3_2_0_5_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 6 } } localization_key = "GFX_YEF_Arc_3_2_0_6_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 7 } } localization_key = "GFX_YEF_Arc_3_2_0_7_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 8 } } localization_key = "GFX_YEF_Arc_3_2_0_8_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 9 } } localization_key = "GFX_YEF_Arc_3_2_0_9_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 10 } } localization_key = "GFX_YEF_Arc_3_2_0_10_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 11 } } localization_key = "GFX_YEF_Arc_3_2_0_11_lane3" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank3 = 12 } } localization_key = "GFX_YEF_Arc_3_2_0_12_lane3" }
+	text = { localization_key = "GFX_YEF_Arc_idle3" }
+}
+
+defined_text = {
+	name = YEFArcOrder4
+	text = { trigger = { check_variable = { arc_rank4 = 1 } } localization_key = "YEFArcOrder4_0" }
+	text = { trigger = { check_variable = { arc_rank4 = 2 } } localization_key = "YEFArcOrder4_1" }
+	text = { trigger = { check_variable = { arc_rank4 = 3 } } localization_key = "YEFArcOrder4_2" }
+	text = { localization_key = "YEFArcOrder4_3" }
+}
+
+defined_text = {
+	name = YEFArcMount4
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_2_0_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_2_2_0_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_13_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_1_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 2 } } localization_key = "GFX_YEF_Arc_3_2_0_2_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 3 } } localization_key = "GFX_YEF_Arc_3_2_0_3_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 4 } } localization_key = "GFX_YEF_Arc_3_2_0_4_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 5 } } localization_key = "GFX_YEF_Arc_3_2_0_5_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 6 } } localization_key = "GFX_YEF_Arc_3_2_0_6_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 7 } } localization_key = "GFX_YEF_Arc_3_2_0_7_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 8 } } localization_key = "GFX_YEF_Arc_3_2_0_8_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 9 } } localization_key = "GFX_YEF_Arc_3_2_0_9_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 10 } } localization_key = "GFX_YEF_Arc_3_2_0_10_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 11 } } localization_key = "GFX_YEF_Arc_3_2_0_11_lane4" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank4 = 12 } } localization_key = "GFX_YEF_Arc_3_2_0_12_lane4" }
+	text = { localization_key = "GFX_YEF_Arc_idle4" }
+}
+
+defined_text = {
+	name = YEFArcOrder5
+	text = { trigger = { check_variable = { arc_rank5 = 1 } } localization_key = "YEFArcOrder5_0" }
+	text = { trigger = { check_variable = { arc_rank5 = 2 } } localization_key = "YEFArcOrder5_1" }
+	text = { trigger = { check_variable = { arc_rank5 = 3 } } localization_key = "YEFArcOrder5_2" }
+	text = { localization_key = "YEFArcOrder5_3" }
+}
+
+defined_text = {
+	name = YEFArcMount5
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_3_0_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_3_3_0_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_13_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_1_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 2 } } localization_key = "GFX_YEF_Arc_3_3_0_2_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 3 } } localization_key = "GFX_YEF_Arc_3_3_0_3_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 4 } } localization_key = "GFX_YEF_Arc_3_3_0_4_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 5 } } localization_key = "GFX_YEF_Arc_3_3_0_5_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 6 } } localization_key = "GFX_YEF_Arc_3_3_0_6_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 7 } } localization_key = "GFX_YEF_Arc_3_3_0_7_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 8 } } localization_key = "GFX_YEF_Arc_3_3_0_8_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 9 } } localization_key = "GFX_YEF_Arc_3_3_0_9_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 10 } } localization_key = "GFX_YEF_Arc_3_3_0_10_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 11 } } localization_key = "GFX_YEF_Arc_3_3_0_11_lane5" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank5 = 12 } } localization_key = "GFX_YEF_Arc_3_3_0_12_lane5" }
+	text = { localization_key = "GFX_YEF_Arc_idle5" }
+}
+
+defined_text = {
+	name = YEFArcOrder6
+	text = { trigger = { check_variable = { arc_rank6 = 1 } } localization_key = "YEFArcOrder6_0" }
+	text = { trigger = { check_variable = { arc_rank6 = 2 } } localization_key = "YEFArcOrder6_1" }
+	text = { trigger = { check_variable = { arc_rank6 = 3 } } localization_key = "YEFArcOrder6_2" }
+	text = { localization_key = "YEFArcOrder6_3" }
+}
+
+defined_text = {
+	name = YEFArcMount6
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_2_0_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_2_2_0_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_13_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_1_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 2 } } localization_key = "GFX_YEF_Arc_3_2_0_2_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 3 } } localization_key = "GFX_YEF_Arc_3_2_0_3_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 4 } } localization_key = "GFX_YEF_Arc_3_2_0_4_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 5 } } localization_key = "GFX_YEF_Arc_3_2_0_5_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 6 } } localization_key = "GFX_YEF_Arc_3_2_0_6_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 7 } } localization_key = "GFX_YEF_Arc_3_2_0_7_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 8 } } localization_key = "GFX_YEF_Arc_3_2_0_8_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 9 } } localization_key = "GFX_YEF_Arc_3_2_0_9_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 10 } } localization_key = "GFX_YEF_Arc_3_2_0_10_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 11 } } localization_key = "GFX_YEF_Arc_3_2_0_11_lane6" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank6 = 12 } } localization_key = "GFX_YEF_Arc_3_2_0_12_lane6" }
+	text = { localization_key = "GFX_YEF_Arc_idle6" }
+}
+
+defined_text = {
+	name = YEFArcOrder7
+	text = { trigger = { check_variable = { arc_rank7 = 1 } } localization_key = "YEFArcOrder7_0" }
+	text = { trigger = { check_variable = { arc_rank7 = 2 } } localization_key = "YEFArcOrder7_1" }
+	text = { trigger = { check_variable = { arc_rank7 = 3 } } localization_key = "YEFArcOrder7_2" }
+	text = { localization_key = "YEFArcOrder7_3" }
+}
+
+defined_text = {
+	name = YEFArcMount7
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_3_0_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_3_3_0_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_13_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_1_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 2 } } localization_key = "GFX_YEF_Arc_3_3_0_2_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 3 } } localization_key = "GFX_YEF_Arc_3_3_0_3_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 4 } } localization_key = "GFX_YEF_Arc_3_3_0_4_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 5 } } localization_key = "GFX_YEF_Arc_3_3_0_5_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 6 } } localization_key = "GFX_YEF_Arc_3_3_0_6_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 7 } } localization_key = "GFX_YEF_Arc_3_3_0_7_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 8 } } localization_key = "GFX_YEF_Arc_3_3_0_8_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 9 } } localization_key = "GFX_YEF_Arc_3_3_0_9_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 10 } } localization_key = "GFX_YEF_Arc_3_3_0_10_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 11 } } localization_key = "GFX_YEF_Arc_3_3_0_11_lane7" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank7 = 12 } } localization_key = "GFX_YEF_Arc_3_3_0_12_lane7" }
+	text = { localization_key = "GFX_YEF_Arc_idle7" }
+}
+
+defined_text = {
+	name = YEFArcOrder8
+	text = { trigger = { check_variable = { arc_rank8 = 1 } } localization_key = "YEFArcOrder8_0" }
+	text = { trigger = { check_variable = { arc_rank8 = 2 } } localization_key = "YEFArcOrder8_1" }
+	text = { trigger = { check_variable = { arc_rank8 = 3 } } localization_key = "YEFArcOrder8_2" }
+	text = { localization_key = "YEFArcOrder8_3" }
+}
+
+defined_text = {
+	name = YEFArcMount8
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_2_0_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_2_2_0_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_13_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_1_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 2 } } localization_key = "GFX_YEF_Arc_3_2_0_2_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 3 } } localization_key = "GFX_YEF_Arc_3_2_0_3_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 4 } } localization_key = "GFX_YEF_Arc_3_2_0_4_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 5 } } localization_key = "GFX_YEF_Arc_3_2_0_5_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 6 } } localization_key = "GFX_YEF_Arc_3_2_0_6_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 7 } } localization_key = "GFX_YEF_Arc_3_2_0_7_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 8 } } localization_key = "GFX_YEF_Arc_3_2_0_8_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 9 } } localization_key = "GFX_YEF_Arc_3_2_0_9_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 10 } } localization_key = "GFX_YEF_Arc_3_2_0_10_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 11 } } localization_key = "GFX_YEF_Arc_3_2_0_11_lane8" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank8 = 12 } } localization_key = "GFX_YEF_Arc_3_2_0_12_lane8" }
+	text = { localization_key = "GFX_YEF_Arc_idle8" }
+}
+
+defined_text = {
+	name = YEFArcOrder9
+	text = { trigger = { check_variable = { arc_rank9 = 1 } } localization_key = "YEFArcOrder9_0" }
+	text = { trigger = { check_variable = { arc_rank9 = 2 } } localization_key = "YEFArcOrder9_1" }
+	text = { trigger = { check_variable = { arc_rank9 = 3 } } localization_key = "YEFArcOrder9_2" }
+	text = { localization_key = "YEFArcOrder9_3" }
+}
+
+defined_text = {
+	name = YEFArcMount9
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_3_0_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_3_3_0_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_13_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_1_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 2 } } localization_key = "GFX_YEF_Arc_3_3_0_2_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 3 } } localization_key = "GFX_YEF_Arc_3_3_0_3_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 4 } } localization_key = "GFX_YEF_Arc_3_3_0_4_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 5 } } localization_key = "GFX_YEF_Arc_3_3_0_5_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 6 } } localization_key = "GFX_YEF_Arc_3_3_0_6_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 7 } } localization_key = "GFX_YEF_Arc_3_3_0_7_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 8 } } localization_key = "GFX_YEF_Arc_3_3_0_8_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 9 } } localization_key = "GFX_YEF_Arc_3_3_0_9_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 10 } } localization_key = "GFX_YEF_Arc_3_3_0_10_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 11 } } localization_key = "GFX_YEF_Arc_3_3_0_11_lane9" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank9 = 12 } } localization_key = "GFX_YEF_Arc_3_3_0_12_lane9" }
+	text = { localization_key = "GFX_YEF_Arc_idle9" }
+}
+
+defined_text = {
+	name = YEFArcOrder10
+	text = { trigger = { check_variable = { arc_rank10 = 1 } } localization_key = "YEFArcOrder10_0" }
+	text = { trigger = { check_variable = { arc_rank10 = 2 } } localization_key = "YEFArcOrder10_1" }
+	text = { trigger = { check_variable = { arc_rank10 = 3 } } localization_key = "YEFArcOrder10_2" }
+	text = { localization_key = "YEFArcOrder10_3" }
+}
+
+defined_text = {
+	name = YEFArcMount10
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_1_0_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_1_1_0_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_13_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_1_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 2 } } localization_key = "GFX_YEF_Arc_3_1_0_2_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 3 } } localization_key = "GFX_YEF_Arc_3_1_0_3_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 4 } } localization_key = "GFX_YEF_Arc_3_1_0_4_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 5 } } localization_key = "GFX_YEF_Arc_3_1_0_5_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 6 } } localization_key = "GFX_YEF_Arc_3_1_0_6_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 7 } } localization_key = "GFX_YEF_Arc_3_1_0_7_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 8 } } localization_key = "GFX_YEF_Arc_3_1_0_8_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 9 } } localization_key = "GFX_YEF_Arc_3_1_0_9_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 10 } } localization_key = "GFX_YEF_Arc_3_1_0_10_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 11 } } localization_key = "GFX_YEF_Arc_3_1_0_11_lane10" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank10 = 12 } } localization_key = "GFX_YEF_Arc_3_1_0_12_lane10" }
+	text = { localization_key = "GFX_YEF_Arc_idle10" }
+}
+
+defined_text = {
+	name = YEFArcOrder11
+	text = { trigger = { check_variable = { arc_rank11 = 1 } } localization_key = "YEFArcOrder11_0" }
+	text = { trigger = { check_variable = { arc_rank11 = 2 } } localization_key = "YEFArcOrder11_1" }
+	text = { trigger = { check_variable = { arc_rank11 = 3 } } localization_key = "YEFArcOrder11_2" }
+	text = { localization_key = "YEFArcOrder11_3" }
+}
+
+defined_text = {
+	name = YEFArcMount11
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_2_0_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 2 } } localization_key = "GFX_YEF_Arc_2_2_2_0_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_13_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 1 } } localization_key = "GFX_YEF_Arc_3_2_0_1_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 2 } } localization_key = "GFX_YEF_Arc_3_2_0_2_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 3 } } localization_key = "GFX_YEF_Arc_3_2_0_3_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 4 } } localization_key = "GFX_YEF_Arc_3_2_0_4_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 5 } } localization_key = "GFX_YEF_Arc_3_2_0_5_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 6 } } localization_key = "GFX_YEF_Arc_3_2_0_6_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 7 } } localization_key = "GFX_YEF_Arc_3_2_0_7_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 8 } } localization_key = "GFX_YEF_Arc_3_2_0_8_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 9 } } localization_key = "GFX_YEF_Arc_3_2_0_9_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 10 } } localization_key = "GFX_YEF_Arc_3_2_0_10_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 11 } } localization_key = "GFX_YEF_Arc_3_2_0_11_lane11" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_rank11 = 12 } } localization_key = "GFX_YEF_Arc_3_2_0_12_lane11" }
+	text = { localization_key = "GFX_YEF_Arc_idle11" }
+}
+
+defined_text = {
+	name = YEFArcOrder12
+	text = { trigger = { check_variable = { arc_rank12 = 1 } } localization_key = "YEFArcOrder12_0" }
+	text = { trigger = { check_variable = { arc_rank12 = 2 } } localization_key = "YEFArcOrder12_1" }
+	text = { trigger = { check_variable = { arc_rank12 = 3 } } localization_key = "YEFArcOrder12_2" }
+	text = { localization_key = "YEFArcOrder12_3" }
+}
+
+defined_text = {
+	name = YEFArcMount12
+	text = { trigger = { check_variable = { arc_phase = 1 } } localization_key = "GFX_YEF_Arc_1_0_2_0_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 2 } check_variable = { arc_group = 1 } } localization_key = "GFX_YEF_Arc_2_2_1_0_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_13_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 1 } } localization_key = "GFX_YEF_Arc_3_1_0_1_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 2 } } localization_key = "GFX_YEF_Arc_3_1_0_2_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 3 } } localization_key = "GFX_YEF_Arc_3_1_0_3_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 4 } } localization_key = "GFX_YEF_Arc_3_1_0_4_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 5 } } localization_key = "GFX_YEF_Arc_3_1_0_5_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 6 } } localization_key = "GFX_YEF_Arc_3_1_0_6_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 7 } } localization_key = "GFX_YEF_Arc_3_1_0_7_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 8 } } localization_key = "GFX_YEF_Arc_3_1_0_8_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 9 } } localization_key = "GFX_YEF_Arc_3_1_0_9_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 10 } } localization_key = "GFX_YEF_Arc_3_1_0_10_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 11 } } localization_key = "GFX_YEF_Arc_3_1_0_11_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 1 } check_variable = { arc_rank12 = 12 } } localization_key = "GFX_YEF_Arc_3_1_0_12_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 2 } check_variable = { arc_group = 3 } } localization_key = "GFX_YEF_Arc_2_2_3_0_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 2 } check_variable = { arc_photo = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_13_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 1 } } localization_key = "GFX_YEF_Arc_3_3_0_1_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 2 } } localization_key = "GFX_YEF_Arc_3_3_0_2_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 3 } } localization_key = "GFX_YEF_Arc_3_3_0_3_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 4 } } localization_key = "GFX_YEF_Arc_3_3_0_4_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 5 } } localization_key = "GFX_YEF_Arc_3_3_0_5_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 6 } } localization_key = "GFX_YEF_Arc_3_3_0_6_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 7 } } localization_key = "GFX_YEF_Arc_3_3_0_7_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 8 } } localization_key = "GFX_YEF_Arc_3_3_0_8_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 9 } } localization_key = "GFX_YEF_Arc_3_3_0_9_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 10 } } localization_key = "GFX_YEF_Arc_3_3_0_10_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 11 } } localization_key = "GFX_YEF_Arc_3_3_0_11_lane12" }
+	text = { trigger = { check_variable = { arc_phase = 3 } check_variable = { arc_group = 3 } check_variable = { arc_rank12 = 12 } } localization_key = "GFX_YEF_Arc_3_3_0_12_lane12" }
+	text = { localization_key = "GFX_YEF_Arc_idle12" }
+}
+
+defined_text = {
+	name = YEFArcDispatch
+	text = { trigger = { check_variable = { arc_photo = 1 } check_variable = { kb_arc_place = 1 } } localization_key = "YEFArcDispatch_0" }
+	text = { trigger = { check_variable = { arc_photo = 1 } check_variable = { kb_arc_place = 2 } } localization_key = "YEFArcDispatch_1" }
+	text = { trigger = { check_variable = { arc_winner = 12 } check_variable = { arc_second = 5 } } localization_key = "YEFArcDispatch_2" }
+	text = { trigger = { check_variable = { arc_winner = 5 } check_variable = { kb_arc_place = 2 } } localization_key = "YEFArcDispatch_3" }
+	text = { trigger = { check_variable = { arc_winner = 2 } check_variable = { arc_second = 5 } } localization_key = "YEFArcDispatch_4" }
+	text = { trigger = { check_variable = { arc_blocked = 1 } check_variable = { kb_arc_place > 3 } } localization_key = "YEFArcDispatch_5" }
+	text = { localization_key = "YEFArcDispatch_6" }
+}
+
+defined_text = {
+	name = YEFKbAccount
+	text = { trigger = { check_variable = { kb_account = 0 } } localization_key = YEF_KB_ledger_type0 }
+	text = { trigger = { check_variable = { kb_account = 1 } } localization_key = YEF_KB_ledger_type1 }
+	text = { trigger = { check_variable = { kb_account = 2 } } localization_key = YEF_KB_ledger_type2 }
+	text = { trigger = { check_variable = { kb_account = 3 } } localization_key = YEF_KB_ledger_type3 }
+}
+
+defined_text = {
+	name = YEFKbNetAmount
+	text = { trigger = { check_variable = { kb_display_net > 0 } } localization_key = YEF_KB_profit }
+	text = { trigger = { check_variable = { kb_display_net < 0 } } localization_key = YEF_KB_loss }
+	text = { localization_key = YEF_KB_even }
 }

@@ -1456,4 +1456,1959 @@ spriteTypes = {
 	}
 	spriteType = { name = "GFX_kb_book" texturefile = "gfx/interface/kb_book.png" effectFile = "gfx/FX/YEF_KB_terrace.shader" }
 	spriteType = { name = "GFX_YEF_arc" texturefile = "gfx/interface/YEF_arc.png" effectFile = "gfx/FX/YEF_KB_longchamp.shader" }
+	spriteType = { name = "GFX_YEF_Arc_course" texturefile = "gfx/interface/YEF_Arc_course.png" effectFile = "gfx/FX/YEF_Arc_course.shader" }
+	spriteType = { name = "GFX_YEF_Arc_idle1" texturefile = "gfx/interface/YEF_Arc_idle1.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_1_0_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_1_1_0_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_1_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_13_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_1_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_2_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_3_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_4_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_5_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_6_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_7_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_8_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_9_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_10_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_11_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_12_lane1"
+		texturefile = "gfx/interface/YEF_Arc_run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle2" texturefile = "gfx/interface/YEF_Arc_idle2.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_1_0_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_1_1_0_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_1_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_13_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_1_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_2_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_3_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_4_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_5_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_6_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_7_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_8_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_9_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_10_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_11_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_12_lane2"
+		texturefile = "gfx/interface/YEF_Arc_run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle3" texturefile = "gfx/interface/YEF_Arc_idle3.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_2_0_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_2_0_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_13_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_1_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_2_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_3_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_4_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_5_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_6_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_7_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_8_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_9_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_10_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_11_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_12_lane3"
+		texturefile = "gfx/interface/YEF_Arc_run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle4" texturefile = "gfx/interface/YEF_Arc_idle4.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_2_0_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_2_0_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_13_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_1_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_2_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_3_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_4_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_5_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_6_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_7_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_8_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_9_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_10_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_11_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_12_lane4"
+		texturefile = "gfx/interface/YEF_Arc_run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle5" texturefile = "gfx/interface/YEF_Arc_idle5.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_3_0_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_3_3_0_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_3_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_13_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_1_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_2_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_3_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_4_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_5_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_6_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_7_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_8_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_9_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_10_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_11_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_12_lane5"
+		texturefile = "gfx/interface/YEF_Arc_run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle6" texturefile = "gfx/interface/YEF_Arc_idle6.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_2_0_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_2_0_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_13_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_1_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_2_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_3_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_4_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_5_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_6_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_7_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_8_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_9_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_10_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_11_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_12_lane6"
+		texturefile = "gfx/interface/YEF_Arc_run6.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle7" texturefile = "gfx/interface/YEF_Arc_idle7.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_3_0_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_3_3_0_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_3_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_13_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_1_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_2_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_3_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_4_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_5_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_6_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_7_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_8_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_9_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_10_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_11_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_12_lane7"
+		texturefile = "gfx/interface/YEF_Arc_run7.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle8" texturefile = "gfx/interface/YEF_Arc_idle8.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_2_0_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_2_0_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_13_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_1_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_2_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_3_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_4_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_5_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_6_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_7_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_8_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_9_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_10_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_11_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_12_lane8"
+		texturefile = "gfx/interface/YEF_Arc_run8.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle9" texturefile = "gfx/interface/YEF_Arc_idle9.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_3_0_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_3_3_0_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_3_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_13_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_1_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_2_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_3_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_4_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_5_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_6_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_7_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_8_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_9_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_10_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_11_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_12_lane9"
+		texturefile = "gfx/interface/YEF_Arc_run9.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle10" texturefile = "gfx/interface/YEF_Arc_idle10.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_1_0_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_1_1_0_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_1_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_13_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_1_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_2_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_3_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_4_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_5_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_6_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_7_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_8_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_9_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_10_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_11_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_12_lane10"
+		texturefile = "gfx/interface/YEF_Arc_run10.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle11" texturefile = "gfx/interface/YEF_Arc_idle11.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_2_0_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_2_0_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_13_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_1_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_2_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_3_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_4_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_5_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_6_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_7_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_8_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_9_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_10_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_11_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_2_0_12_lane11"
+		texturefile = "gfx/interface/YEF_Arc_run11.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_2_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_Arc_idle12" texturefile = "gfx/interface/YEF_Arc_idle12.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_1_0_2_0_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_1_0_2_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_1_0_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_1_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_13_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_1_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_2_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_3_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_4_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_5_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_6_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_7_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_8_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_9_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_10_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_11_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_1_0_12_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_1_0_12.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_2_2_3_0_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 17
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_2_2_3_0.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_13_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_13.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_1_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_2_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_3_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_4_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_5_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_5.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_6_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_6.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_7_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_7.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_8_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_8.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_9_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_9.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_10_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_10.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_11_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_11.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_YEF_Arc_3_3_0_12_lane12"
+		texturefile = "gfx/interface/YEF_Arc_run12.png"
+		noOfFrames = 121
+		animation_rate_fps = 15
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/YEF_Arc_3_3_0_12.shader"
+	}
+	spriteType = { name = "GFX_YEF_KB_hall" texturefile = "gfx/interface/YEF_KB_hall.png" }
+	spriteType = { name = "GFX_YEF_KB_ledger" texturefile = "gfx/interface/YEF_KB_ledger.png" }
 }

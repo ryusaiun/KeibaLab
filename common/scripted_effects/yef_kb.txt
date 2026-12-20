@@ -1251,13 +1251,12 @@ YEF_KB_prepare = {
 		15 = { set_variable = { kb_turf = 3 } }
 		5 = { set_variable = { kb_turf = 4 } }
 	}
-	while = {
+	while_loop_effect = {
 		limit = { check_variable = { kb_starts^num < 229 } }
 		add_to_array = { kb_starts = 0 }
 		add_to_array = { kb_wins = 0 }
 		add_to_array = { kb_podium = 0 }
 	}
-	clear_array = kb_heat
 	set_variable = { kb_pick = 0 }
 	set_variable = { kb_place = 0 }
 	set_variable = { kb_rank1 = 0 }
@@ -2347,37 +2346,26 @@ YEF_KB_prepare = {
 		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina1 < 7 } }
 		subtract_from_variable = { kb_power1 = 2 }
 	}
-	set_variable = { kb_weight1 = 3 }
-	if = {
-		limit = {
-			check_variable = { kb_power1 > 21 }
-		}
-		set_variable = { kb_weight1 = 4 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power1 > 24 }
-		}
-		set_variable = { kb_weight1 = 5 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power1 > 27 }
-		}
-		set_variable = { kb_weight1 = 7 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power1 > 30 }
-		}
-		set_variable = { kb_weight1 = 9 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power1 > 33 }
-		}
-		set_variable = { kb_weight1 = 12 }
-	}
+	set_variable = { kb_weight1 = 6 }
+	if = { limit = { check_variable = { kb_power1 > 20 } } set_variable = { kb_weight1 = 7 } }
+	if = { limit = { check_variable = { kb_power1 > 21 } } set_variable = { kb_weight1 = 9 } }
+	if = { limit = { check_variable = { kb_power1 > 22 } } set_variable = { kb_weight1 = 11 } }
+	if = { limit = { check_variable = { kb_power1 > 23 } } set_variable = { kb_weight1 = 13 } }
+	if = { limit = { check_variable = { kb_power1 > 24 } } set_variable = { kb_weight1 = 16 } }
+	if = { limit = { check_variable = { kb_power1 > 25 } } set_variable = { kb_weight1 = 19 } }
+	if = { limit = { check_variable = { kb_power1 > 26 } } set_variable = { kb_weight1 = 23 } }
+	if = { limit = { check_variable = { kb_power1 > 27 } } set_variable = { kb_weight1 = 28 } }
+	if = { limit = { check_variable = { kb_power1 > 28 } } set_variable = { kb_weight1 = 34 } }
+	if = { limit = { check_variable = { kb_power1 > 29 } } set_variable = { kb_weight1 = 41 } }
+	if = { limit = { check_variable = { kb_power1 > 30 } } set_variable = { kb_weight1 = 50 } }
+	if = { limit = { check_variable = { kb_power1 > 31 } } set_variable = { kb_weight1 = 60 } }
+	if = { limit = { check_variable = { kb_power1 > 32 } } set_variable = { kb_weight1 = 73 } }
+	if = { limit = { check_variable = { kb_power1 > 33 } } set_variable = { kb_weight1 = 88 } }
+	if = { limit = { check_variable = { kb_power1 > 34 } } set_variable = { kb_weight1 = 106 } }
+	if = { limit = { check_variable = { kb_power1 > 35 } } set_variable = { kb_weight1 = 128 } }
+	if = { limit = { check_variable = { kb_power1 > 36 } } set_variable = { kb_weight1 = 155 } }
+	if = { limit = { check_variable = { kb_power1 > 37 } } set_variable = { kb_weight1 = 188 } }
+	if = { limit = { check_variable = { kb_power1 > 38 } } set_variable = { kb_weight1 = 227 } }
 	add_to_variable = { kb_total = kb_weight1 }
 	set_variable = { kb_identity = kb_id2 }
 	YEF_KB_profile = yes
@@ -2456,37 +2444,26 @@ YEF_KB_prepare = {
 		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina2 < 7 } }
 		subtract_from_variable = { kb_power2 = 2 }
 	}
-	set_variable = { kb_weight2 = 3 }
-	if = {
-		limit = {
-			check_variable = { kb_power2 > 21 }
-		}
-		set_variable = { kb_weight2 = 4 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power2 > 24 }
-		}
-		set_variable = { kb_weight2 = 5 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power2 > 27 }
-		}
-		set_variable = { kb_weight2 = 7 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power2 > 30 }
-		}
-		set_variable = { kb_weight2 = 9 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power2 > 33 }
-		}
-		set_variable = { kb_weight2 = 12 }
-	}
+	set_variable = { kb_weight2 = 6 }
+	if = { limit = { check_variable = { kb_power2 > 20 } } set_variable = { kb_weight2 = 7 } }
+	if = { limit = { check_variable = { kb_power2 > 21 } } set_variable = { kb_weight2 = 9 } }
+	if = { limit = { check_variable = { kb_power2 > 22 } } set_variable = { kb_weight2 = 11 } }
+	if = { limit = { check_variable = { kb_power2 > 23 } } set_variable = { kb_weight2 = 13 } }
+	if = { limit = { check_variable = { kb_power2 > 24 } } set_variable = { kb_weight2 = 16 } }
+	if = { limit = { check_variable = { kb_power2 > 25 } } set_variable = { kb_weight2 = 19 } }
+	if = { limit = { check_variable = { kb_power2 > 26 } } set_variable = { kb_weight2 = 23 } }
+	if = { limit = { check_variable = { kb_power2 > 27 } } set_variable = { kb_weight2 = 28 } }
+	if = { limit = { check_variable = { kb_power2 > 28 } } set_variable = { kb_weight2 = 34 } }
+	if = { limit = { check_variable = { kb_power2 > 29 } } set_variable = { kb_weight2 = 41 } }
+	if = { limit = { check_variable = { kb_power2 > 30 } } set_variable = { kb_weight2 = 50 } }
+	if = { limit = { check_variable = { kb_power2 > 31 } } set_variable = { kb_weight2 = 60 } }
+	if = { limit = { check_variable = { kb_power2 > 32 } } set_variable = { kb_weight2 = 73 } }
+	if = { limit = { check_variable = { kb_power2 > 33 } } set_variable = { kb_weight2 = 88 } }
+	if = { limit = { check_variable = { kb_power2 > 34 } } set_variable = { kb_weight2 = 106 } }
+	if = { limit = { check_variable = { kb_power2 > 35 } } set_variable = { kb_weight2 = 128 } }
+	if = { limit = { check_variable = { kb_power2 > 36 } } set_variable = { kb_weight2 = 155 } }
+	if = { limit = { check_variable = { kb_power2 > 37 } } set_variable = { kb_weight2 = 188 } }
+	if = { limit = { check_variable = { kb_power2 > 38 } } set_variable = { kb_weight2 = 227 } }
 	add_to_variable = { kb_total = kb_weight2 }
 	set_variable = { kb_identity = kb_id3 }
 	YEF_KB_profile = yes
@@ -2565,37 +2542,26 @@ YEF_KB_prepare = {
 		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina3 < 7 } }
 		subtract_from_variable = { kb_power3 = 2 }
 	}
-	set_variable = { kb_weight3 = 3 }
-	if = {
-		limit = {
-			check_variable = { kb_power3 > 21 }
-		}
-		set_variable = { kb_weight3 = 4 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power3 > 24 }
-		}
-		set_variable = { kb_weight3 = 5 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power3 > 27 }
-		}
-		set_variable = { kb_weight3 = 7 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power3 > 30 }
-		}
-		set_variable = { kb_weight3 = 9 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power3 > 33 }
-		}
-		set_variable = { kb_weight3 = 12 }
-	}
+	set_variable = { kb_weight3 = 6 }
+	if = { limit = { check_variable = { kb_power3 > 20 } } set_variable = { kb_weight3 = 7 } }
+	if = { limit = { check_variable = { kb_power3 > 21 } } set_variable = { kb_weight3 = 9 } }
+	if = { limit = { check_variable = { kb_power3 > 22 } } set_variable = { kb_weight3 = 11 } }
+	if = { limit = { check_variable = { kb_power3 > 23 } } set_variable = { kb_weight3 = 13 } }
+	if = { limit = { check_variable = { kb_power3 > 24 } } set_variable = { kb_weight3 = 16 } }
+	if = { limit = { check_variable = { kb_power3 > 25 } } set_variable = { kb_weight3 = 19 } }
+	if = { limit = { check_variable = { kb_power3 > 26 } } set_variable = { kb_weight3 = 23 } }
+	if = { limit = { check_variable = { kb_power3 > 27 } } set_variable = { kb_weight3 = 28 } }
+	if = { limit = { check_variable = { kb_power3 > 28 } } set_variable = { kb_weight3 = 34 } }
+	if = { limit = { check_variable = { kb_power3 > 29 } } set_variable = { kb_weight3 = 41 } }
+	if = { limit = { check_variable = { kb_power3 > 30 } } set_variable = { kb_weight3 = 50 } }
+	if = { limit = { check_variable = { kb_power3 > 31 } } set_variable = { kb_weight3 = 60 } }
+	if = { limit = { check_variable = { kb_power3 > 32 } } set_variable = { kb_weight3 = 73 } }
+	if = { limit = { check_variable = { kb_power3 > 33 } } set_variable = { kb_weight3 = 88 } }
+	if = { limit = { check_variable = { kb_power3 > 34 } } set_variable = { kb_weight3 = 106 } }
+	if = { limit = { check_variable = { kb_power3 > 35 } } set_variable = { kb_weight3 = 128 } }
+	if = { limit = { check_variable = { kb_power3 > 36 } } set_variable = { kb_weight3 = 155 } }
+	if = { limit = { check_variable = { kb_power3 > 37 } } set_variable = { kb_weight3 = 188 } }
+	if = { limit = { check_variable = { kb_power3 > 38 } } set_variable = { kb_weight3 = 227 } }
 	add_to_variable = { kb_total = kb_weight3 }
 	set_variable = { kb_identity = kb_id4 }
 	YEF_KB_profile = yes
@@ -2674,37 +2640,26 @@ YEF_KB_prepare = {
 		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina4 < 7 } }
 		subtract_from_variable = { kb_power4 = 2 }
 	}
-	set_variable = { kb_weight4 = 3 }
-	if = {
-		limit = {
-			check_variable = { kb_power4 > 21 }
-		}
-		set_variable = { kb_weight4 = 4 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power4 > 24 }
-		}
-		set_variable = { kb_weight4 = 5 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power4 > 27 }
-		}
-		set_variable = { kb_weight4 = 7 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power4 > 30 }
-		}
-		set_variable = { kb_weight4 = 9 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power4 > 33 }
-		}
-		set_variable = { kb_weight4 = 12 }
-	}
+	set_variable = { kb_weight4 = 6 }
+	if = { limit = { check_variable = { kb_power4 > 20 } } set_variable = { kb_weight4 = 7 } }
+	if = { limit = { check_variable = { kb_power4 > 21 } } set_variable = { kb_weight4 = 9 } }
+	if = { limit = { check_variable = { kb_power4 > 22 } } set_variable = { kb_weight4 = 11 } }
+	if = { limit = { check_variable = { kb_power4 > 23 } } set_variable = { kb_weight4 = 13 } }
+	if = { limit = { check_variable = { kb_power4 > 24 } } set_variable = { kb_weight4 = 16 } }
+	if = { limit = { check_variable = { kb_power4 > 25 } } set_variable = { kb_weight4 = 19 } }
+	if = { limit = { check_variable = { kb_power4 > 26 } } set_variable = { kb_weight4 = 23 } }
+	if = { limit = { check_variable = { kb_power4 > 27 } } set_variable = { kb_weight4 = 28 } }
+	if = { limit = { check_variable = { kb_power4 > 28 } } set_variable = { kb_weight4 = 34 } }
+	if = { limit = { check_variable = { kb_power4 > 29 } } set_variable = { kb_weight4 = 41 } }
+	if = { limit = { check_variable = { kb_power4 > 30 } } set_variable = { kb_weight4 = 50 } }
+	if = { limit = { check_variable = { kb_power4 > 31 } } set_variable = { kb_weight4 = 60 } }
+	if = { limit = { check_variable = { kb_power4 > 32 } } set_variable = { kb_weight4 = 73 } }
+	if = { limit = { check_variable = { kb_power4 > 33 } } set_variable = { kb_weight4 = 88 } }
+	if = { limit = { check_variable = { kb_power4 > 34 } } set_variable = { kb_weight4 = 106 } }
+	if = { limit = { check_variable = { kb_power4 > 35 } } set_variable = { kb_weight4 = 128 } }
+	if = { limit = { check_variable = { kb_power4 > 36 } } set_variable = { kb_weight4 = 155 } }
+	if = { limit = { check_variable = { kb_power4 > 37 } } set_variable = { kb_weight4 = 188 } }
+	if = { limit = { check_variable = { kb_power4 > 38 } } set_variable = { kb_weight4 = 227 } }
 	add_to_variable = { kb_total = kb_weight4 }
 	set_variable = { kb_identity = kb_id5 }
 	YEF_KB_profile = yes
@@ -2783,37 +2738,26 @@ YEF_KB_prepare = {
 		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina5 < 7 } }
 		subtract_from_variable = { kb_power5 = 2 }
 	}
-	set_variable = { kb_weight5 = 3 }
-	if = {
-		limit = {
-			check_variable = { kb_power5 > 21 }
-		}
-		set_variable = { kb_weight5 = 4 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power5 > 24 }
-		}
-		set_variable = { kb_weight5 = 5 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power5 > 27 }
-		}
-		set_variable = { kb_weight5 = 7 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power5 > 30 }
-		}
-		set_variable = { kb_weight5 = 9 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power5 > 33 }
-		}
-		set_variable = { kb_weight5 = 12 }
-	}
+	set_variable = { kb_weight5 = 6 }
+	if = { limit = { check_variable = { kb_power5 > 20 } } set_variable = { kb_weight5 = 7 } }
+	if = { limit = { check_variable = { kb_power5 > 21 } } set_variable = { kb_weight5 = 9 } }
+	if = { limit = { check_variable = { kb_power5 > 22 } } set_variable = { kb_weight5 = 11 } }
+	if = { limit = { check_variable = { kb_power5 > 23 } } set_variable = { kb_weight5 = 13 } }
+	if = { limit = { check_variable = { kb_power5 > 24 } } set_variable = { kb_weight5 = 16 } }
+	if = { limit = { check_variable = { kb_power5 > 25 } } set_variable = { kb_weight5 = 19 } }
+	if = { limit = { check_variable = { kb_power5 > 26 } } set_variable = { kb_weight5 = 23 } }
+	if = { limit = { check_variable = { kb_power5 > 27 } } set_variable = { kb_weight5 = 28 } }
+	if = { limit = { check_variable = { kb_power5 > 28 } } set_variable = { kb_weight5 = 34 } }
+	if = { limit = { check_variable = { kb_power5 > 29 } } set_variable = { kb_weight5 = 41 } }
+	if = { limit = { check_variable = { kb_power5 > 30 } } set_variable = { kb_weight5 = 50 } }
+	if = { limit = { check_variable = { kb_power5 > 31 } } set_variable = { kb_weight5 = 60 } }
+	if = { limit = { check_variable = { kb_power5 > 32 } } set_variable = { kb_weight5 = 73 } }
+	if = { limit = { check_variable = { kb_power5 > 33 } } set_variable = { kb_weight5 = 88 } }
+	if = { limit = { check_variable = { kb_power5 > 34 } } set_variable = { kb_weight5 = 106 } }
+	if = { limit = { check_variable = { kb_power5 > 35 } } set_variable = { kb_weight5 = 128 } }
+	if = { limit = { check_variable = { kb_power5 > 36 } } set_variable = { kb_weight5 = 155 } }
+	if = { limit = { check_variable = { kb_power5 > 37 } } set_variable = { kb_weight5 = 188 } }
+	if = { limit = { check_variable = { kb_power5 > 38 } } set_variable = { kb_weight5 = 227 } }
 	add_to_variable = { kb_total = kb_weight5 }
 	set_variable = { kb_identity = kb_id6 }
 	YEF_KB_profile = yes
@@ -2892,102 +2836,97 @@ YEF_KB_prepare = {
 		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina6 < 7 } }
 		subtract_from_variable = { kb_power6 = 2 }
 	}
-	set_variable = { kb_weight6 = 3 }
-	if = {
-		limit = {
-			check_variable = { kb_power6 > 21 }
-		}
-		set_variable = { kb_weight6 = 4 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power6 > 24 }
-		}
-		set_variable = { kb_weight6 = 5 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power6 > 27 }
-		}
-		set_variable = { kb_weight6 = 7 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power6 > 30 }
-		}
-		set_variable = { kb_weight6 = 9 }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_power6 > 33 }
-		}
-		set_variable = { kb_weight6 = 12 }
-	}
+	set_variable = { kb_weight6 = 6 }
+	if = { limit = { check_variable = { kb_power6 > 20 } } set_variable = { kb_weight6 = 7 } }
+	if = { limit = { check_variable = { kb_power6 > 21 } } set_variable = { kb_weight6 = 9 } }
+	if = { limit = { check_variable = { kb_power6 > 22 } } set_variable = { kb_weight6 = 11 } }
+	if = { limit = { check_variable = { kb_power6 > 23 } } set_variable = { kb_weight6 = 13 } }
+	if = { limit = { check_variable = { kb_power6 > 24 } } set_variable = { kb_weight6 = 16 } }
+	if = { limit = { check_variable = { kb_power6 > 25 } } set_variable = { kb_weight6 = 19 } }
+	if = { limit = { check_variable = { kb_power6 > 26 } } set_variable = { kb_weight6 = 23 } }
+	if = { limit = { check_variable = { kb_power6 > 27 } } set_variable = { kb_weight6 = 28 } }
+	if = { limit = { check_variable = { kb_power6 > 28 } } set_variable = { kb_weight6 = 34 } }
+	if = { limit = { check_variable = { kb_power6 > 29 } } set_variable = { kb_weight6 = 41 } }
+	if = { limit = { check_variable = { kb_power6 > 30 } } set_variable = { kb_weight6 = 50 } }
+	if = { limit = { check_variable = { kb_power6 > 31 } } set_variable = { kb_weight6 = 60 } }
+	if = { limit = { check_variable = { kb_power6 > 32 } } set_variable = { kb_weight6 = 73 } }
+	if = { limit = { check_variable = { kb_power6 > 33 } } set_variable = { kb_weight6 = 88 } }
+	if = { limit = { check_variable = { kb_power6 > 34 } } set_variable = { kb_weight6 = 106 } }
+	if = { limit = { check_variable = { kb_power6 > 35 } } set_variable = { kb_weight6 = 128 } }
+	if = { limit = { check_variable = { kb_power6 > 36 } } set_variable = { kb_weight6 = 155 } }
+	if = { limit = { check_variable = { kb_power6 > 37 } } set_variable = { kb_weight6 = 188 } }
+	if = { limit = { check_variable = { kb_power6 > 38 } } set_variable = { kb_weight6 = 227 } }
 	add_to_variable = { kb_total = kb_weight6 }
 	set_variable = { kb_winpay1 = kb_total }
-	multiply_variable = { kb_winpay1 = 8 }
+	multiply_variable = { kb_winpay1 = 9.3 }
 	divide_variable = { kb_winpay1 = kb_weight1 }
 	round_variable = kb_winpay1
-	clamp_variable = { var = kb_winpay1 min = 11 max = 100 }
+	clamp_variable = { var = kb_winpay1 min = 11 max = 600 }
 	set_variable = { kb_placepay1 = kb_winpay1 }
-	multiply_variable = { kb_placepay1 = 0.16 }
-	add_to_variable = { kb_placepay1 = 9 }
+	multiply_variable = { kb_placepay1 = 0.12 }
+	add_to_variable = { kb_placepay1 = 8 }
 	round_variable = kb_placepay1
+	clamp_variable = { var = kb_placepay1 min = 11 max = 80 }
 	multiply_variable = { kb_placepay1 = 0.1 }
 	multiply_variable = { kb_winpay1 = 0.1 }
 	set_variable = { kb_winpay2 = kb_total }
-	multiply_variable = { kb_winpay2 = 8 }
+	multiply_variable = { kb_winpay2 = 9.3 }
 	divide_variable = { kb_winpay2 = kb_weight2 }
 	round_variable = kb_winpay2
-	clamp_variable = { var = kb_winpay2 min = 11 max = 100 }
+	clamp_variable = { var = kb_winpay2 min = 11 max = 600 }
 	set_variable = { kb_placepay2 = kb_winpay2 }
-	multiply_variable = { kb_placepay2 = 0.16 }
-	add_to_variable = { kb_placepay2 = 9 }
+	multiply_variable = { kb_placepay2 = 0.12 }
+	add_to_variable = { kb_placepay2 = 8 }
 	round_variable = kb_placepay2
+	clamp_variable = { var = kb_placepay2 min = 11 max = 80 }
 	multiply_variable = { kb_placepay2 = 0.1 }
 	multiply_variable = { kb_winpay2 = 0.1 }
 	set_variable = { kb_winpay3 = kb_total }
-	multiply_variable = { kb_winpay3 = 8 }
+	multiply_variable = { kb_winpay3 = 9.3 }
 	divide_variable = { kb_winpay3 = kb_weight3 }
 	round_variable = kb_winpay3
-	clamp_variable = { var = kb_winpay3 min = 11 max = 100 }
+	clamp_variable = { var = kb_winpay3 min = 11 max = 600 }
 	set_variable = { kb_placepay3 = kb_winpay3 }
-	multiply_variable = { kb_placepay3 = 0.16 }
-	add_to_variable = { kb_placepay3 = 9 }
+	multiply_variable = { kb_placepay3 = 0.12 }
+	add_to_variable = { kb_placepay3 = 8 }
 	round_variable = kb_placepay3
+	clamp_variable = { var = kb_placepay3 min = 11 max = 80 }
 	multiply_variable = { kb_placepay3 = 0.1 }
 	multiply_variable = { kb_winpay3 = 0.1 }
 	set_variable = { kb_winpay4 = kb_total }
-	multiply_variable = { kb_winpay4 = 8 }
+	multiply_variable = { kb_winpay4 = 9.3 }
 	divide_variable = { kb_winpay4 = kb_weight4 }
 	round_variable = kb_winpay4
-	clamp_variable = { var = kb_winpay4 min = 11 max = 100 }
+	clamp_variable = { var = kb_winpay4 min = 11 max = 600 }
 	set_variable = { kb_placepay4 = kb_winpay4 }
-	multiply_variable = { kb_placepay4 = 0.16 }
-	add_to_variable = { kb_placepay4 = 9 }
+	multiply_variable = { kb_placepay4 = 0.12 }
+	add_to_variable = { kb_placepay4 = 8 }
 	round_variable = kb_placepay4
+	clamp_variable = { var = kb_placepay4 min = 11 max = 80 }
 	multiply_variable = { kb_placepay4 = 0.1 }
 	multiply_variable = { kb_winpay4 = 0.1 }
 	set_variable = { kb_winpay5 = kb_total }
-	multiply_variable = { kb_winpay5 = 8 }
+	multiply_variable = { kb_winpay5 = 9.3 }
 	divide_variable = { kb_winpay5 = kb_weight5 }
 	round_variable = kb_winpay5
-	clamp_variable = { var = kb_winpay5 min = 11 max = 100 }
+	clamp_variable = { var = kb_winpay5 min = 11 max = 600 }
 	set_variable = { kb_placepay5 = kb_winpay5 }
-	multiply_variable = { kb_placepay5 = 0.16 }
-	add_to_variable = { kb_placepay5 = 9 }
+	multiply_variable = { kb_placepay5 = 0.12 }
+	add_to_variable = { kb_placepay5 = 8 }
 	round_variable = kb_placepay5
+	clamp_variable = { var = kb_placepay5 min = 11 max = 80 }
 	multiply_variable = { kb_placepay5 = 0.1 }
 	multiply_variable = { kb_winpay5 = 0.1 }
 	set_variable = { kb_winpay6 = kb_total }
-	multiply_variable = { kb_winpay6 = 8 }
+	multiply_variable = { kb_winpay6 = 9.3 }
 	divide_variable = { kb_winpay6 = kb_weight6 }
 	round_variable = kb_winpay6
-	clamp_variable = { var = kb_winpay6 min = 11 max = 100 }
+	clamp_variable = { var = kb_winpay6 min = 11 max = 600 }
 	set_variable = { kb_placepay6 = kb_winpay6 }
-	multiply_variable = { kb_placepay6 = 0.16 }
-	add_to_variable = { kb_placepay6 = 9 }
+	multiply_variable = { kb_placepay6 = 0.12 }
+	add_to_variable = { kb_placepay6 = 8 }
 	round_variable = kb_placepay6
+	clamp_variable = { var = kb_placepay6 min = 11 max = 80 }
 	multiply_variable = { kb_placepay6 = 0.1 }
 	multiply_variable = { kb_winpay6 = 0.1 }
 	set_variable = { kb_forecast1 = 1 }
@@ -3134,17 +3073,13 @@ YEF_KB_draw = {
 			multiply_variable = { kb_net = 2 }
 		}
 		else_if = {
-			limit = { check_variable = { kb_stake = 80 } }
+			limit = { check_variable = { kb_stake > 79 } }
 			multiply_variable = { kb_net = 4 }
 		}
 		set_variable = { kb_debit = kb_stake }
 		multiply_variable = { kb_debit = -1 }
-		if = {
-			limit = { NOT = { has_country_flag = kb_practice } }
-			add_political_power = kb_debit
-			set_country_flag = kb_unpaid
-		}
-		add_to_array = { kb_heat = kb_race }
+		add_political_power = kb_debit
+		set_country_flag = kb_unpaid
 		set_country_flag = kb_running
 	}
 }
@@ -3169,30 +3104,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank1 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight1 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight1 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight1 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight1 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight1 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight1 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight1 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight1 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight1 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight1 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight1 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight1 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight1 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight1 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight1 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight1 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight1 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight1 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight1 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight1 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight1 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight1 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight1 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight1 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight1 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight1 = 227 } }
 			set_variable = { kb_rank1 = 1 }
 		}
 		1 = {
@@ -3200,30 +3131,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank2 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight2 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight2 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight2 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight2 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight2 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight2 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight2 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight2 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight2 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight2 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight2 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight2 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight2 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight2 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight2 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight2 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight2 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight2 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight2 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight2 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight2 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight2 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight2 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight2 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight2 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight2 = 227 } }
 			set_variable = { kb_rank2 = 1 }
 		}
 		1 = {
@@ -3231,30 +3158,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank3 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight3 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight3 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight3 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight3 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight3 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight3 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight3 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight3 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight3 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight3 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight3 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight3 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight3 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight3 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight3 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight3 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight3 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight3 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight3 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight3 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight3 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight3 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight3 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight3 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight3 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight3 = 227 } }
 			set_variable = { kb_rank3 = 1 }
 		}
 		1 = {
@@ -3262,30 +3185,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank4 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight4 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight4 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight4 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight4 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight4 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight4 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight4 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight4 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight4 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight4 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight4 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight4 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight4 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight4 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight4 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight4 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight4 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight4 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight4 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight4 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight4 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight4 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight4 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight4 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight4 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight4 = 227 } }
 			set_variable = { kb_rank4 = 1 }
 		}
 		1 = {
@@ -3293,30 +3212,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank5 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight5 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight5 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight5 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight5 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight5 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight5 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight5 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight5 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight5 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight5 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight5 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight5 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight5 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight5 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight5 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight5 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight5 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight5 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight5 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight5 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight5 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight5 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight5 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight5 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight5 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight5 = 227 } }
 			set_variable = { kb_rank5 = 1 }
 		}
 		1 = {
@@ -3324,30 +3239,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank6 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight6 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight6 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight6 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight6 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight6 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight6 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight6 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight6 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight6 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight6 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight6 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight6 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight6 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight6 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight6 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight6 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight6 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight6 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight6 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight6 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight6 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight6 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight6 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight6 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight6 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight6 = 227 } }
 			set_variable = { kb_rank6 = 1 }
 		}
 	}
@@ -3357,30 +3268,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank1 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight1 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight1 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight1 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight1 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight1 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight1 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight1 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight1 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight1 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight1 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight1 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight1 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight1 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight1 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight1 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight1 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight1 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight1 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight1 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight1 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight1 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight1 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight1 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight1 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight1 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight1 = 227 } }
 			set_variable = { kb_rank1 = 2 }
 		}
 		1 = {
@@ -3388,30 +3295,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank2 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight2 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight2 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight2 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight2 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight2 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight2 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight2 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight2 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight2 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight2 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight2 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight2 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight2 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight2 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight2 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight2 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight2 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight2 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight2 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight2 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight2 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight2 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight2 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight2 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight2 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight2 = 227 } }
 			set_variable = { kb_rank2 = 2 }
 		}
 		1 = {
@@ -3419,30 +3322,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank3 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight3 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight3 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight3 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight3 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight3 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight3 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight3 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight3 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight3 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight3 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight3 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight3 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight3 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight3 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight3 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight3 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight3 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight3 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight3 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight3 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight3 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight3 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight3 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight3 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight3 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight3 = 227 } }
 			set_variable = { kb_rank3 = 2 }
 		}
 		1 = {
@@ -3450,30 +3349,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank4 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight4 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight4 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight4 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight4 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight4 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight4 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight4 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight4 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight4 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight4 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight4 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight4 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight4 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight4 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight4 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight4 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight4 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight4 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight4 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight4 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight4 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight4 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight4 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight4 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight4 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight4 = 227 } }
 			set_variable = { kb_rank4 = 2 }
 		}
 		1 = {
@@ -3481,30 +3376,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank5 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight5 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight5 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight5 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight5 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight5 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight5 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight5 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight5 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight5 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight5 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight5 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight5 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight5 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight5 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight5 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight5 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight5 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight5 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight5 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight5 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight5 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight5 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight5 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight5 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight5 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight5 = 227 } }
 			set_variable = { kb_rank5 = 2 }
 		}
 		1 = {
@@ -3512,30 +3403,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank6 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight6 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight6 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight6 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight6 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight6 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight6 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight6 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight6 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight6 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight6 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight6 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight6 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight6 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight6 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight6 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight6 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight6 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight6 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight6 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight6 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight6 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight6 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight6 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight6 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight6 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight6 = 227 } }
 			set_variable = { kb_rank6 = 2 }
 		}
 	}
@@ -3545,30 +3432,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank1 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight1 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight1 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight1 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight1 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight1 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight1 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight1 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight1 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight1 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight1 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight1 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight1 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight1 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight1 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight1 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight1 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight1 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight1 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight1 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight1 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight1 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight1 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight1 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight1 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight1 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight1 = 227 } }
 			set_variable = { kb_rank1 = 3 }
 		}
 		1 = {
@@ -3576,30 +3459,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank2 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight2 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight2 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight2 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight2 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight2 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight2 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight2 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight2 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight2 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight2 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight2 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight2 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight2 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight2 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight2 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight2 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight2 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight2 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight2 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight2 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight2 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight2 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight2 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight2 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight2 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight2 = 227 } }
 			set_variable = { kb_rank2 = 3 }
 		}
 		1 = {
@@ -3607,30 +3486,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank3 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight3 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight3 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight3 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight3 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight3 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight3 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight3 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight3 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight3 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight3 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight3 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight3 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight3 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight3 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight3 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight3 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight3 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight3 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight3 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight3 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight3 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight3 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight3 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight3 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight3 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight3 = 227 } }
 			set_variable = { kb_rank3 = 3 }
 		}
 		1 = {
@@ -3638,30 +3513,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank4 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight4 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight4 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight4 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight4 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight4 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight4 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight4 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight4 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight4 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight4 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight4 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight4 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight4 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight4 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight4 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight4 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight4 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight4 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight4 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight4 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight4 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight4 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight4 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight4 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight4 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight4 = 227 } }
 			set_variable = { kb_rank4 = 3 }
 		}
 		1 = {
@@ -3669,30 +3540,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank5 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight5 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight5 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight5 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight5 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight5 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight5 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight5 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight5 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight5 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight5 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight5 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight5 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight5 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight5 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight5 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight5 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight5 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight5 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight5 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight5 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight5 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight5 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight5 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight5 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight5 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight5 = 227 } }
 			set_variable = { kb_rank5 = 3 }
 		}
 		1 = {
@@ -3700,30 +3567,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank6 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight6 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight6 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight6 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight6 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight6 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight6 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight6 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight6 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight6 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight6 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight6 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight6 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight6 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight6 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight6 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight6 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight6 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight6 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight6 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight6 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight6 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight6 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight6 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight6 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight6 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight6 = 227 } }
 			set_variable = { kb_rank6 = 3 }
 		}
 	}
@@ -3733,30 +3596,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank1 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight1 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight1 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight1 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight1 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight1 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight1 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight1 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight1 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight1 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight1 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight1 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight1 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight1 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight1 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight1 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight1 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight1 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight1 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight1 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight1 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight1 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight1 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight1 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight1 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight1 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight1 = 227 } }
 			set_variable = { kb_rank1 = 4 }
 		}
 		1 = {
@@ -3764,30 +3623,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank2 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight2 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight2 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight2 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight2 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight2 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight2 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight2 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight2 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight2 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight2 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight2 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight2 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight2 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight2 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight2 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight2 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight2 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight2 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight2 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight2 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight2 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight2 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight2 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight2 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight2 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight2 = 227 } }
 			set_variable = { kb_rank2 = 4 }
 		}
 		1 = {
@@ -3795,30 +3650,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank3 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight3 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight3 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight3 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight3 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight3 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight3 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight3 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight3 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight3 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight3 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight3 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight3 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight3 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight3 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight3 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight3 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight3 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight3 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight3 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight3 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight3 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight3 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight3 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight3 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight3 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight3 = 227 } }
 			set_variable = { kb_rank3 = 4 }
 		}
 		1 = {
@@ -3826,30 +3677,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank4 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight4 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight4 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight4 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight4 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight4 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight4 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight4 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight4 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight4 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight4 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight4 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight4 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight4 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight4 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight4 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight4 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight4 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight4 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight4 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight4 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight4 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight4 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight4 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight4 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight4 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight4 = 227 } }
 			set_variable = { kb_rank4 = 4 }
 		}
 		1 = {
@@ -3857,30 +3704,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank5 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight5 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight5 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight5 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight5 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight5 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight5 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight5 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight5 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight5 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight5 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight5 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight5 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight5 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight5 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight5 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight5 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight5 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight5 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight5 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight5 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight5 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight5 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight5 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight5 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight5 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight5 = 227 } }
 			set_variable = { kb_rank5 = 4 }
 		}
 		1 = {
@@ -3888,30 +3731,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank6 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight6 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight6 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight6 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight6 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight6 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight6 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight6 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight6 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight6 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight6 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight6 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight6 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight6 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight6 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight6 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight6 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight6 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight6 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight6 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight6 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight6 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight6 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight6 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight6 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight6 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight6 = 227 } }
 			set_variable = { kb_rank6 = 4 }
 		}
 	}
@@ -3921,30 +3760,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank1 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight1 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight1 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight1 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight1 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight1 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight1 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight1 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight1 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight1 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight1 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight1 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight1 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight1 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight1 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight1 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight1 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight1 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight1 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight1 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight1 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight1 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight1 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight1 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight1 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight1 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight1 = 227 } }
 			set_variable = { kb_rank1 = 5 }
 		}
 		1 = {
@@ -3952,30 +3787,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank2 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight2 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight2 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight2 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight2 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight2 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight2 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight2 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight2 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight2 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight2 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight2 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight2 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight2 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight2 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight2 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight2 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight2 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight2 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight2 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight2 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight2 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight2 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight2 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight2 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight2 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight2 = 227 } }
 			set_variable = { kb_rank2 = 5 }
 		}
 		1 = {
@@ -3983,30 +3814,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank3 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight3 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight3 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight3 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight3 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight3 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight3 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight3 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight3 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight3 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight3 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight3 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight3 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight3 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight3 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight3 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight3 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight3 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight3 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight3 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight3 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight3 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight3 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight3 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight3 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight3 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight3 = 227 } }
 			set_variable = { kb_rank3 = 5 }
 		}
 		1 = {
@@ -4014,30 +3841,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank4 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight4 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight4 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight4 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight4 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight4 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight4 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight4 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight4 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight4 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight4 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight4 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight4 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight4 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight4 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight4 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight4 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight4 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight4 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight4 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight4 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight4 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight4 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight4 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight4 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight4 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight4 = 227 } }
 			set_variable = { kb_rank4 = 5 }
 		}
 		1 = {
@@ -4045,30 +3868,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank5 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight5 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight5 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight5 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight5 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight5 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight5 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight5 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight5 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight5 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight5 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight5 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight5 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight5 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight5 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight5 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight5 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight5 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight5 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight5 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight5 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight5 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight5 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight5 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight5 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight5 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight5 = 227 } }
 			set_variable = { kb_rank5 = 5 }
 		}
 		1 = {
@@ -4076,30 +3895,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank6 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight6 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight6 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight6 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight6 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight6 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight6 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight6 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight6 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight6 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight6 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight6 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight6 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight6 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight6 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight6 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight6 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight6 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight6 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight6 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight6 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight6 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight6 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight6 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight6 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight6 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight6 = 227 } }
 			set_variable = { kb_rank6 = 5 }
 		}
 	}
@@ -4109,30 +3924,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank1 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight1 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight1 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight1 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight1 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight1 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight1 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight1 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight1 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight1 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight1 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight1 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight1 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight1 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight1 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight1 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight1 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight1 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight1 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight1 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight1 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight1 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight1 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight1 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight1 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight1 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight1 = 227 } }
 			set_variable = { kb_rank1 = 6 }
 		}
 		1 = {
@@ -4140,30 +3951,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank2 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight2 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight2 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight2 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight2 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight2 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight2 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight2 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight2 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight2 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight2 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight2 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight2 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight2 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight2 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight2 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight2 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight2 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight2 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight2 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight2 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight2 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight2 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight2 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight2 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight2 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight2 = 227 } }
 			set_variable = { kb_rank2 = 6 }
 		}
 		1 = {
@@ -4171,30 +3978,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank3 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight3 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight3 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight3 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight3 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight3 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight3 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight3 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight3 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight3 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight3 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight3 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight3 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight3 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight3 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight3 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight3 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight3 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight3 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight3 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight3 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight3 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight3 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight3 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight3 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight3 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight3 = 227 } }
 			set_variable = { kb_rank3 = 6 }
 		}
 		1 = {
@@ -4202,30 +4005,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank4 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight4 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight4 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight4 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight4 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight4 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight4 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight4 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight4 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight4 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight4 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight4 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight4 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight4 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight4 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight4 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight4 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight4 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight4 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight4 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight4 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight4 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight4 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight4 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight4 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight4 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight4 = 227 } }
 			set_variable = { kb_rank4 = 6 }
 		}
 		1 = {
@@ -4233,30 +4032,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank5 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight5 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight5 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight5 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight5 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight5 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight5 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight5 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight5 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight5 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight5 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight5 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight5 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight5 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight5 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight5 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight5 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight5 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight5 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight5 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight5 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight5 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight5 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight5 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight5 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight5 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight5 = 227 } }
 			set_variable = { kb_rank5 = 6 }
 		}
 		1 = {
@@ -4264,30 +4059,26 @@ YEF_KB_roll = {
 				factor = 0
 				check_variable = { kb_rank6 > 0 }
 			}
-			modifier = {
-				factor = 3
-				check_variable = { kb_weight6 = 3 }
-			}
-			modifier = {
-				factor = 4
-				check_variable = { kb_weight6 = 4 }
-			}
-			modifier = {
-				factor = 5
-				check_variable = { kb_weight6 = 5 }
-			}
-			modifier = {
-				factor = 7
-				check_variable = { kb_weight6 = 7 }
-			}
-			modifier = {
-				factor = 9
-				check_variable = { kb_weight6 = 9 }
-			}
-			modifier = {
-				factor = 12
-				check_variable = { kb_weight6 = 12 }
-			}
+			modifier = { factor = 6 check_variable = { kb_weight6 = 6 } }
+			modifier = { factor = 7 check_variable = { kb_weight6 = 7 } }
+			modifier = { factor = 9 check_variable = { kb_weight6 = 9 } }
+			modifier = { factor = 11 check_variable = { kb_weight6 = 11 } }
+			modifier = { factor = 13 check_variable = { kb_weight6 = 13 } }
+			modifier = { factor = 16 check_variable = { kb_weight6 = 16 } }
+			modifier = { factor = 19 check_variable = { kb_weight6 = 19 } }
+			modifier = { factor = 23 check_variable = { kb_weight6 = 23 } }
+			modifier = { factor = 28 check_variable = { kb_weight6 = 28 } }
+			modifier = { factor = 34 check_variable = { kb_weight6 = 34 } }
+			modifier = { factor = 41 check_variable = { kb_weight6 = 41 } }
+			modifier = { factor = 50 check_variable = { kb_weight6 = 50 } }
+			modifier = { factor = 60 check_variable = { kb_weight6 = 60 } }
+			modifier = { factor = 73 check_variable = { kb_weight6 = 73 } }
+			modifier = { factor = 88 check_variable = { kb_weight6 = 88 } }
+			modifier = { factor = 106 check_variable = { kb_weight6 = 106 } }
+			modifier = { factor = 128 check_variable = { kb_weight6 = 128 } }
+			modifier = { factor = 155 check_variable = { kb_weight6 = 155 } }
+			modifier = { factor = 188 check_variable = { kb_weight6 = 188 } }
+			modifier = { factor = 227 check_variable = { kb_weight6 = 227 } }
 			set_variable = { kb_rank6 = 6 }
 		}
 	}
@@ -4826,7 +4617,8 @@ YEF_KB_roll = {
 	}
 	if = {
 		limit = { has_country_flag = YEFkb_book }
-		YEF_KB_book = yes
+		if = { limit = { check_variable = { kb_sheet = 1 } } YEF_KB_hall = yes }
+		else = { YEF_KB_book = yes }
 	}
 }
 
@@ -4839,57 +4631,78 @@ YEF_KB_finish = {
 		add_to_variable = { kb_return = kb_stake }
 		add_political_power = kb_return
 		if = {
-			limit = { check_variable = { kb_net < 0 } check_variable = { kb_stake > 20 } has_political_power < 0 }
-			if = { limit = { has_idea = YEF_KB_debt } remove_ideas = YEF_KB_debt }
-			if = {
-				limit = { check_variable = { kb_stake = 80 } }
-				add_timed_idea = { idea = YEF_KB_debt days = 60 }
+			limit = { check_variable = { kb_stake > 0 } }
+			set_variable = { kb_ticket_face = kb_stake }
+			set_variable = { kb_ticket_net = kb_net }
+			if = { limit = { has_country_flag = kb_practice } YEF_KB_post = { BANK = practice } }
+			else = {
+				YEF_KB_post = { BANK = home }
+				YEF_KB_post = { BANK = total }
 			}
-			else = { add_timed_idea = { idea = YEF_KB_debt days = 30 } }
 		}
 		if = {
-			limit = {
-				OR = {
-					check_variable = { kb_race = 2 }
-					check_variable = { kb_race = 7 }
-					check_variable = { kb_race = 12 }
-					check_variable = { kb_race = 17 }
-					check_variable = { kb_race = 22 }
-					check_variable = { kb_race = 27 }
-					check_variable = { kb_race = 32 }
-					check_variable = { kb_race = 37 }
-					check_variable = { kb_race = 42 }
-					check_variable = { kb_race = 47 }
+			limit = { NOT = { has_country_flag = kb_practice } }
+			if = {
+				limit = { check_variable = { kb_net < 0 } check_variable = { kb_stake > 20 } has_political_power < 0
+					# 已有超过30日的惩罚时，双倍档不得缩短期限。
+					OR = {
+						check_variable = { kb_stake > 79 }
+						NOT = { has_country_flag = YEF_KB_long_debt }
+						NOT = { has_idea = YEF_KB_debt }
+					}
 				}
+				if = { limit = { has_idea = YEF_KB_debt } remove_ideas = YEF_KB_debt }
+				if = {
+					limit = { check_variable = { kb_stake > 79 } }
+					set_country_flag = { flag = YEF_KB_long_debt days = 30 }
+					add_timed_idea = { idea = YEF_KB_debt days = 60 }
+				}
+				else = { add_timed_idea = { idea = YEF_KB_debt days = 30 } }
 			}
-			set_country_flag = kb_bonus_derby
 			if = {
-				limit = { has_idea = YEF_KB_derby }
-				remove_ideas = YEF_KB_derby
+				limit = {
+					OR = {
+						check_variable = { kb_race = 2 }
+						check_variable = { kb_race = 7 }
+						check_variable = { kb_race = 12 }
+						check_variable = { kb_race = 17 }
+						check_variable = { kb_race = 22 }
+						check_variable = { kb_race = 27 }
+						check_variable = { kb_race = 32 }
+						check_variable = { kb_race = 37 }
+						check_variable = { kb_race = 42 }
+						check_variable = { kb_race = 47 }
+					}
+				}
+				set_country_flag = kb_bonus_derby
+				if = {
+					limit = { has_idea = YEF_KB_derby }
+					remove_ideas = YEF_KB_derby
+				}
+				add_timed_idea = { idea = YEF_KB_derby days = 30 }
 			}
-			add_timed_idea = { idea = YEF_KB_derby days = 30 }
-		}
-		if = {
-			limit = {
-				check_variable = { kb_mode = 1 }
-				check_variable = { kb_place = 1 }
-				check_variable = { kb_wo > 7.99 }
-			}
-			set_country_flag = kb_bonus_upset
 			if = {
-				limit = { has_idea = YEF_KB_upset }
-				remove_ideas = YEF_KB_upset
+				limit = {
+					check_variable = { kb_mode = 1 }
+					check_variable = { kb_place = 1 }
+					check_variable = { kb_wo > 7.99 }
+				}
+				set_country_flag = kb_bonus_upset
+				if = {
+					limit = { has_idea = YEF_KB_upset }
+					remove_ideas = YEF_KB_upset
+				}
+				add_timed_idea = { idea = YEF_KB_upset days = 30 }
 			}
-			add_timed_idea = { idea = YEF_KB_upset days = 30 }
-		}
-		if = {
-			limit = { has_country_flag = kb_crown }
-			set_country_flag = kb_bonus_crown
 			if = {
-				limit = { has_idea = YEF_KB_crown }
-				remove_ideas = YEF_KB_crown
+				limit = { has_country_flag = kb_crown }
+				set_country_flag = kb_bonus_crown
+				if = {
+					limit = { has_idea = YEF_KB_crown }
+					remove_ideas = YEF_KB_crown
+				}
+				add_timed_idea = { idea = YEF_KB_crown days = 90 }
 			}
-			add_timed_idea = { idea = YEF_KB_crown days = 90 }
 		}
 	}
 }
@@ -4901,13 +4714,13 @@ YEF_KB_reset = {
 		set_variable = { kb_laureate = kb_winner_id }
 		country_event = { id = YEFJAPflavor.4 }
 	}
-	clear_array = kb_heat
 	if = {
 		limit = { has_active_mission = YEF_KB_meeting }
 		remove_mission = YEF_KB_meeting
 	}
-	clr_country_flag = kb_practice
 	YEF_KB_finish = yes
+	clr_country_flag = kb_practice
+	clr_country_flag = kb_crown
 	clr_country_flag = kb_ask
 	clr_country_flag = kb_bonus_derby
 	clr_country_flag = kb_bonus_upset
@@ -10921,23 +10734,25 @@ YEF_KB_arc_calendar = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = kb_arc_invited }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = kb_arc_open }
 			OR = {
-				AND = { date > 1938.08.31 date < 1938.09.02 }
-				AND = { date > 1939.08.31 date < 1939.09.02 }
-				AND = { date > 1940.08.31 date < 1940.09.02 }
-				AND = { date > 1941.08.31 date < 1941.09.02 }
-				AND = { date > 1942.08.31 date < 1942.09.02 }
-				AND = { date > 1943.08.31 date < 1943.09.02 }
-				AND = { date > 1944.08.31 date < 1944.09.02 }
-				AND = { date > 1945.08.31 date < 1945.09.02 }
-				AND = { date > 1946.08.31 date < 1946.09.02 }
-				AND = { date > 1947.08.31 date < 1947.09.02 }
+				AND = { date > 1938.08.31 date < 1938.10.01 }
+				AND = { date > 1939.08.31 date < 1939.10.01 }
+				AND = { date > 1940.08.31 date < 1940.10.01 }
+				AND = { date > 1941.08.31 date < 1941.10.01 }
+				AND = { date > 1942.08.31 date < 1942.10.01 }
+				AND = { date > 1943.08.31 date < 1943.10.01 }
+				AND = { date > 1944.08.31 date < 1944.10.01 }
+				AND = { date > 1945.08.31 date < 1945.10.01 }
+				AND = { date > 1946.08.31 date < 1946.10.01 }
+				AND = { date > 1947.08.31 date < 1947.10.01 }
 			}
 			has_completed_focus = JAP_Far_Friends_No_Matter_Colors
 		}
 		if = {
 			limit = {
-				date > 1938.08.31 date < 1938.09.02
+				date > 1938.08.31 date < 1938.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1938 } }
 				check_variable = { kb_nderby_id_1938 > 0 }
 				check_variable = { kb_spring_id_1938 > 0 }
@@ -10953,7 +10768,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1939.08.31 date < 1939.09.02
+				date > 1939.08.31 date < 1939.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1939 } }
 				check_variable = { kb_nderby_id_1939 > 0 }
 				check_variable = { kb_spring_id_1939 > 0 }
@@ -10969,7 +10784,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1940.08.31 date < 1940.09.02
+				date > 1940.08.31 date < 1940.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1940 } }
 				check_variable = { kb_nderby_id_1940 > 0 }
 				check_variable = { kb_spring_id_1940 > 0 }
@@ -10985,7 +10800,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1941.08.31 date < 1941.09.02
+				date > 1941.08.31 date < 1941.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1941 } }
 				check_variable = { kb_nderby_id_1941 > 0 }
 				check_variable = { kb_spring_id_1941 > 0 }
@@ -11001,7 +10816,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1942.08.31 date < 1942.09.02
+				date > 1942.08.31 date < 1942.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1942 } }
 				check_variable = { kb_nderby_id_1942 > 0 }
 				check_variable = { kb_spring_id_1942 > 0 }
@@ -11017,7 +10832,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1943.08.31 date < 1943.09.02
+				date > 1943.08.31 date < 1943.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1943 } }
 				check_variable = { kb_nderby_id_1943 > 0 }
 				check_variable = { kb_spring_id_1943 > 0 }
@@ -11033,7 +10848,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1944.08.31 date < 1944.09.02
+				date > 1944.08.31 date < 1944.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1944 } }
 				check_variable = { kb_nderby_id_1944 > 0 }
 				check_variable = { kb_spring_id_1944 > 0 }
@@ -11049,7 +10864,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1945.08.31 date < 1945.09.02
+				date > 1945.08.31 date < 1945.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1945 } }
 				check_variable = { kb_nderby_id_1945 > 0 }
 				check_variable = { kb_spring_id_1945 > 0 }
@@ -11065,7 +10880,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1946.08.31 date < 1946.09.02
+				date > 1946.08.31 date < 1946.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1946 } }
 				check_variable = { kb_nderby_id_1946 > 0 }
 				check_variable = { kb_spring_id_1946 > 0 }
@@ -11081,7 +10896,7 @@ YEF_KB_arc_calendar = {
 		}
 		if = {
 			limit = {
-				date > 1947.08.31 date < 1947.09.02
+				date > 1947.08.31 date < 1947.10.01
 				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1947 } }
 				check_variable = { kb_nderby_id_1947 > 0 }
 				check_variable = { kb_spring_id_1947 > 0 }
@@ -11116,8 +10931,7 @@ YEF_KB_arc_calendar = {
 		clr_country_flag = kb_arc_open
 		if = {
 			limit = { has_country_flag = kb_arc_entered }
-			YEF_KB_arc_run = yes
-			country_event = { id = YEFJAPflavor.3 }
+			YEF_Arc_start = yes
 		}
 	}
 }
@@ -11137,56 +10951,476 @@ YEF_KB_arc_profile = {
 	set_variable = { kb_arc_kick = kb_kick }
 }
 
-YEF_KB_arc_run = {
+# 隆尚：0 出马表，1 上坡，2 最终弯道，3 冲线，4 确定着顺。
+YEF_Arc_start = {
+	set_country_flag = kb_arc_live
+	set_variable = { arc_phase = 0 }
+	set_variable = { arc_ticket = 12 }
+	set_variable = { arc_cost = 0 }
+	set_variable = { arc_net = 0 }
+	set_variable = { arc_energy = 3 }
+	set_variable = { arc_group = 2 }
+	set_variable = { arc_blocked = 0 }
+	set_variable = { arc_photo = 0 }
 	random_list = {
 		55 = { set_variable = { kb_arc_wet = 0 } }
 		45 = { set_variable = { kb_arc_wet = 1 } }
 	}
-	set_variable = { kb_arc_score = kb_arc_speed }
-	add_to_variable = { kb_arc_score = kb_arc_stamina }
-	add_to_variable = { kb_arc_score = kb_arc_kick }
+	if = { limit = { check_variable = { kb_arc_stamina > 7 } } add_to_variable = { arc_energy = 1 } }
+	if = { limit = { check_variable = { kb_arc_plan = 2 } } add_to_variable = { arc_energy = 1 } }
+}
+
+YEF_Arc_gate = {
 	if = {
-		limit = { check_variable = { kb_arc_wet = 1 } }
-		add_to_variable = { kb_arc_score = kb_arc_stamina }
-		if = { limit = { check_variable = { kb_arc_plan = 2 } } add_to_variable = { kb_arc_score = 4 } }
+		limit = { check_variable = { arc_phase = 0 } }
+		set_variable = { arc_phase = 1 }
+		set_variable = { arc_net = arc_cost }
+		multiply_variable = { arc_net = -1 }
+		if = { limit = { NOT = { has_country_flag = kb_arc_trial } } add_political_power = arc_net }
+		random_list = { 1 = { set_variable = { arc_pace = 0 } } 1 = { set_variable = { arc_pace = 1 } } }
+		set_variable = { arc_score12 = kb_arc_speed }
+		add_to_variable = { arc_score12 = kb_arc_stamina }
+		add_to_variable = { arc_score12 = kb_arc_kick }
+		if = { limit = { check_variable = { kb_arc_wet = 1 } check_variable = { kb_arc_plan = 2 } } add_to_variable = { arc_score12 = 3 } }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } check_variable = { kb_arc_plan = 1 } } add_to_variable = { arc_score12 = 3 } }
+	}
+}
+
+YEF_Arc_bend = {
+	set_variable = { arc_phase = 2 }
+	if = {
+		limit = { check_variable = { arc_group = 1 } }
+		add_to_variable = { arc_energy = -2 }
+		add_to_variable = { arc_score12 = 2 }
+		if = { limit = { check_variable = { arc_pace = 0 } } add_to_variable = { arc_score12 = 3 } }
+		random_list = { 70 = { set_variable = { arc_gap = 1 } } 30 = { set_variable = { arc_gap = 0 } } }
 	}
 	else = {
-		add_to_variable = { kb_arc_score = kb_arc_kick }
-		if = { limit = { check_variable = { kb_arc_plan = 1 } } add_to_variable = { kb_arc_score = 3 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score12 = 4 } }
+		if = { limit = { check_variable = { kb_arc_kick > 7 } } add_to_variable = { arc_score12 = 1 } }
+		random_list = { 35 = { set_variable = { arc_gap = 1 } } 65 = { set_variable = { arc_gap = 0 } } }
 	}
-	random_list = {
-		5 = {
-			modifier = { factor = 2 check_variable = { kb_arc_score > 27 } }
-			modifier = { factor = 2 check_variable = { kb_arc_score > 31 } }
-			modifier = { factor = 2 check_variable = { kb_arc_score > 35 } }
-			set_variable = { kb_arc_place = 1 }
-		}
-		15 = {
-			modifier = { factor = 2 check_variable = { kb_arc_score > 29 } }
-			random_list = {
-				1 = { set_variable = { kb_arc_place = 2 } }
-				1 = { set_variable = { kb_arc_place = 3 } }
+	if = { limit = { check_variable = { kb_arc_wet = 1 } } add_to_variable = { arc_energy = -1 } }
+}
+
+YEF_Arc_sprint = {
+	if = {
+		limit = { check_variable = { arc_phase = 2 } }
+		set_variable = { arc_phase = 3 }
+		if = {
+			limit = { check_variable = { arc_inside = 1 } }
+			if = {
+				limit = { check_variable = { arc_gap = 1 } }
+				random_list = { 85 = { add_to_variable = { arc_score12 = 4 } } 15 = { set_variable = { arc_blocked = 1 } } }
 			}
+			else = { random_list = { 35 = { add_to_variable = { arc_score12 = 5 } } 65 = { set_variable = { arc_blocked = 1 } } } }
+			if = { limit = { check_variable = { arc_blocked = 1 } } add_to_variable = { arc_score12 = -4 } }
 		}
-		80 = {
-			random_list = {
-				1 = { set_variable = { kb_arc_place = 4 } }
-				1 = { set_variable = { kb_arc_place = 5 } }
-				1 = { set_variable = { kb_arc_place = 6 } }
-				1 = { set_variable = { kb_arc_place = 7 } }
-				1 = { set_variable = { kb_arc_place = 8 } }
-				1 = { set_variable = { kb_arc_place = 9 } }
-				1 = { set_variable = { kb_arc_place = 10 } }
-				1 = { set_variable = { kb_arc_place = 11 } }
-				1 = { set_variable = { kb_arc_place = 12 } }
+		else = {
+			add_to_variable = { arc_energy = -2 }
+			add_to_variable = { arc_score12 = 3 }
+		}
+		if = { limit = { check_variable = { arc_energy < 0 } } add_to_variable = { arc_score12 = -5 } }
+		else_if = { limit = { check_variable = { arc_energy > 1 } } add_to_variable = { arc_score12 = 1 } }
+
+		# Ardan
+		set_variable = { arc_score1 = 26 }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } } add_to_variable = { arc_score1 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 0 } } add_to_variable = { arc_score1 = 2 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score1 = arc_form }
+		# Prince Chevalier
+		set_variable = { arc_score2 = 29 }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } } add_to_variable = { arc_score2 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 0 } } add_to_variable = { arc_score2 = 2 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score2 = arc_form }
+		# Pirette
+		set_variable = { arc_score3 = 27 }
+		if = { limit = { check_variable = { kb_arc_wet = 1 } } add_to_variable = { arc_score3 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score3 = 1 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score3 = arc_form }
+		# Souverain
+		set_variable = { arc_score4 = 28 }
+		if = { limit = { check_variable = { kb_arc_wet = 1 } } add_to_variable = { arc_score4 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score4 = 1 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score4 = arc_form }
+		# Caracalla
+		set_variable = { arc_score5 = 30 }
+		if = { limit = { check_variable = { kb_arc_wet = 1 } } add_to_variable = { arc_score5 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score5 = 2 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score5 = arc_form }
+		# Chanteur
+		set_variable = { arc_score6 = 26 }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } } add_to_variable = { arc_score6 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score6 = 1 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score6 = arc_form }
+		# Marsyas
+		set_variable = { arc_score7 = 25 }
+		if = { limit = { check_variable = { kb_arc_wet = 1 } } add_to_variable = { arc_score7 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score7 = 2 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score7 = arc_form }
+		# Airborne
+		set_variable = { arc_score8 = 27 }
+		if = { limit = { check_variable = { kb_arc_wet = 1 } } add_to_variable = { arc_score8 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score8 = 1 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score8 = arc_form }
+		# Steady Aim
+		set_variable = { arc_score9 = 25 }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } } add_to_variable = { arc_score9 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score9 = 2 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score9 = arc_form }
+		# Bright News
+		set_variable = { arc_score10 = 25 }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } } add_to_variable = { arc_score10 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 0 } } add_to_variable = { arc_score10 = 2 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score10 = arc_form }
+		# Gladiolo
+		set_variable = { arc_score11 = 25 }
+		if = { limit = { check_variable = { kb_arc_wet = 0 } } add_to_variable = { arc_score11 = 2 } }
+		if = { limit = { check_variable = { arc_pace = 1 } } add_to_variable = { arc_score11 = 1 } }
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score11 = arc_form }
+		# JAPAN
+		random_list = { 1 = { set_variable = { arc_form = -5 } } 1 = { set_variable = { arc_form = -3 } } 1 = { set_variable = { arc_form = -2 } } 1 = { set_variable = { arc_form = -1 } } 1 = { set_variable = { arc_form = 0 } } 1 = { set_variable = { arc_form = 1 } } 1 = { set_variable = { arc_form = 2 } } 1 = { set_variable = { arc_form = 3 } } 1 = { set_variable = { arc_form = 5 } } }
+		add_to_variable = { arc_score12 = arc_form }
+		# 整分相同由终点摄影细分。随机轮转余数保证十二个结果互异。
+		random_list = { 1 = { set_variable = { arc_offset = 1 } } 1 = { set_variable = { arc_offset = 2 } } 1 = { set_variable = { arc_offset = 3 } } 1 = { set_variable = { arc_offset = 4 } } 1 = { set_variable = { arc_offset = 5 } } 1 = { set_variable = { arc_offset = 6 } } 1 = { set_variable = { arc_offset = 7 } } 1 = { set_variable = { arc_offset = 8 } } 1 = { set_variable = { arc_offset = 9 } } 1 = { set_variable = { arc_offset = 10 } } 1 = { set_variable = { arc_offset = 11 } } 1 = { set_variable = { arc_offset = 12 } } }
+		set_variable = { arc_time1 = arc_score1 }
+		multiply_variable = { arc_time1 = 16 }
+		add_to_variable = { arc_time1 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank1 = 1 }
+		set_variable = { arc_time2 = arc_score2 }
+		multiply_variable = { arc_time2 = 16 }
+		add_to_variable = { arc_time2 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank2 = 1 }
+		set_variable = { arc_time3 = arc_score3 }
+		multiply_variable = { arc_time3 = 16 }
+		add_to_variable = { arc_time3 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank3 = 1 }
+		set_variable = { arc_time4 = arc_score4 }
+		multiply_variable = { arc_time4 = 16 }
+		add_to_variable = { arc_time4 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank4 = 1 }
+		set_variable = { arc_time5 = arc_score5 }
+		multiply_variable = { arc_time5 = 16 }
+		add_to_variable = { arc_time5 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank5 = 1 }
+		set_variable = { arc_time6 = arc_score6 }
+		multiply_variable = { arc_time6 = 16 }
+		add_to_variable = { arc_time6 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank6 = 1 }
+		set_variable = { arc_time7 = arc_score7 }
+		multiply_variable = { arc_time7 = 16 }
+		add_to_variable = { arc_time7 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank7 = 1 }
+		set_variable = { arc_time8 = arc_score8 }
+		multiply_variable = { arc_time8 = 16 }
+		add_to_variable = { arc_time8 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank8 = 1 }
+		set_variable = { arc_time9 = arc_score9 }
+		multiply_variable = { arc_time9 = 16 }
+		add_to_variable = { arc_time9 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank9 = 1 }
+		set_variable = { arc_time10 = arc_score10 }
+		multiply_variable = { arc_time10 = 16 }
+		add_to_variable = { arc_time10 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank10 = 1 }
+		set_variable = { arc_time11 = arc_score11 }
+		multiply_variable = { arc_time11 = 16 }
+		add_to_variable = { arc_time11 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank11 = 1 }
+		set_variable = { arc_time12 = arc_score12 }
+		multiply_variable = { arc_time12 = 16 }
+		add_to_variable = { arc_time12 = arc_offset }
+		add_to_variable = { arc_offset = 5 }
+		if = { limit = { check_variable = { arc_offset > 12 } } add_to_variable = { arc_offset = -12 } }
+		set_variable = { arc_rank12 = 1 }
+		if = { limit = { check_variable = { arc_time1 > arc_time2 } } add_to_variable = { arc_rank2 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time3 } } add_to_variable = { arc_rank3 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time4 } } add_to_variable = { arc_rank4 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time5 } } add_to_variable = { arc_rank5 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time6 } } add_to_variable = { arc_rank6 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time7 } } add_to_variable = { arc_rank7 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time1 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank1 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time3 } } add_to_variable = { arc_rank3 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time4 } } add_to_variable = { arc_rank4 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time5 } } add_to_variable = { arc_rank5 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time6 } } add_to_variable = { arc_rank6 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time7 } } add_to_variable = { arc_rank7 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time2 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank2 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time4 } } add_to_variable = { arc_rank4 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time5 } } add_to_variable = { arc_rank5 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time6 } } add_to_variable = { arc_rank6 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time7 } } add_to_variable = { arc_rank7 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time3 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank3 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time5 } } add_to_variable = { arc_rank5 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time6 } } add_to_variable = { arc_rank6 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time7 } } add_to_variable = { arc_rank7 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time4 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank4 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time6 } } add_to_variable = { arc_rank6 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time7 } } add_to_variable = { arc_rank7 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time5 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank5 = 1 } }
+		if = { limit = { check_variable = { arc_time6 > arc_time7 } } add_to_variable = { arc_rank7 = 1 } } else = { add_to_variable = { arc_rank6 = 1 } }
+		if = { limit = { check_variable = { arc_time6 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank6 = 1 } }
+		if = { limit = { check_variable = { arc_time6 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank6 = 1 } }
+		if = { limit = { check_variable = { arc_time6 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank6 = 1 } }
+		if = { limit = { check_variable = { arc_time6 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank6 = 1 } }
+		if = { limit = { check_variable = { arc_time6 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank6 = 1 } }
+		if = { limit = { check_variable = { arc_time7 > arc_time8 } } add_to_variable = { arc_rank8 = 1 } } else = { add_to_variable = { arc_rank7 = 1 } }
+		if = { limit = { check_variable = { arc_time7 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank7 = 1 } }
+		if = { limit = { check_variable = { arc_time7 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank7 = 1 } }
+		if = { limit = { check_variable = { arc_time7 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank7 = 1 } }
+		if = { limit = { check_variable = { arc_time7 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank7 = 1 } }
+		if = { limit = { check_variable = { arc_time8 > arc_time9 } } add_to_variable = { arc_rank9 = 1 } } else = { add_to_variable = { arc_rank8 = 1 } }
+		if = { limit = { check_variable = { arc_time8 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank8 = 1 } }
+		if = { limit = { check_variable = { arc_time8 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank8 = 1 } }
+		if = { limit = { check_variable = { arc_time8 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank8 = 1 } }
+		if = { limit = { check_variable = { arc_time9 > arc_time10 } } add_to_variable = { arc_rank10 = 1 } } else = { add_to_variable = { arc_rank9 = 1 } }
+		if = { limit = { check_variable = { arc_time9 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank9 = 1 } }
+		if = { limit = { check_variable = { arc_time9 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank9 = 1 } }
+		if = { limit = { check_variable = { arc_time10 > arc_time11 } } add_to_variable = { arc_rank11 = 1 } } else = { add_to_variable = { arc_rank10 = 1 } }
+		if = { limit = { check_variable = { arc_time10 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank10 = 1 } }
+		if = { limit = { check_variable = { arc_time11 > arc_time12 } } add_to_variable = { arc_rank12 = 1 } } else = { add_to_variable = { arc_rank11 = 1 } }
+		if = { limit = { check_variable = { arc_rank1 = 1 } } set_variable = { arc_winner = 1 } set_variable = { arc_best = arc_score1 } set_variable = { arc_odds = 16 } }
+		if = { limit = { check_variable = { arc_rank1 = 2 } } set_variable = { arc_second = 1 } set_variable = { arc_next = arc_score1 } }
+		if = { limit = { check_variable = { arc_rank2 = 1 } } set_variable = { arc_winner = 2 } set_variable = { arc_best = arc_score2 } set_variable = { arc_odds = 4 } }
+		if = { limit = { check_variable = { arc_rank2 = 2 } } set_variable = { arc_second = 2 } set_variable = { arc_next = arc_score2 } }
+		if = { limit = { check_variable = { arc_rank3 = 1 } } set_variable = { arc_winner = 3 } set_variable = { arc_best = arc_score3 } set_variable = { arc_odds = 16 } }
+		if = { limit = { check_variable = { arc_rank3 = 2 } } set_variable = { arc_second = 3 } set_variable = { arc_next = arc_score3 } }
+		if = { limit = { check_variable = { arc_rank4 = 1 } } set_variable = { arc_winner = 4 } set_variable = { arc_best = arc_score4 } set_variable = { arc_odds = 9 } }
+		if = { limit = { check_variable = { arc_rank4 = 2 } } set_variable = { arc_second = 4 } set_variable = { arc_next = arc_score4 } }
+		if = { limit = { check_variable = { arc_rank5 = 1 } } set_variable = { arc_winner = 5 } set_variable = { arc_best = arc_score5 } set_variable = { arc_odds = 3 } }
+		if = { limit = { check_variable = { arc_rank5 = 2 } } set_variable = { arc_second = 5 } set_variable = { arc_next = arc_score5 } }
+		if = { limit = { check_variable = { arc_rank6 = 1 } } set_variable = { arc_winner = 6 } set_variable = { arc_best = arc_score6 } set_variable = { arc_odds = 28 } }
+		if = { limit = { check_variable = { arc_rank6 = 2 } } set_variable = { arc_second = 6 } set_variable = { arc_next = arc_score6 } }
+		if = { limit = { check_variable = { arc_rank7 = 1 } } set_variable = { arc_winner = 7 } set_variable = { arc_best = arc_score7 } set_variable = { arc_odds = 45 } }
+		if = { limit = { check_variable = { arc_rank7 = 2 } } set_variable = { arc_second = 7 } set_variable = { arc_next = arc_score7 } }
+		if = { limit = { check_variable = { arc_rank8 = 1 } } set_variable = { arc_winner = 8 } set_variable = { arc_best = arc_score8 } set_variable = { arc_odds = 16 } }
+		if = { limit = { check_variable = { arc_rank8 = 2 } } set_variable = { arc_second = 8 } set_variable = { arc_next = arc_score8 } }
+		if = { limit = { check_variable = { arc_rank9 = 1 } } set_variable = { arc_winner = 9 } set_variable = { arc_best = arc_score9 } set_variable = { arc_odds = 32 } }
+		if = { limit = { check_variable = { arc_rank9 = 2 } } set_variable = { arc_second = 9 } set_variable = { arc_next = arc_score9 } }
+		if = { limit = { check_variable = { arc_rank10 = 1 } } set_variable = { arc_winner = 10 } set_variable = { arc_best = arc_score10 } set_variable = { arc_odds = 32 } }
+		if = { limit = { check_variable = { arc_rank10 = 2 } } set_variable = { arc_second = 10 } set_variable = { arc_next = arc_score10 } }
+		if = { limit = { check_variable = { arc_rank11 = 1 } } set_variable = { arc_winner = 11 } set_variable = { arc_best = arc_score11 } set_variable = { arc_odds = 55 } }
+		if = { limit = { check_variable = { arc_rank11 = 2 } } set_variable = { arc_second = 11 } set_variable = { arc_next = arc_score11 } }
+		if = { limit = { check_variable = { arc_rank12 = 1 } } set_variable = { arc_winner = 12 } set_variable = { arc_best = arc_score12 } set_variable = { arc_odds = 4 } }
+		if = { limit = { check_variable = { arc_rank12 = 2 } } set_variable = { arc_second = 12 } set_variable = { arc_next = arc_score12 } }
+		if = { limit = { check_variable = { arc_best = arc_next } } set_variable = { arc_photo = 1 } }
+		set_variable = { kb_arc_place = arc_rank12 }
+	}
+}
+
+YEF_Arc_judge = {
+	if = {
+		limit = { check_variable = { arc_phase = 3 } }
+		set_variable = { arc_phase = 4 }
+		if = {
+			limit = { check_variable = { arc_winner = arc_ticket } }
+			set_variable = { arc_pay = arc_cost }
+			multiply_variable = { arc_pay = arc_odds }
+			add_to_variable = { arc_net = arc_pay }
+			if = { limit = { NOT = { has_country_flag = kb_arc_trial } } add_political_power = arc_pay }
+		}
+
+		if = {
+			limit = { NOT = { has_country_flag = kb_arc_trial } }
+			add_to_variable = { kb_starts^kb_arc_id = 1 }
+			if = { limit = { check_variable = { kb_arc_place = 1 } } add_to_variable = { kb_wins^kb_arc_id = 1 } }
+			if = { limit = { check_variable = { kb_arc_place < 4 } } add_to_variable = { kb_podium^kb_arc_id = 1 } }
+			if = {
+				limit = { check_variable = { arc_cost > 0 } }
+				set_variable = { kb_ticket_face = arc_cost }
+				set_variable = { kb_ticket_net = arc_net }
+				YEF_KB_post = { BANK = paris }
+				YEF_KB_post = { BANK = total }
 			}
+			set_country_flag = kb_arc_finished
 		}
+	}
+}
+
+# 仅在兑付时记账。实付 = 出票 + 追缴，派彩含退还本金。
+YEF_KB_post = {
+	add_to_variable = { kb_$BANK$_count = 1 }
+	add_to_variable = { kb_$BANK$_face = kb_ticket_face }
+	add_to_variable = { kb_$BANK$_spent = kb_ticket_face }
+	add_to_variable = { kb_$BANK$_net = kb_ticket_net }
+	set_variable = { kb_ticket_balance = kb_ticket_face }
+	add_to_variable = { kb_ticket_balance = kb_ticket_net }
+	if = {
+		limit = { check_variable = { kb_ticket_net > 0 } }
+		add_to_variable = { kb_$BANK$_hits = 1 }
+		add_to_variable = { kb_$BANK$_paid = kb_ticket_balance }
+		set_variable = { kb_$BANK$_streak = 0 }
+		if = {
+			limit = { check_variable = { kb_ticket_net > kb_$BANK$_best } }
+			set_variable = { kb_$BANK$_best = kb_ticket_net }
+		}
+	}
+	else = {
+		if = {
+			limit = { check_variable = { kb_ticket_balance < 0 } }
+			subtract_from_variable = { kb_$BANK$_extra = kb_ticket_balance }
+			subtract_from_variable = { kb_$BANK$_spent = kb_ticket_balance }
+		}
+		add_to_variable = { kb_$BANK$_streak = 1 }
+		if = {
+			limit = { check_variable = { kb_$BANK$_streak > kb_$BANK$_longest } }
+			set_variable = { kb_$BANK$_longest = kb_$BANK$_streak }
+		}
+		if = {
+			limit = { check_variable = { kb_ticket_net < kb_$BANK$_worst } }
+			set_variable = { kb_$BANK$_worst = kb_ticket_net }
+		}
+	}
+}
+
+YEF_KB_balance = {
+	if = { limit = { check_variable = { kb_account = 0 } } YEF_KB_read_balance = { BANK = total } }
+	if = { limit = { check_variable = { kb_account = 1 } } YEF_KB_read_balance = { BANK = home } }
+	if = { limit = { check_variable = { kb_account = 2 } } YEF_KB_read_balance = { BANK = paris } }
+	if = { limit = { check_variable = { kb_account = 3 } } YEF_KB_read_balance = { BANK = practice } }
+}
+
+YEF_KB_read_balance = {
+	set_variable = { kb_display_spent = kb_$BANK$_spent }
+	set_variable = { kb_display_paid = kb_$BANK$_paid }
+	set_variable = { kb_display_net = kb_$BANK$_net }
+	set_variable = { kb_display_count = kb_$BANK$_count }
+	set_variable = { kb_display_hits = kb_$BANK$_hits }
+	set_variable = { kb_display_face = kb_$BANK$_face }
+	set_variable = { kb_display_extra = kb_$BANK$_extra }
+	set_variable = { kb_display_best = kb_$BANK$_best }
+	set_variable = { kb_display_worst = kb_$BANK$_worst }
+	set_variable = { kb_display_streak = kb_$BANK$_streak }
+	set_variable = { kb_display_longest = kb_$BANK$_longest }
+}
+
+# 用历年名录与生涯战绩重建，不另设永久获奖标记。
+YEF_KB_hall = {
+	clear_array = kb_honour1
+	set_variable = { kb_cursor1 = 0 }
+	clear_array = kb_honour2
+	set_variable = { kb_cursor2 = 0 }
+	clear_array = kb_honour3
+	set_variable = { kb_cursor3 = 0 }
+	clear_array = kb_honour4
+	set_variable = { kb_cursor4 = 0 }
+	clear_array = kb_honour5
+	set_variable = { kb_cursor5 = 0 }
+	set_variable = { kb_saved_year = kb_year }
+	set_variable = { kb_year = 1938 }
+	while_loop_effect = {
+		limit = { check_variable = { kb_year < 1948 } }
+		YEF_KB_book = yes
+		if = {
+			limit = { check_variable = { kb_champ6 > 0 } }
+			add_to_array = { kb_honour1 = kb_champ6 }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_champ2 > 0 }
+				check_variable = { kb_champ2 = kb_champ5 }
+				NOT = { is_in_array = { array = kb_honour2 value = kb_champ2 } }
+			}
+			add_to_array = { kb_honour2 = kb_champ2 }
+		}
+		add_to_variable = { kb_year = 1 }
+	}
+	set_variable = { kb_year = kb_saved_year }
+	set_variable = { kb_scan = 1 }
+	while_loop_effect = {
+		limit = { check_variable = { kb_scan < kb_starts^num } check_variable = { kb_scan < 229 } }
+		if = {
+			limit = {
+				check_variable = { kb_starts^kb_scan > 2 }
+				check_variable = { kb_starts^kb_scan = kb_wins^kb_scan }
+			}
+			add_to_array = { kb_honour3 = kb_scan }
+		}
+		if = {
+			limit = { check_variable = { kb_wins^kb_scan > 4 } }
+			add_to_array = { kb_honour4 = kb_scan }
+		}
+		add_to_variable = { kb_scan = 1 }
 	}
 	if = {
-		limit = { NOT = { has_country_flag = kb_arc_trial } }
-		add_to_variable = { kb_starts^kb_arc_id = 1 }
-		if = { limit = { check_variable = { kb_arc_place = 1 } } add_to_variable = { kb_wins^kb_arc_id = 1 } }
-		if = { limit = { check_variable = { kb_arc_place < 4 } } add_to_variable = { kb_podium^kb_arc_id = 1 } }
-		set_country_flag = kb_arc_finished
+		limit = { has_country_flag = kb_arc_finished check_variable = { kb_arc_place = 1 } }
+		add_to_array = { kb_honour5 = kb_arc_id }
+	}
+	YEF_KB_show_honour = { ROW = 1 }
+	YEF_KB_show_honour = { ROW = 2 }
+	YEF_KB_show_honour = { ROW = 3 }
+	YEF_KB_show_honour = { ROW = 4 }
+	YEF_KB_show_honour = { ROW = 5 }
+}
+
+# 暂用名录中的马名查表。返回名录时恢复原年份。
+YEF_KB_show_honour = {
+	set_variable = { kb_champ$ROW$ = 0 }
+	set_variable = { kb_index$ROW$ = 0 }
+	set_variable = { kb_count$ROW$ = kb_honour$ROW$^num }
+	if = {
+		limit = { check_variable = { kb_count$ROW$ > 0 } }
+		if = {
+			limit = { NOT = { check_variable = { kb_cursor$ROW$ < kb_count$ROW$ } } }
+			set_variable = { kb_cursor$ROW$ = 0 }
+		}
+		set_variable = { kb_champ$ROW$ = kb_honour$ROW$^kb_cursor$ROW$ }
+		set_variable = { kb_index$ROW$ = kb_cursor$ROW$ }
+		add_to_variable = { kb_index$ROW$ = 1 }
+		set_variable = { kb_hall_runs$ROW$ = kb_starts^kb_champ$ROW$ }
+		set_variable = { kb_hall_wins$ROW$ = kb_wins^kb_champ$ROW$ }
 	}
 }

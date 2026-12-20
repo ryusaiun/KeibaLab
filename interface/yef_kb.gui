@@ -1,874 +1,5 @@
 guiTypes = {
 	containerWindowType = {
-		name = "kb_heat_entry"
-		position = { x = 0 y = 0 }
-		size = { width = 740 height = 264 }
-		iconType = {
-			name = "kb1_1_1"
-			spriteType = "GFX_kb1_1_1"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_1_2"
-			spriteType = "GFX_kb1_1_2"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_1_3"
-			spriteType = "GFX_kb1_1_3"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_1_4"
-			spriteType = "GFX_kb1_1_4"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_1"
-			spriteType = "GFX_kb1_2_1"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_2"
-			spriteType = "GFX_kb1_2_2"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_3"
-			spriteType = "GFX_kb1_2_3"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_4"
-			spriteType = "GFX_kb1_2_4"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_1"
-			spriteType = "GFX_kb1_3_1"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_2"
-			spriteType = "GFX_kb1_3_2"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_3"
-			spriteType = "GFX_kb1_3_3"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_4"
-			spriteType = "GFX_kb1_3_4"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_1"
-			spriteType = "GFX_kb1_4_1"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_2"
-			spriteType = "GFX_kb1_4_2"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_3"
-			spriteType = "GFX_kb1_4_3"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_4"
-			spriteType = "GFX_kb1_4_4"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_1"
-			spriteType = "GFX_kb1_5_1"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_2"
-			spriteType = "GFX_kb1_5_2"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_3"
-			spriteType = "GFX_kb1_5_3"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_4"
-			spriteType = "GFX_kb1_5_4"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_1"
-			spriteType = "GFX_kb1_6_1"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_2"
-			spriteType = "GFX_kb1_6_2"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_3"
-			spriteType = "GFX_kb1_6_3"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_4"
-			spriteType = "GFX_kb1_6_4"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_1"
-			spriteType = "GFX_kb2_1_1"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_2"
-			spriteType = "GFX_kb2_1_2"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_3"
-			spriteType = "GFX_kb2_1_3"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_4"
-			spriteType = "GFX_kb2_1_4"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_1"
-			spriteType = "GFX_kb2_2_1"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_2"
-			spriteType = "GFX_kb2_2_2"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_3"
-			spriteType = "GFX_kb2_2_3"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_4"
-			spriteType = "GFX_kb2_2_4"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_1"
-			spriteType = "GFX_kb2_3_1"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_2"
-			spriteType = "GFX_kb2_3_2"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_3"
-			spriteType = "GFX_kb2_3_3"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_4"
-			spriteType = "GFX_kb2_3_4"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_1"
-			spriteType = "GFX_kb2_4_1"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_2"
-			spriteType = "GFX_kb2_4_2"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_3"
-			spriteType = "GFX_kb2_4_3"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_4"
-			spriteType = "GFX_kb2_4_4"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_1"
-			spriteType = "GFX_kb2_5_1"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_2"
-			spriteType = "GFX_kb2_5_2"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_3"
-			spriteType = "GFX_kb2_5_3"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_4"
-			spriteType = "GFX_kb2_5_4"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_1"
-			spriteType = "GFX_kb2_6_1"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_2"
-			spriteType = "GFX_kb2_6_2"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_3"
-			spriteType = "GFX_kb2_6_3"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_4"
-			spriteType = "GFX_kb2_6_4"
-			position = { x = 0 y = 44 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_1"
-			spriteType = "GFX_kb3_1_1"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_2"
-			spriteType = "GFX_kb3_1_2"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_3"
-			spriteType = "GFX_kb3_1_3"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_4"
-			spriteType = "GFX_kb3_1_4"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_1"
-			spriteType = "GFX_kb3_2_1"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_2"
-			spriteType = "GFX_kb3_2_2"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_3"
-			spriteType = "GFX_kb3_2_3"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_4"
-			spriteType = "GFX_kb3_2_4"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_1"
-			spriteType = "GFX_kb3_3_1"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_2"
-			spriteType = "GFX_kb3_3_2"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_3"
-			spriteType = "GFX_kb3_3_3"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_4"
-			spriteType = "GFX_kb3_3_4"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_1"
-			spriteType = "GFX_kb3_4_1"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_2"
-			spriteType = "GFX_kb3_4_2"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_3"
-			spriteType = "GFX_kb3_4_3"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_4"
-			spriteType = "GFX_kb3_4_4"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_1"
-			spriteType = "GFX_kb3_5_1"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_2"
-			spriteType = "GFX_kb3_5_2"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_3"
-			spriteType = "GFX_kb3_5_3"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_4"
-			spriteType = "GFX_kb3_5_4"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_1"
-			spriteType = "GFX_kb3_6_1"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_2"
-			spriteType = "GFX_kb3_6_2"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_3"
-			spriteType = "GFX_kb3_6_3"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_4"
-			spriteType = "GFX_kb3_6_4"
-			position = { x = 0 y = 88 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_1"
-			spriteType = "GFX_kb4_1_1"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_2"
-			spriteType = "GFX_kb4_1_2"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_3"
-			spriteType = "GFX_kb4_1_3"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_4"
-			spriteType = "GFX_kb4_1_4"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_1"
-			spriteType = "GFX_kb4_2_1"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_2"
-			spriteType = "GFX_kb4_2_2"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_3"
-			spriteType = "GFX_kb4_2_3"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_4"
-			spriteType = "GFX_kb4_2_4"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_1"
-			spriteType = "GFX_kb4_3_1"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_2"
-			spriteType = "GFX_kb4_3_2"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_3"
-			spriteType = "GFX_kb4_3_3"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_4"
-			spriteType = "GFX_kb4_3_4"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_1"
-			spriteType = "GFX_kb4_4_1"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_2"
-			spriteType = "GFX_kb4_4_2"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_3"
-			spriteType = "GFX_kb4_4_3"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_4"
-			spriteType = "GFX_kb4_4_4"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_1"
-			spriteType = "GFX_kb4_5_1"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_2"
-			spriteType = "GFX_kb4_5_2"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_3"
-			spriteType = "GFX_kb4_5_3"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_4"
-			spriteType = "GFX_kb4_5_4"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_1"
-			spriteType = "GFX_kb4_6_1"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_2"
-			spriteType = "GFX_kb4_6_2"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_3"
-			spriteType = "GFX_kb4_6_3"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_4"
-			spriteType = "GFX_kb4_6_4"
-			position = { x = 0 y = 132 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_1"
-			spriteType = "GFX_kb5_1_1"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_2"
-			spriteType = "GFX_kb5_1_2"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_3"
-			spriteType = "GFX_kb5_1_3"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_4"
-			spriteType = "GFX_kb5_1_4"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_1"
-			spriteType = "GFX_kb5_2_1"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_2"
-			spriteType = "GFX_kb5_2_2"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_3"
-			spriteType = "GFX_kb5_2_3"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_4"
-			spriteType = "GFX_kb5_2_4"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_1"
-			spriteType = "GFX_kb5_3_1"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_2"
-			spriteType = "GFX_kb5_3_2"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_3"
-			spriteType = "GFX_kb5_3_3"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_4"
-			spriteType = "GFX_kb5_3_4"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_1"
-			spriteType = "GFX_kb5_4_1"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_2"
-			spriteType = "GFX_kb5_4_2"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_3"
-			spriteType = "GFX_kb5_4_3"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_4"
-			spriteType = "GFX_kb5_4_4"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_1"
-			spriteType = "GFX_kb5_5_1"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_2"
-			spriteType = "GFX_kb5_5_2"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_3"
-			spriteType = "GFX_kb5_5_3"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_4"
-			spriteType = "GFX_kb5_5_4"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_1"
-			spriteType = "GFX_kb5_6_1"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_2"
-			spriteType = "GFX_kb5_6_2"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_3"
-			spriteType = "GFX_kb5_6_3"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_4"
-			spriteType = "GFX_kb5_6_4"
-			position = { x = 0 y = 176 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_1"
-			spriteType = "GFX_kb6_1_1"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_2"
-			spriteType = "GFX_kb6_1_2"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_3"
-			spriteType = "GFX_kb6_1_3"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_4"
-			spriteType = "GFX_kb6_1_4"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_1"
-			spriteType = "GFX_kb6_2_1"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_2"
-			spriteType = "GFX_kb6_2_2"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_3"
-			spriteType = "GFX_kb6_2_3"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_4"
-			spriteType = "GFX_kb6_2_4"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_1"
-			spriteType = "GFX_kb6_3_1"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_2"
-			spriteType = "GFX_kb6_3_2"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_3"
-			spriteType = "GFX_kb6_3_3"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_4"
-			spriteType = "GFX_kb6_3_4"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_1"
-			spriteType = "GFX_kb6_4_1"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_2"
-			spriteType = "GFX_kb6_4_2"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_3"
-			spriteType = "GFX_kb6_4_3"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_4"
-			spriteType = "GFX_kb6_4_4"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_1"
-			spriteType = "GFX_kb6_5_1"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_2"
-			spriteType = "GFX_kb6_5_2"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_3"
-			spriteType = "GFX_kb6_5_3"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_4"
-			spriteType = "GFX_kb6_5_4"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_1"
-			spriteType = "GFX_kb6_6_1"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_2"
-			spriteType = "GFX_kb6_6_2"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_3"
-			spriteType = "GFX_kb6_6_3"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_4"
-			spriteType = "GFX_kb6_6_4"
-			position = { x = 0 y = 220 }
-			alwaystransparent = yes
-		}
-	}
-	containerWindowType = {
 		name = "YEF_KB_panel"
 		moveable = yes
 		orientation = center
@@ -963,14 +94,6 @@ guiTypes = {
 			buttonText = "YEF_KB_6"
 			pdx_tooltip = "YEF_KB_6"
 			buttonFont = "hoi_18mbs"
-		}
-		gridBoxType = {
-			name = "kb_heat_grid"
-			position = { x = 150 y = 230 }
-			size = { width = 740 height = 264 }
-			slotsize = { width = 740 height = 264 }
-			max_slots_horizontal = 1
-			max_slots_vertical = 1
 		}
 		instantTextBoxType = {
 			name = "kb_card1"
@@ -1153,8 +276,24 @@ guiTypes = {
 			position = { x = 25 y = 18 }
 			font = "hoi_18mbs"
 			text = "kb_bookhead"
-			maxWidth = 440
+			maxWidth = 330
 			maxHeight = 30
+		}
+		buttonType = {
+			name = "YEF_KB_go_hall"
+			position = { x = 364 y = 8 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_go_hall"
+			pdx_tooltip = "YEF_KB_go_hall_tip"
+		}
+		buttonType = {
+			name = "YEF_KB_go_ledger"
+			position = { x = 504 y = 8 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_go_ledger"
+			pdx_tooltip = "YEF_KB_go_ledger_tip"
 		}
 		instantTextBoxType = {
 			name = "kb_bookyear"
@@ -1329,6 +468,14 @@ guiTypes = {
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_next"
 			buttonFont = "hoi_18mbs"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_arc_history"
+			position = { x = 299 y = 516 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_arc_history"
+			maxWidth = 451
+			maxHeight = 28
 		}
 		buttonType = {
 			name = "bookback"
@@ -1862,6 +1009,1147 @@ guiTypes = {
 			quadTextureSprite = "GFX_kb_key7"
 			buttonText = "YEF_arc_close"
 			buttonFont = "hoi_18mbs"
+		}
+	}
+
+	containerWindowType = {
+		name = "YEF_Arc_race"
+		moveable = yes
+		orientation = center
+		position = { x = -450 y = -350 }
+		size = { width = 900 height = 700 }
+		iconType = { name = "arc_grass" spriteType = "GFX_YEF_Arc_course" position = { x = 0 y = 0 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_event"
+			position = { x = 23 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_event"
+			maxWidth = 380
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_segment"
+			position = { x = 366 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_segment"
+			maxWidth = 235
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_weather"
+			position = { x = 631 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_weather"
+			maxWidth = 255
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_tote"
+			position = { x = 20 y = 630 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_tote"
+			maxWidth = 865
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_hill"
+			position = { x = 20 y = 630 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_hill"
+			maxWidth = 865
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_turn"
+			position = { x = 20 y = 630 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_turn"
+			maxWidth = 865
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_wire"
+			position = { x = 20 y = 630 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_wire"
+			maxWidth = 865
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_final"
+			position = { x = 20 y = 630 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_final"
+			maxWidth = 867
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_lane1"
+			position = { x = 20 y = 202 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane1"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form1"
+			position = { x = 251 y = 202 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form1"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price1"
+			position = { x = 731 y = 202 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price1"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank1"
+			position = { x = 202 y = 202 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank1"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount1" spriteType = "GFX_YEF_Arc_idle1" position = { x = 182 y = 194 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane2"
+			position = { x = 20 y = 238 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane2"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form2"
+			position = { x = 251 y = 238 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form2"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price2"
+			position = { x = 731 y = 238 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price2"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank2"
+			position = { x = 202 y = 238 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank2"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount2" spriteType = "GFX_YEF_Arc_idle2" position = { x = 182 y = 230 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane3"
+			position = { x = 20 y = 274 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane3"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form3"
+			position = { x = 251 y = 274 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form3"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price3"
+			position = { x = 731 y = 274 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price3"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank3"
+			position = { x = 202 y = 274 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank3"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount3" spriteType = "GFX_YEF_Arc_idle3" position = { x = 182 y = 266 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane4"
+			position = { x = 20 y = 310 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane4"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form4"
+			position = { x = 251 y = 310 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form4"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price4"
+			position = { x = 731 y = 310 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price4"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank4"
+			position = { x = 202 y = 310 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank4"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount4" spriteType = "GFX_YEF_Arc_idle4" position = { x = 182 y = 302 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane5"
+			position = { x = 20 y = 346 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane5"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form5"
+			position = { x = 251 y = 346 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form5"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price5"
+			position = { x = 731 y = 346 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price5"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank5"
+			position = { x = 202 y = 346 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank5"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount5" spriteType = "GFX_YEF_Arc_idle5" position = { x = 182 y = 338 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane6"
+			position = { x = 20 y = 382 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane6"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form6"
+			position = { x = 251 y = 382 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form6"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price6"
+			position = { x = 731 y = 382 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price6"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank6"
+			position = { x = 202 y = 382 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank6"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount6" spriteType = "GFX_YEF_Arc_idle6" position = { x = 182 y = 374 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane7"
+			position = { x = 20 y = 418 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane7"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form7"
+			position = { x = 251 y = 418 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form7"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price7"
+			position = { x = 731 y = 418 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price7"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank7"
+			position = { x = 202 y = 418 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank7"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount7" spriteType = "GFX_YEF_Arc_idle7" position = { x = 182 y = 410 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane8"
+			position = { x = 20 y = 454 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane8"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form8"
+			position = { x = 251 y = 454 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form8"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price8"
+			position = { x = 731 y = 454 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price8"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank8"
+			position = { x = 202 y = 454 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank8"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount8" spriteType = "GFX_YEF_Arc_idle8" position = { x = 182 y = 446 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane9"
+			position = { x = 20 y = 490 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane9"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form9"
+			position = { x = 251 y = 490 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form9"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price9"
+			position = { x = 731 y = 490 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price9"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank9"
+			position = { x = 202 y = 490 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank9"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount9" spriteType = "GFX_YEF_Arc_idle9" position = { x = 182 y = 482 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane10"
+			position = { x = 20 y = 526 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane10"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form10"
+			position = { x = 251 y = 526 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form10"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price10"
+			position = { x = 731 y = 526 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price10"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank10"
+			position = { x = 202 y = 526 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank10"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount10" spriteType = "GFX_YEF_Arc_idle10" position = { x = 182 y = 518 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane11"
+			position = { x = 20 y = 562 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane11"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form11"
+			position = { x = 251 y = 562 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form11"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price11"
+			position = { x = 731 y = 562 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price11"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank11"
+			position = { x = 202 y = 562 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank11"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount11" spriteType = "GFX_YEF_Arc_idle11" position = { x = 182 y = 554 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_lane12"
+			position = { x = 20 y = 598 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_lane12"
+			maxWidth = 160
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_form12"
+			position = { x = 251 y = 598 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_form12"
+			maxWidth = 474
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_price12"
+			position = { x = 731 y = 598 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_price12"
+			maxWidth = 74
+			maxHeight = 26
+		}
+		instantTextBoxType = {
+			name = "arc_rank12"
+			position = { x = 202 y = 598 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_rank12"
+			maxWidth = 625
+			maxHeight = 26
+		}
+		iconType = { name = "arc_mount12" spriteType = "GFX_YEF_Arc_idle12" position = { x = 182 y = 590 } alwaystransparent = yes }
+		buttonType = {
+			name = "arc_prev"
+			position = { x = 18 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_prev"
+			pdx_tooltip = "YEF_arc_prev_tt"
+		}
+		buttonType = {
+			name = "arc_next"
+			position = { x = 159 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_next"
+			pdx_tooltip = "YEF_arc_next_tt"
+		}
+		buttonType = {
+			name = "arc_stake"
+			position = { x = 362 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_stake"
+			pdx_tooltip = "YEF_arc_stake_tt"
+		}
+		buttonType = {
+			name = "arc_break"
+			position = { x = 751 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_break"
+			pdx_tooltip = "YEF_arc_break_tt"
+		}
+		buttonType = {
+			name = "arc_press"
+			position = { x = 18 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_press"
+			pdx_tooltip = "YEF_arc_press_tt"
+		}
+		buttonType = {
+			name = "arc_wait"
+			position = { x = 751 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_wait"
+			pdx_tooltip = "YEF_arc_wait_tt"
+		}
+		buttonType = {
+			name = "arc_rail"
+			position = { x = 18 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_rail"
+			pdx_tooltip = "YEF_arc_rail_tt"
+		}
+		buttonType = {
+			name = "arc_wide"
+			position = { x = 751 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_wide"
+			pdx_tooltip = "YEF_arc_wide_tt"
+		}
+		buttonType = {
+			name = "arc_photo_btn"
+			position = { x = 751 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_photo_btn"
+			pdx_tooltip = "YEF_arc_photo_btn_tt"
+		}
+		buttonType = {
+			name = "arc_done"
+			position = { x = 751 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_done"
+			pdx_tooltip = "YEF_arc_done_tt"
+		}
+		buttonType = {
+			name = "arc_stop"
+			position = { x = 602 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_stop"
+			pdx_tooltip = "YEF_arc_stop_tt"
+		}
+	}
+
+	containerWindowType = {
+		name = "YEF_KB_hall_panel"
+		moveable = yes
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		iconType = {
+			name = "YEF_KB_hall_bg"
+			spriteType = "GFX_YEF_KB_hall"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_heading"
+			position = { x = 30 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_heading"
+			maxWidth = 400
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_date"
+			position = { x = 572 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_date"
+			maxWidth = 300
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col1"
+			position = { x = 50 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col1"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col2"
+			position = { x = 184 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col2"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col3"
+			position = { x = 416 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col3"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col4"
+			position = { x = 626 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col4"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col5"
+			position = { x = 756 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col5"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title1"
+			position = { x = 51 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title1"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule1"
+			position = { x = 183 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule1"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse1"
+			position = { x = 414 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse1"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record1"
+			position = { x = 619 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record1"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty1"
+			position = { x = 414 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty1"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more1"
+			position = { x = 747 y = 266 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more1"
+			pdx_tooltip = "YEF_KB_hall_more1_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title2"
+			position = { x = 51 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title2"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule2"
+			position = { x = 183 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule2"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse2"
+			position = { x = 414 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse2"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record2"
+			position = { x = 619 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record2"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty2"
+			position = { x = 414 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty2"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more2"
+			position = { x = 747 y = 313 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more2"
+			pdx_tooltip = "YEF_KB_hall_more2_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title3"
+			position = { x = 51 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title3"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule3"
+			position = { x = 183 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule3"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse3"
+			position = { x = 414 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse3"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record3"
+			position = { x = 619 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record3"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty3"
+			position = { x = 414 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty3"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more3"
+			position = { x = 747 y = 360 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more3"
+			pdx_tooltip = "YEF_KB_hall_more3_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title4"
+			position = { x = 51 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title4"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule4"
+			position = { x = 183 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule4"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse4"
+			position = { x = 414 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse4"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record4"
+			position = { x = 619 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record4"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty4"
+			position = { x = 414 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty4"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more4"
+			position = { x = 747 y = 407 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more4"
+			pdx_tooltip = "YEF_KB_hall_more4_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title5"
+			position = { x = 51 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title5"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule5"
+			position = { x = 183 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule5"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse5"
+			position = { x = 414 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse5"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record5"
+			position = { x = 619 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record5"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty5"
+			position = { x = 414 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty5"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more5"
+			position = { x = 747 y = 454 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more5"
+			pdx_tooltip = "YEF_KB_hall_more5_tip"
+		}
+		buttonType = {
+			name = "YEF_KB_hall_money"
+			position = { x = 23 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_money"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_hint"
+			position = { x = 199 y = 516 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_hint"
+			maxWidth = 525
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_return"
+			position = { x = 747 y = 507 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_return"
+		}
+	}
+
+	containerWindowType = {
+		name = "YEF_KB_ledger_panel"
+		moveable = yes
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		iconType = {
+			name = "YEF_KB_ledger_bg"
+			spriteType = "GFX_YEF_KB_ledger"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_heading"
+			position = { x = 30 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_heading"
+			maxWidth = 400
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_type"
+			position = { x = 554 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_type"
+			maxWidth = 320
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_spent"
+			position = { x = 46 y = 241 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_spent"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_spent"
+			position = { x = 33 y = 280 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_spent"
+			maxWidth = 251
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_paid"
+			position = { x = 338 y = 241 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_paid"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_paid"
+			position = { x = 325 y = 280 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_paid"
+			maxWidth = 251
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_net"
+			position = { x = 630 y = 241 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_net"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_net"
+			position = { x = 617 y = 280 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_net"
+			maxWidth = 251
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_count"
+			position = { x = 34 y = 338 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_count"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_count"
+			position = { x = 269 y = 338 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_count"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_hits"
+			position = { x = 471 y = 338 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_hits"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_hits"
+			position = { x = 706 y = 338 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_hits"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_face"
+			position = { x = 34 y = 379 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_face"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_face"
+			position = { x = 269 y = 379 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_face"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_extra"
+			position = { x = 471 y = 379 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_extra"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_extra"
+			position = { x = 706 y = 379 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_extra"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_best"
+			position = { x = 34 y = 420 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_best"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_best"
+			position = { x = 269 y = 420 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_best"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_worst"
+			position = { x = 471 y = 420 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_worst"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_worst"
+			position = { x = 706 y = 420 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_worst"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_streak"
+			position = { x = 34 y = 461 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_streak"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_streak"
+			position = { x = 269 y = 461 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_streak"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_k_longest"
+			position = { x = 471 y = 461 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_k_longest"
+			maxWidth = 199
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_ledger_v_longest"
+			position = { x = 706 y = 461 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_ledger_v_longest"
+			maxWidth = 168
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_ledger_pick0"
+			position = { x = 20 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_ledger_pick0"
+			pdx_tooltip = "YEF_KB_ledger_pick0_tip"
+		}
+		buttonType = {
+			name = "YEF_KB_ledger_pick1"
+			position = { x = 164 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_ledger_pick1"
+			pdx_tooltip = "YEF_KB_ledger_pick1_tip"
+		}
+		buttonType = {
+			name = "YEF_KB_ledger_pick2"
+			position = { x = 308 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_ledger_pick2"
+			pdx_tooltip = "YEF_KB_ledger_pick2_tip"
+		}
+		buttonType = {
+			name = "YEF_KB_ledger_pick3"
+			position = { x = 452 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_ledger_pick3"
+			pdx_tooltip = "YEF_KB_ledger_pick3_tip"
+		}
+		buttonType = {
+			name = "YEF_KB_ledger_hall"
+			position = { x = 605 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_ledger_hall"
+		}
+		buttonType = {
+			name = "YEF_KB_ledger_return"
+			position = { x = 747 y = 507 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_ledger_return"
 		}
 	}
 }
