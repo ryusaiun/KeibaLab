@@ -4,8 +4,15 @@ scripted_gui = {
 		window_name = "YEF_KB_panel"
 		visible = {
 			has_country_flag = kb_open
-			NOT = { has_country_flag = yefkb_book }
+			NOT = { has_country_flag = YEFkb_book }
 			NOT = { has_country_flag = kb_reveal }
+		}
+		dynamic_lists = {
+			kb_heat_grid = {
+				array = kb_heat
+				entry_container = kb_heat_entry
+				change_scope = no
+			}
 		}
 		triggers = {
 			openbook_visible = {
@@ -784,15 +791,15 @@ scripted_gui = {
 					check_variable = { kb_mode = 0 }
 					AND = {
 						check_variable = { kb_stake = 5 }
-						has_political_power > 4
+						NOT = { has_political_power < 5 }
 					}
 					AND = {
 						check_variable = { kb_stake = 10 }
-						has_political_power > 9
+						NOT = { has_political_power < 10 }
 					}
 					AND = {
 						check_variable = { kb_stake = 20 }
-						has_political_power > 19
+						NOT = { has_political_power < 20 }
 					}
 				}
 			}
@@ -803,15 +810,15 @@ scripted_gui = {
 					check_variable = { kb_mode = 0 }
 					AND = {
 						check_variable = { kb_stake = 5 }
-						has_political_power > 4
+						NOT = { has_political_power < 5 }
 					}
 					AND = {
 						check_variable = { kb_stake = 10 }
-						has_political_power > 9
+						NOT = { has_political_power < 10 }
 					}
 					AND = {
 						check_variable = { kb_stake = 20 }
-						has_political_power > 19
+						NOT = { has_political_power < 20 }
 					}
 				}
 			}
@@ -822,15 +829,15 @@ scripted_gui = {
 					check_variable = { kb_mode = 0 }
 					AND = {
 						check_variable = { kb_stake = 5 }
-						has_political_power > 4
+						NOT = { has_political_power < 5 }
 					}
 					AND = {
 						check_variable = { kb_stake = 10 }
-						has_political_power > 9
+						NOT = { has_political_power < 10 }
 					}
 					AND = {
 						check_variable = { kb_stake = 20 }
-						has_political_power > 19
+						NOT = { has_political_power < 20 }
 					}
 				}
 			}
@@ -841,15 +848,15 @@ scripted_gui = {
 					check_variable = { kb_mode = 0 }
 					AND = {
 						check_variable = { kb_stake = 5 }
-						has_political_power > 4
+						NOT = { has_political_power < 5 }
 					}
 					AND = {
 						check_variable = { kb_stake = 10 }
-						has_political_power > 9
+						NOT = { has_political_power < 10 }
 					}
 					AND = {
 						check_variable = { kb_stake = 20 }
-						has_political_power > 19
+						NOT = { has_political_power < 20 }
 					}
 				}
 			}
@@ -860,15 +867,15 @@ scripted_gui = {
 					check_variable = { kb_mode = 0 }
 					AND = {
 						check_variable = { kb_stake = 5 }
-						has_political_power > 4
+						NOT = { has_political_power < 5 }
 					}
 					AND = {
 						check_variable = { kb_stake = 10 }
-						has_political_power > 9
+						NOT = { has_political_power < 10 }
 					}
 					AND = {
 						check_variable = { kb_stake = 20 }
-						has_political_power > 19
+						NOT = { has_political_power < 20 }
 					}
 				}
 			}
@@ -879,15 +886,15 @@ scripted_gui = {
 					check_variable = { kb_mode = 0 }
 					AND = {
 						check_variable = { kb_stake = 5 }
-						has_political_power > 4
+						NOT = { has_political_power < 5 }
 					}
 					AND = {
 						check_variable = { kb_stake = 10 }
-						has_political_power > 9
+						NOT = { has_political_power < 10 }
 					}
 					AND = {
 						check_variable = { kb_stake = 20 }
-						has_political_power > 19
+						NOT = { has_political_power < 20 }
 					}
 				}
 			}
@@ -908,7 +915,7 @@ scripted_gui = {
 		}
 		effects = {
 			openbook_click = {
-				set_country_flag = yefkb_book
+				set_country_flag = YEFkb_book
 				set_variable = { kb_year = 1938 }
 				if = {
 					limit = { date > 1938.12.31 }
@@ -1015,13 +1022,19 @@ scripted_gui = {
 					set_country_flag = kb_reveal
 				}
 			}
-			leave_click = { clr_country_flag = kb_open }
+			leave_click = {
+				clr_country_flag = kb_open
+				if = {
+					limit = { has_country_flag = kb_practice }
+					YEF_KB_reset = yes
+				}
+			}
 		}
 	}
 	YEF_KB_archive_view = {
 		context_type = player_context
 		window_name = "YEF_KB_archive"
-		visible = { has_country_flag = yefkb_book }
+		visible = { has_country_flag = YEFkb_book }
 		triggers = {
 			kb_histlane1_visible = {
 				check_variable = { kb_lane1 > 0 }
@@ -1057,7 +1070,7 @@ scripted_gui = {
 				add_to_variable = { kb_year = 1 }
 				YEF_KB_book = yes
 			}
-			bookback_click = { clr_country_flag = yefkb_book }
+			bookback_click = { clr_country_flag = YEFkb_book }
 		}
 	}
 	YEF_KB_results_view = {

@@ -3,13 +3,14 @@ YEF_KB_tick = {
 	if = {
 		limit = {
 			has_country_flag = kb_active
-			NOT = { has_country_flag = yefkb_ready }
+			NOT = { has_country_flag = YEFkb_ready }
 		}
 		YEF_KB_prepare = yes
 	}
 	if = {
 		limit = {
 			has_country_flag = kb_active
+			NOT = { has_country_flag = kb_practice }
 			OR = {
 				AND = {
 					check_variable = { kb_race = 1 }
@@ -223,831 +224,1107 @@ YEF_KB_tick = {
 # 赛历与开赛条件
 YEF_KB_calendar = {
 	if = {
-		limit = {
-			date > 1938.05.14
-			date < 1938.05.29
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 0 }
+		limit = { has_country_flag = kb_subscribed }
+		if = {
+			limit = {
+				date > 1938.05.14
+				date < 1938.05.29
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 0 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 1 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 1 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1938.05.28
-			date < 1938.06.12
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 1 }
+		if = {
+			limit = {
+				date > 1938.05.28
+				date < 1938.06.12
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 1 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 2 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 2 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1938.11.02
-			date < 1938.11.17
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 2 }
+		if = {
+			limit = {
+				date > 1938.11.02
+				date < 1938.11.17
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 2 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 3 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 3 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1938.12.10
-			date < 1938.12.25
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 3 }
+		if = {
+			limit = {
+				date > 1938.12.10
+				date < 1938.12.25
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 3 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 4 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 4 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1939.04.28
-			date < 1939.05.13
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 4 }
+		if = {
+			limit = {
+				date > 1939.04.28
+				date < 1939.05.13
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 4 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 5 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 5 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1939.05.13
-			date < 1939.05.28
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 5 }
+		if = {
+			limit = {
+				date > 1939.05.13
+				date < 1939.05.28
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 5 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 6 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 6 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1939.05.27
-			date < 1939.06.11
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 6 }
+		if = {
+			limit = {
+				date > 1939.05.27
+				date < 1939.06.11
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 6 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 7 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 7 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1939.10.28
-			date < 1939.11.12
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 7 }
+		if = {
+			limit = {
+				date > 1939.10.28
+				date < 1939.11.12
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 7 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 8 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 8 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1939.11.02
-			date < 1939.11.17
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 8 }
+		if = {
+			limit = {
+				date > 1939.11.02
+				date < 1939.11.17
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 8 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 9 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 5 }
+			if = { limit = { date < 1939.11.04 } set_variable = { kb_days = 14 } }
+			else_if = { limit = { date < 1939.11.05 } set_variable = { kb_days = 13 } }
+			else_if = { limit = { date < 1939.11.06 } set_variable = { kb_days = 12 } }
+			else_if = { limit = { date < 1939.11.07 } set_variable = { kb_days = 11 } }
+			else_if = { limit = { date < 1939.11.08 } set_variable = { kb_days = 10 } }
+			else_if = { limit = { date < 1939.11.09 } set_variable = { kb_days = 9 } }
+			else_if = { limit = { date < 1939.11.10 } set_variable = { kb_days = 8 } }
+			else_if = { limit = { date < 1939.11.11 } set_variable = { kb_days = 7 } }
+			else_if = { limit = { date < 1939.11.12 } set_variable = { kb_days = 6 } }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 9 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1940.05.04
-			date < 1940.05.19
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 9 }
+		if = {
+			limit = {
+				date > 1940.05.04
+				date < 1940.05.19
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 9 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 10 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 10 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1940.05.18
-			date < 1940.06.02
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 10 }
+		if = {
+			limit = {
+				date > 1940.05.18
+				date < 1940.06.02
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 10 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 11 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 11 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1940.06.01
-			date < 1940.06.16
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 11 }
+		if = {
+			limit = {
+				date > 1940.06.01
+				date < 1940.06.16
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 11 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 12 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 12 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1940.11.02
-			date < 1940.11.17
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 12 }
+		if = {
+			limit = {
+				date > 1940.11.02
+				date < 1940.11.17
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 12 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 13 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 13 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1940.11.16
-			date < 1940.12.01
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 13 }
+		if = {
+			limit = {
+				date > 1940.11.16
+				date < 1940.12.01
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 13 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 14 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 14 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1941.03.29
-			date < 1941.04.13
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 14 }
+		if = {
+			limit = {
+				date > 1941.03.29
+				date < 1941.04.13
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 14 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 15 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 15 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1941.04.26
-			date < 1941.05.11
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 15 }
+		if = {
+			limit = {
+				date > 1941.04.26
+				date < 1941.05.11
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 15 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 16 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 16 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1941.05.17
-			date < 1941.06.01
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 16 }
+		if = {
+			limit = {
+				date > 1941.05.17
+				date < 1941.06.01
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 16 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 17 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 17 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1941.10.25
-			date < 1941.11.09
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 17 }
+		if = {
+			limit = {
+				date > 1941.10.25
+				date < 1941.11.09
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 17 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 18 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 18 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1941.11.01
-			date < 1941.11.16
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 18 }
+		if = {
+			limit = {
+				date > 1941.11.01
+				date < 1941.11.16
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 18 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 19 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 7 }
+			if = { limit = { date < 1941.11.03 } set_variable = { kb_days = 14 } }
+			else_if = { limit = { date < 1941.11.04 } set_variable = { kb_days = 13 } }
+			else_if = { limit = { date < 1941.11.05 } set_variable = { kb_days = 12 } }
+			else_if = { limit = { date < 1941.11.06 } set_variable = { kb_days = 11 } }
+			else_if = { limit = { date < 1941.11.07 } set_variable = { kb_days = 10 } }
+			else_if = { limit = { date < 1941.11.08 } set_variable = { kb_days = 9 } }
+			else_if = { limit = { date < 1941.11.09 } set_variable = { kb_days = 8 } }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 19 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1942.04.04
-			date < 1942.04.19
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 19 }
+		if = {
+			limit = {
+				date > 1942.04.04
+				date < 1942.04.19
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 19 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 20 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 20 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1942.04.18
-			date < 1942.05.03
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 20 }
+		if = {
+			limit = {
+				date > 1942.04.18
+				date < 1942.05.03
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 20 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 21 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 21 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1942.05.23
-			date < 1942.06.07
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 21 }
+		if = {
+			limit = {
+				date > 1942.05.23
+				date < 1942.06.07
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 21 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 22 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 22 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1942.10.31
-			date < 1942.11.15
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 22 }
+		if = {
+			limit = {
+				date > 1942.10.31
+				date < 1942.11.15
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 22 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 23 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 23 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1942.11.07
-			date < 1942.11.22
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 23 }
+		if = {
+			limit = {
+				date > 1942.11.07
+				date < 1942.11.22
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 23 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 24 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 7 }
+			if = { limit = { date < 1942.11.09 } set_variable = { kb_days = 14 } }
+			else_if = { limit = { date < 1942.11.10 } set_variable = { kb_days = 13 } }
+			else_if = { limit = { date < 1942.11.11 } set_variable = { kb_days = 12 } }
+			else_if = { limit = { date < 1942.11.12 } set_variable = { kb_days = 11 } }
+			else_if = { limit = { date < 1942.11.13 } set_variable = { kb_days = 10 } }
+			else_if = { limit = { date < 1942.11.14 } set_variable = { kb_days = 9 } }
+			else_if = { limit = { date < 1942.11.15 } set_variable = { kb_days = 8 } }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 24 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1943.04.10
-			date < 1943.04.25
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 24 }
+		if = {
+			limit = {
+				date > 1943.04.10
+				date < 1943.04.25
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 24 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 25 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 25 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1943.04.10
-			date < 1943.05.09
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 25 }
+		if = {
+			limit = {
+				date > 1943.04.10
+				date < 1943.05.09
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 25 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 26 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			if = { limit = { date < 1943.04.12 } set_variable = { kb_days = 28 } }
+			else_if = { limit = { date < 1943.04.13 } set_variable = { kb_days = 27 } }
+			else_if = { limit = { date < 1943.04.14 } set_variable = { kb_days = 26 } }
+			else_if = { limit = { date < 1943.04.15 } set_variable = { kb_days = 25 } }
+			else_if = { limit = { date < 1943.04.16 } set_variable = { kb_days = 24 } }
+			else_if = { limit = { date < 1943.04.17 } set_variable = { kb_days = 23 } }
+			else_if = { limit = { date < 1943.04.18 } set_variable = { kb_days = 22 } }
+			else_if = { limit = { date < 1943.04.19 } set_variable = { kb_days = 21 } }
+			else_if = { limit = { date < 1943.04.20 } set_variable = { kb_days = 20 } }
+			else_if = { limit = { date < 1943.04.21 } set_variable = { kb_days = 19 } }
+			else_if = { limit = { date < 1943.04.22 } set_variable = { kb_days = 18 } }
+			else_if = { limit = { date < 1943.04.23 } set_variable = { kb_days = 17 } }
+			else_if = { limit = { date < 1943.04.24 } set_variable = { kb_days = 16 } }
+			else_if = { limit = { date < 1943.04.25 } set_variable = { kb_days = 15 } }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 26 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1943.06.05
-			date < 1943.06.20
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 26 }
+		if = {
+			limit = {
+				date > 1943.06.05
+				date < 1943.06.20
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 26 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 27 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 27 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1943.11.06
-			date < 1943.11.21
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 27 }
+		if = {
+			limit = {
+				date > 1943.11.06
+				date < 1943.11.21
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 27 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 28 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 28 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1943.11.13
-			date < 1943.11.28
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 28 }
+		if = {
+			limit = {
+				date > 1943.11.13
+				date < 1943.11.28
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 28 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 29 }
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 7 }
+			if = { limit = { date < 1943.11.15 } set_variable = { kb_days = 14 } }
+			else_if = { limit = { date < 1943.11.16 } set_variable = { kb_days = 13 } }
+			else_if = { limit = { date < 1943.11.17 } set_variable = { kb_days = 12 } }
+			else_if = { limit = { date < 1943.11.18 } set_variable = { kb_days = 11 } }
+			else_if = { limit = { date < 1943.11.19 } set_variable = { kb_days = 10 } }
+			else_if = { limit = { date < 1943.11.20 } set_variable = { kb_days = 9 } }
+			else_if = { limit = { date < 1943.11.21 } set_variable = { kb_days = 8 } }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 29 }
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1944.04.04
-			date < 1944.04.19
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 29 }
+		if = {
+			limit = {
+				date > 1944.04.04
+				date < 1944.04.19
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 29 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 30 }
+			YEF_KB_load_1944 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 30 }
-		YEF_KB_load_1944 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1944.04.25
-			date < 1944.05.10
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 30 }
+		if = {
+			limit = {
+				date > 1944.04.25
+				date < 1944.05.10
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 30 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 31 }
+			clr_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 31 }
-		clr_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1944.05.23
-			date < 1944.06.07
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 31 }
+		if = {
+			limit = {
+				date > 1944.05.23
+				date < 1944.06.07
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 31 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 32 }
+			YEF_KB_load_1944 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 32 }
-		YEF_KB_load_1944 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1944.10.24
-			date < 1944.11.08
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 32 }
+		if = {
+			limit = {
+				date > 1944.10.24
+				date < 1944.11.08
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 32 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 33 }
+			YEF_KB_load_1944 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 33 }
-		YEF_KB_load_1944 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1944.11.14
-			date < 1944.11.29
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 33 }
+		if = {
+			limit = {
+				date > 1944.11.14
+				date < 1944.11.29
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 33 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 34 }
+			clr_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 34 }
-		clr_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1945.04.04
-			date < 1945.04.19
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 34 }
+		if = {
+			limit = {
+				date > 1945.04.04
+				date < 1945.04.19
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 34 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 35 }
+			YEF_KB_load_1945 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 35 }
-		YEF_KB_load_1945 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1945.04.25
-			date < 1945.05.10
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 35 }
+		if = {
+			limit = {
+				date > 1945.04.25
+				date < 1945.05.10
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 35 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 36 }
+			YEF_KB_load_1944 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 36 }
-		YEF_KB_load_1944 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1945.05.23
-			date < 1945.06.07
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 36 }
+		if = {
+			limit = {
+				date > 1945.05.23
+				date < 1945.06.07
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 36 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 37 }
+			YEF_KB_load_1945 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 37 }
-		YEF_KB_load_1945 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1945.10.24
-			date < 1945.11.08
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 37 }
+		if = {
+			limit = {
+				date > 1945.10.24
+				date < 1945.11.08
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 37 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 38 }
+			YEF_KB_load_1945 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 38 }
-		YEF_KB_load_1945 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1945.11.14
-			date < 1945.11.29
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 38 }
+		if = {
+			limit = {
+				date > 1945.11.14
+				date < 1945.11.29
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 38 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 39 }
+			YEF_KB_load_1944 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 39 }
-		YEF_KB_load_1944 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1946.04.04
-			date < 1946.04.19
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 39 }
+		if = {
+			limit = {
+				date > 1946.04.04
+				date < 1946.04.19
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 39 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 40 }
+			YEF_KB_load_1946 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 40 }
-		YEF_KB_load_1946 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1946.04.25
-			date < 1946.05.10
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 40 }
+		if = {
+			limit = {
+				date > 1946.04.25
+				date < 1946.05.10
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 40 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 41 }
+			YEF_KB_load_1945 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 41 }
-		YEF_KB_load_1945 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1946.05.23
-			date < 1946.06.07
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 41 }
+		if = {
+			limit = {
+				date > 1946.05.23
+				date < 1946.06.07
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 41 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 42 }
+			YEF_KB_load_1946 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 42 }
-		YEF_KB_load_1946 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1946.10.24
-			date < 1946.11.08
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 42 }
+		if = {
+			limit = {
+				date > 1946.10.24
+				date < 1946.11.08
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 42 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 43 }
+			YEF_KB_load_1946 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 43 }
-		YEF_KB_load_1946 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1946.11.14
-			date < 1946.11.29
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 43 }
+		if = {
+			limit = {
+				date > 1946.11.14
+				date < 1946.11.29
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 43 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 44 }
+			YEF_KB_load_1945 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 44 }
-		YEF_KB_load_1945 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1947.04.04
-			date < 1947.04.19
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 44 }
+		if = {
+			limit = {
+				date > 1947.04.04
+				date < 1947.04.19
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 44 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 45 }
+			YEF_KB_load_1947 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 45 }
-		YEF_KB_load_1947 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1947.04.25
-			date < 1947.05.10
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 45 }
+		if = {
+			limit = {
+				date > 1947.04.25
+				date < 1947.05.10
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 45 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 46 }
+			YEF_KB_load_1946 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 46 }
-		YEF_KB_load_1946 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1947.05.23
-			date < 1947.06.07
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 46 }
+		if = {
+			limit = {
+				date > 1947.05.23
+				date < 1947.06.07
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 46 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 47 }
+			YEF_KB_load_1947 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 47 }
-		YEF_KB_load_1947 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1947.10.24
-			date < 1947.11.08
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 47 }
+		if = {
+			limit = {
+				date > 1947.10.24
+				date < 1947.11.08
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 47 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 48 }
+			YEF_KB_load_1947 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 48 }
-		YEF_KB_load_1947 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
-	}
-	if = {
-		limit = {
-			date > 1947.11.14
-			date < 1947.11.29
-			NOT = { has_country_flag = kb_active }
-			NOT = {
-				check_variable = { kb_done > 48 }
+		if = {
+			limit = {
+				date > 1947.11.14
+				date < 1947.11.29
+				OR = { NOT = { has_country_flag = kb_active } has_country_flag = kb_practice }
+				NOT = {
+					check_variable = { kb_done > 48 }
+				}
 			}
+			YEF_KB_end_practice = yes
+			set_variable = { kb_race = 49 }
+			YEF_KB_load_1946 = yes
+			set_country_flag = YEFkb_pool_active
+			set_variable = { kb_mode = 0 }
+			set_variable = { kb_stake = 0 }
+			set_variable = { kb_net = 0 }
+			set_country_flag = kb_active
+			YEF_KB_prepare = yes
+			set_variable = { kb_days = 14 }
+			activate_mission = YEF_KB_meeting
 		}
-		set_variable = { kb_race = 49 }
-		YEF_KB_load_1946 = yes
-		set_country_flag = yefkb_pool_active
-		set_variable = { kb_mode = 0 }
-		set_variable = { kb_stake = 0 }
-		set_variable = { kb_net = 0 }
-		set_country_flag = kb_active
-		YEF_KB_prepare = yes
 	}
 }
 
 # 属性、状态与赔率
 YEF_KB_prepare = {
+	clear_array = kb_heat
+	set_variable = { kb_pick = 0 }
+	set_variable = { kb_place = 0 }
+	set_variable = { kb_rank1 = 0 }
+	set_variable = { kb_rank2 = 0 }
+	set_variable = { kb_rank3 = 0 }
+	set_variable = { kb_rank4 = 0 }
+	set_variable = { kb_rank5 = 0 }
+	set_variable = { kb_rank6 = 0 }
+	set_variable = { kb_contender = 0 }
+	if = {
+		limit = {
+			check_variable = { kb_race = 8 }
+			check_variable = { kb_satsuki_id_1939 > 0 }
+			check_variable = { kb_satsuki_id_1939 = kb_nderby_id_1939 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1939 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 13 }
+			check_variable = { kb_satsuki_id_1940 > 0 }
+			check_variable = { kb_satsuki_id_1940 = kb_nderby_id_1940 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1940 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 18 }
+			check_variable = { kb_satsuki_id_1941 > 0 }
+			check_variable = { kb_satsuki_id_1941 = kb_nderby_id_1941 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1941 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 24 }
+			check_variable = { kb_satsuki_id_1942 > 0 }
+			check_variable = { kb_satsuki_id_1942 = kb_nderby_id_1942 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1942 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 29 }
+			check_variable = { kb_satsuki_id_1943 > 0 }
+			check_variable = { kb_satsuki_id_1943 = kb_nderby_id_1943 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1943 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 33 }
+			check_variable = { kb_satsuki_id_1944 > 0 }
+			check_variable = { kb_satsuki_id_1944 = kb_nderby_id_1944 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1944 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 38 }
+			check_variable = { kb_satsuki_id_1945 > 0 }
+			check_variable = { kb_satsuki_id_1945 = kb_nderby_id_1945 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1945 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 43 }
+			check_variable = { kb_satsuki_id_1946 > 0 }
+			check_variable = { kb_satsuki_id_1946 = kb_nderby_id_1946 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1946 }
+	}
+	if = {
+		limit = {
+			check_variable = { kb_race = 48 }
+			check_variable = { kb_satsuki_id_1947 > 0 }
+			check_variable = { kb_satsuki_id_1947 = kb_nderby_id_1947 }
+		}
+		set_variable = { kb_contender = kb_satsuki_id_1947 }
+	}
 	set_variable = { kb_total = 0 }
 	if = {
 		limit = {
@@ -1408,6 +1685,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1944_4 }
 		set_variable = { kb_id5 = kb_cohort_1944_5 }
 		set_variable = { kb_id6 = kb_cohort_1944_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1432,6 +1728,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1944_4 }
 		set_variable = { kb_id5 = kb_cohort_1944_5 }
 		set_variable = { kb_id6 = kb_cohort_1944_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1444,6 +1759,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1944_4 }
 		set_variable = { kb_id5 = kb_cohort_1944_5 }
 		set_variable = { kb_id6 = kb_cohort_1944_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1468,6 +1802,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1945_4 }
 		set_variable = { kb_id5 = kb_cohort_1945_5 }
 		set_variable = { kb_id6 = kb_cohort_1945_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1480,6 +1833,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1944_4 }
 		set_variable = { kb_id5 = kb_cohort_1944_5 }
 		set_variable = { kb_id6 = kb_cohort_1944_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1492,6 +1864,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1945_4 }
 		set_variable = { kb_id5 = kb_cohort_1945_5 }
 		set_variable = { kb_id6 = kb_cohort_1945_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1504,6 +1895,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1945_4 }
 		set_variable = { kb_id5 = kb_cohort_1945_5 }
 		set_variable = { kb_id6 = kb_cohort_1945_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1516,6 +1926,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1944_4 }
 		set_variable = { kb_id5 = kb_cohort_1944_5 }
 		set_variable = { kb_id6 = kb_cohort_1944_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1528,6 +1957,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1946_4 }
 		set_variable = { kb_id5 = kb_cohort_1946_5 }
 		set_variable = { kb_id6 = kb_cohort_1946_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1540,6 +1988,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1945_4 }
 		set_variable = { kb_id5 = kb_cohort_1945_5 }
 		set_variable = { kb_id6 = kb_cohort_1945_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1552,6 +2019,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1946_4 }
 		set_variable = { kb_id5 = kb_cohort_1946_5 }
 		set_variable = { kb_id6 = kb_cohort_1946_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1564,6 +2050,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1946_4 }
 		set_variable = { kb_id5 = kb_cohort_1946_5 }
 		set_variable = { kb_id6 = kb_cohort_1946_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1576,6 +2081,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1945_4 }
 		set_variable = { kb_id5 = kb_cohort_1945_5 }
 		set_variable = { kb_id6 = kb_cohort_1945_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1588,6 +2112,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1947_4 }
 		set_variable = { kb_id5 = kb_cohort_1947_5 }
 		set_variable = { kb_id6 = kb_cohort_1947_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1600,6 +2143,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1946_4 }
 		set_variable = { kb_id5 = kb_cohort_1946_5 }
 		set_variable = { kb_id6 = kb_cohort_1946_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1612,6 +2174,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1947_4 }
 		set_variable = { kb_id5 = kb_cohort_1947_5 }
 		set_variable = { kb_id6 = kb_cohort_1947_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1624,6 +2205,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1947_4 }
 		set_variable = { kb_id5 = kb_cohort_1947_5 }
 		set_variable = { kb_id6 = kb_cohort_1947_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	if = {
 		limit = {
@@ -1636,6 +2236,25 @@ YEF_KB_prepare = {
 		set_variable = { kb_id4 = kb_cohort_1946_4 }
 		set_variable = { kb_id5 = kb_cohort_1946_5 }
 		set_variable = { kb_id6 = kb_cohort_1946_6 }
+		if = {
+			limit = { has_country_flag = kb_practice }
+			set_country_flag = YEFkb_pool_active
+			if = {
+				limit = { NOT = { check_variable = { kb_id1 > 0 } } }
+				set_variable = { kb_id1 = 1 }
+				set_variable = { kb_id2 = 2 }
+				set_variable = { kb_id3 = 3 }
+				set_variable = { kb_id4 = 4 }
+				set_variable = { kb_id5 = 5 }
+				set_variable = { kb_id6 = 6 }
+			}
+			set_variable = { kb_pool_1 = kb_id1 }
+			set_variable = { kb_pool_2 = kb_id2 }
+			set_variable = { kb_pool_3 = kb_id3 }
+			set_variable = { kb_pool_4 = kb_id4 }
+			set_variable = { kb_pool_5 = kb_id5 }
+			set_variable = { kb_pool_6 = kb_id6 }
+		}
 	}
 	set_variable = { kb_identity = kb_id1 }
 	YEF_KB_profile = yes
@@ -2273,7 +2892,7 @@ YEF_KB_prepare = {
 	round_variable = kb_placepay6
 	multiply_variable = { kb_placepay6 = 0.1 }
 	multiply_variable = { kb_winpay6 = 0.1 }
-	set_country_flag = yefkb_ready
+	set_country_flag = YEFkb_ready
 }
 
 # 购券、扣款与发走
@@ -2286,15 +2905,15 @@ YEF_KB_draw = {
 				check_variable = { kb_mode = 0 }
 				AND = {
 					check_variable = { kb_stake = 5 }
-					has_political_power > 4
+					NOT = { has_political_power < 5 }
 				}
 				AND = {
 					check_variable = { kb_stake = 10 }
-					has_political_power > 9
+					NOT = { has_political_power < 10 }
 				}
 				AND = {
 					check_variable = { kb_stake = 20 }
-					has_political_power > 19
+					NOT = { has_political_power < 20 }
 				}
 			}
 		}
@@ -2368,8 +2987,12 @@ YEF_KB_draw = {
 		subtract_from_variable = { kb_net = kb_stake }
 		set_variable = { kb_debit = kb_stake }
 		multiply_variable = { kb_debit = -1 }
-		add_political_power = kb_debit
-		set_country_flag = kb_unpaid
+		if = {
+			limit = { NOT = { has_country_flag = kb_practice } }
+			add_political_power = kb_debit
+			set_country_flag = kb_unpaid
+		}
+		add_to_array = { kb_heat = kb_race }
 		set_country_flag = kb_running
 	}
 }
@@ -2378,7 +3001,7 @@ YEF_KB_draw = {
 YEF_KB_roll = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = yefkb_ready }
+			NOT = { has_country_flag = YEFkb_ready }
 		}
 		YEF_KB_prepare = yes
 	}
@@ -3521,36 +4144,42 @@ YEF_KB_roll = {
 			check_variable = { kb_rank1 = 1 }
 		}
 		set_variable = { kb_win = 1 }
+		set_variable = { kb_winner_id = kb_id1 }
 	}
 	if = {
 		limit = {
 			check_variable = { kb_rank2 = 1 }
 		}
 		set_variable = { kb_win = 2 }
+		set_variable = { kb_winner_id = kb_id2 }
 	}
 	if = {
 		limit = {
 			check_variable = { kb_rank3 = 1 }
 		}
 		set_variable = { kb_win = 3 }
+		set_variable = { kb_winner_id = kb_id3 }
 	}
 	if = {
 		limit = {
 			check_variable = { kb_rank4 = 1 }
 		}
 		set_variable = { kb_win = 4 }
+		set_variable = { kb_winner_id = kb_id4 }
 	}
 	if = {
 		limit = {
 			check_variable = { kb_rank5 = 1 }
 		}
 		set_variable = { kb_win = 5 }
+		set_variable = { kb_winner_id = kb_id5 }
 	}
 	if = {
 		limit = {
 			check_variable = { kb_rank6 = 1 }
 		}
 		set_variable = { kb_win = 6 }
+		set_variable = { kb_winner_id = kb_id6 }
 	}
 	if = {
 		limit = {
@@ -3626,374 +4255,396 @@ YEF_KB_roll = {
 	}
 	clr_country_flag = kb_crown
 	if = {
-		limit = {
-			check_variable = { kb_race = 1 }
-		}
-		set_variable = { kb_haruten_1938 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 2 }
-		}
-		set_variable = { kb_nderby_1938 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 3 }
-		}
-		set_variable = { kb_akiten_1938 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 4 }
-		}
-		set_variable = { kb_kikka_1938 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 5 }
-		}
-		set_variable = { kb_satsuki_1939 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 6 }
-		}
-		set_variable = { kb_haruten_1939 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 7 }
-		}
-		set_variable = { kb_nderby_1939 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 8 }
-		}
-		set_variable = { kb_kikka_1939 = kb_win }
+		limit = { NOT = { has_country_flag = kb_practice } }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1939 = kb_win }
-				check_variable = { kb_nderby_1939 = kb_win }
+				check_variable = { kb_race = 1 }
 			}
-			set_variable = { kb_crown_1939 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_haruten_1938 = kb_win }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 9 }
-		}
-		set_variable = { kb_akiten_1939 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 10 }
-		}
-		set_variable = { kb_satsuki_1940 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 11 }
-		}
-		set_variable = { kb_haruten_1940 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 12 }
-		}
-		set_variable = { kb_nderby_1940 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 13 }
-		}
-		set_variable = { kb_kikka_1940 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1940 = kb_win }
-				check_variable = { kb_nderby_1940 = kb_win }
+				check_variable = { kb_race = 2 }
 			}
-			set_variable = { kb_crown_1940 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_nderby_1938 = kb_win }
+			set_variable = { kb_nderby_id_1938 = kb_winner_id }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 14 }
-		}
-		set_variable = { kb_akiten_1940 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 15 }
-		}
-		set_variable = { kb_satsuki_1941 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 16 }
-		}
-		set_variable = { kb_haruten_1941 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 17 }
-		}
-		set_variable = { kb_nderby_1941 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 18 }
-		}
-		set_variable = { kb_kikka_1941 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1941 = kb_win }
-				check_variable = { kb_nderby_1941 = kb_win }
+				check_variable = { kb_race = 3 }
 			}
-			set_variable = { kb_crown_1941 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_akiten_1938 = kb_win }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 19 }
-		}
-		set_variable = { kb_akiten_1941 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 20 }
-		}
-		set_variable = { kb_satsuki_1942 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 21 }
-		}
-		set_variable = { kb_haruten_1942 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 22 }
-		}
-		set_variable = { kb_nderby_1942 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 23 }
-		}
-		set_variable = { kb_akiten_1942 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 24 }
-		}
-		set_variable = { kb_kikka_1942 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1942 = kb_win }
-				check_variable = { kb_nderby_1942 = kb_win }
+				check_variable = { kb_race = 4 }
 			}
-			set_variable = { kb_crown_1942 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_kikka_1938 = kb_win }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 25 }
-		}
-		set_variable = { kb_satsuki_1943 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 26 }
-		}
-		set_variable = { kb_haruten_1943 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 27 }
-		}
-		set_variable = { kb_nderby_1943 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 28 }
-		}
-		set_variable = { kb_akiten_1943 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 29 }
-		}
-		set_variable = { kb_kikka_1943 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1943 = kb_win }
-				check_variable = { kb_nderby_1943 = kb_win }
+				check_variable = { kb_race = 5 }
 			}
-			set_variable = { kb_crown_1943 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_satsuki_1939 = kb_win }
+			set_variable = { kb_satsuki_id_1939 = kb_winner_id }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 30 }
-		}
-		set_variable = { kb_satsuki_1944 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 31 }
-		}
-		set_variable = { kb_haruten_1944 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 32 }
-		}
-		set_variable = { kb_nderby_1944 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 33 }
-		}
-		set_variable = { kb_kikka_1944 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1944 = kb_win }
-				check_variable = { kb_nderby_1944 = kb_win }
+				check_variable = { kb_race = 6 }
 			}
-			set_variable = { kb_crown_1944 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_haruten_1939 = kb_win }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 34 }
-		}
-		set_variable = { kb_akiten_1944 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 35 }
-		}
-		set_variable = { kb_satsuki_1945 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 36 }
-		}
-		set_variable = { kb_haruten_1945 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 37 }
-		}
-		set_variable = { kb_nderby_1945 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 38 }
-		}
-		set_variable = { kb_kikka_1945 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1945 = kb_win }
-				check_variable = { kb_nderby_1945 = kb_win }
+				check_variable = { kb_race = 7 }
 			}
-			set_variable = { kb_crown_1945 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_nderby_1939 = kb_win }
+			set_variable = { kb_nderby_id_1939 = kb_winner_id }
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 39 }
-		}
-		set_variable = { kb_akiten_1945 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 40 }
-		}
-		set_variable = { kb_satsuki_1946 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 41 }
-		}
-		set_variable = { kb_haruten_1946 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 42 }
-		}
-		set_variable = { kb_nderby_1946 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 43 }
-		}
-		set_variable = { kb_kikka_1946 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1946 = kb_win }
-				check_variable = { kb_nderby_1946 = kb_win }
+				check_variable = { kb_race = 8 }
 			}
-			set_variable = { kb_crown_1946 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_kikka_1939 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1939 = kb_winner_id }
+					check_variable = { kb_nderby_id_1939 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1939 = kb_win }
+				set_country_flag = kb_crown
+			}
 		}
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 44 }
-		}
-		set_variable = { kb_akiten_1946 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 45 }
-		}
-		set_variable = { kb_satsuki_1947 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 46 }
-		}
-		set_variable = { kb_haruten_1947 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 47 }
-		}
-		set_variable = { kb_nderby_1947 = kb_win }
-	}
-	if = {
-		limit = {
-			check_variable = { kb_race = 48 }
-		}
-		set_variable = { kb_kikka_1947 = kb_win }
 		if = {
 			limit = {
-				check_variable = { kb_satsuki_1947 = kb_win }
-				check_variable = { kb_nderby_1947 = kb_win }
+				check_variable = { kb_race = 9 }
 			}
-			set_variable = { kb_crown_1947 = kb_win }
-			set_country_flag = kb_crown
+			set_variable = { kb_akiten_1939 = kb_win }
 		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 10 }
+			}
+			set_variable = { kb_satsuki_1940 = kb_win }
+			set_variable = { kb_satsuki_id_1940 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 11 }
+			}
+			set_variable = { kb_haruten_1940 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 12 }
+			}
+			set_variable = { kb_nderby_1940 = kb_win }
+			set_variable = { kb_nderby_id_1940 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 13 }
+			}
+			set_variable = { kb_kikka_1940 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1940 = kb_winner_id }
+					check_variable = { kb_nderby_id_1940 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1940 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 14 }
+			}
+			set_variable = { kb_akiten_1940 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 15 }
+			}
+			set_variable = { kb_satsuki_1941 = kb_win }
+			set_variable = { kb_satsuki_id_1941 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 16 }
+			}
+			set_variable = { kb_haruten_1941 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 17 }
+			}
+			set_variable = { kb_nderby_1941 = kb_win }
+			set_variable = { kb_nderby_id_1941 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 18 }
+			}
+			set_variable = { kb_kikka_1941 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1941 = kb_winner_id }
+					check_variable = { kb_nderby_id_1941 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1941 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 19 }
+			}
+			set_variable = { kb_akiten_1941 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 20 }
+			}
+			set_variable = { kb_satsuki_1942 = kb_win }
+			set_variable = { kb_satsuki_id_1942 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 21 }
+			}
+			set_variable = { kb_haruten_1942 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 22 }
+			}
+			set_variable = { kb_nderby_1942 = kb_win }
+			set_variable = { kb_nderby_id_1942 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 23 }
+			}
+			set_variable = { kb_akiten_1942 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 24 }
+			}
+			set_variable = { kb_kikka_1942 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1942 = kb_winner_id }
+					check_variable = { kb_nderby_id_1942 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1942 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 25 }
+			}
+			set_variable = { kb_satsuki_1943 = kb_win }
+			set_variable = { kb_satsuki_id_1943 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 26 }
+			}
+			set_variable = { kb_haruten_1943 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 27 }
+			}
+			set_variable = { kb_nderby_1943 = kb_win }
+			set_variable = { kb_nderby_id_1943 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 28 }
+			}
+			set_variable = { kb_akiten_1943 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 29 }
+			}
+			set_variable = { kb_kikka_1943 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1943 = kb_winner_id }
+					check_variable = { kb_nderby_id_1943 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1943 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 30 }
+			}
+			set_variable = { kb_satsuki_1944 = kb_win }
+			set_variable = { kb_satsuki_id_1944 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 31 }
+			}
+			set_variable = { kb_haruten_1944 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 32 }
+			}
+			set_variable = { kb_nderby_1944 = kb_win }
+			set_variable = { kb_nderby_id_1944 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 33 }
+			}
+			set_variable = { kb_kikka_1944 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1944 = kb_winner_id }
+					check_variable = { kb_nderby_id_1944 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1944 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 34 }
+			}
+			set_variable = { kb_akiten_1944 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 35 }
+			}
+			set_variable = { kb_satsuki_1945 = kb_win }
+			set_variable = { kb_satsuki_id_1945 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 36 }
+			}
+			set_variable = { kb_haruten_1945 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 37 }
+			}
+			set_variable = { kb_nderby_1945 = kb_win }
+			set_variable = { kb_nderby_id_1945 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 38 }
+			}
+			set_variable = { kb_kikka_1945 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1945 = kb_winner_id }
+					check_variable = { kb_nderby_id_1945 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1945 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 39 }
+			}
+			set_variable = { kb_akiten_1945 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 40 }
+			}
+			set_variable = { kb_satsuki_1946 = kb_win }
+			set_variable = { kb_satsuki_id_1946 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 41 }
+			}
+			set_variable = { kb_haruten_1946 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 42 }
+			}
+			set_variable = { kb_nderby_1946 = kb_win }
+			set_variable = { kb_nderby_id_1946 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 43 }
+			}
+			set_variable = { kb_kikka_1946 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1946 = kb_winner_id }
+					check_variable = { kb_nderby_id_1946 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1946 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 44 }
+			}
+			set_variable = { kb_akiten_1946 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 45 }
+			}
+			set_variable = { kb_satsuki_1947 = kb_win }
+			set_variable = { kb_satsuki_id_1947 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 46 }
+			}
+			set_variable = { kb_haruten_1947 = kb_win }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 47 }
+			}
+			set_variable = { kb_nderby_1947 = kb_win }
+			set_variable = { kb_nderby_id_1947 = kb_winner_id }
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 48 }
+			}
+			set_variable = { kb_kikka_1947 = kb_win }
+			if = {
+				limit = {
+					check_variable = { kb_satsuki_id_1947 = kb_winner_id }
+					check_variable = { kb_nderby_id_1947 = kb_winner_id }
+				}
+				set_variable = { kb_crown_1947 = kb_win }
+				set_country_flag = kb_crown
+			}
+		}
+		if = {
+			limit = {
+				check_variable = { kb_race = 49 }
+			}
+			set_variable = { kb_akiten_1947 = kb_win }
+		}
+		set_variable = { kb_done = kb_race }
 	}
 	if = {
-		limit = {
-			check_variable = { kb_race = 49 }
-		}
-		set_variable = { kb_akiten_1947 = kb_win }
-	}
-	set_variable = { kb_done = kb_race }
-	if = {
-		limit = { has_country_flag = yefkb_book }
+		limit = { has_country_flag = YEFkb_book }
 		YEF_KB_book = yes
 	}
 }
@@ -4055,12 +4706,18 @@ YEF_KB_finish = {
 
 # 清场及逾期兑付
 YEF_KB_reset = {
+	clear_array = kb_heat
+	if = {
+		limit = { has_active_mission = YEF_KB_meeting }
+		remove_mission = YEF_KB_meeting
+	}
+	clr_country_flag = kb_practice
 	YEF_KB_finish = yes
 	clr_country_flag = kb_ask
 	clr_country_flag = kb_bonus_derby
 	clr_country_flag = kb_bonus_upset
 	clr_country_flag = kb_bonus_crown
-	clr_country_flag = yefkb_ready
+	clr_country_flag = YEFkb_ready
 	clr_country_flag = kb_open
 	clr_country_flag = kb_running
 	clr_country_flag = kb_reveal
@@ -6573,7 +7230,7 @@ YEF_KB_book = {
 YEF_KB_load_1944 = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = yefkb_drawn_1944 }
+			NOT = { has_country_flag = YEFkb_drawn_1944 }
 		}
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1944_1 = kb_sample }
@@ -6587,7 +7244,7 @@ YEF_KB_load_1944 = {
 		set_variable = { kb_cohort_1944_5 = kb_sample }
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1944_6 = kb_sample }
-		set_country_flag = yefkb_drawn_1944
+		set_country_flag = YEFkb_drawn_1944
 	}
 	set_variable = { kb_pool_1 = kb_cohort_1944_1 }
 	set_variable = { kb_pool_2 = kb_cohort_1944_2 }
@@ -6601,7 +7258,7 @@ YEF_KB_load_1944 = {
 YEF_KB_load_1945 = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = yefkb_drawn_1945 }
+			NOT = { has_country_flag = YEFkb_drawn_1945 }
 		}
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1945_1 = kb_sample }
@@ -6615,7 +7272,7 @@ YEF_KB_load_1945 = {
 		set_variable = { kb_cohort_1945_5 = kb_sample }
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1945_6 = kb_sample }
-		set_country_flag = yefkb_drawn_1945
+		set_country_flag = YEFkb_drawn_1945
 	}
 	set_variable = { kb_pool_1 = kb_cohort_1945_1 }
 	set_variable = { kb_pool_2 = kb_cohort_1945_2 }
@@ -6629,7 +7286,7 @@ YEF_KB_load_1945 = {
 YEF_KB_load_1946 = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = yefkb_drawn_1946 }
+			NOT = { has_country_flag = YEFkb_drawn_1946 }
 		}
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1946_1 = kb_sample }
@@ -6643,7 +7300,7 @@ YEF_KB_load_1946 = {
 		set_variable = { kb_cohort_1946_5 = kb_sample }
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1946_6 = kb_sample }
-		set_country_flag = yefkb_drawn_1946
+		set_country_flag = YEFkb_drawn_1946
 	}
 	set_variable = { kb_pool_1 = kb_cohort_1946_1 }
 	set_variable = { kb_pool_2 = kb_cohort_1946_2 }
@@ -6657,7 +7314,7 @@ YEF_KB_load_1946 = {
 YEF_KB_load_1947 = {
 	if = {
 		limit = {
-			NOT = { has_country_flag = yefkb_drawn_1947 }
+			NOT = { has_country_flag = YEFkb_drawn_1947 }
 		}
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1947_1 = kb_sample }
@@ -6671,7 +7328,7 @@ YEF_KB_load_1947 = {
 		set_variable = { kb_cohort_1947_5 = kb_sample }
 		YEF_KB_sample = yes
 		set_variable = { kb_cohort_1947_6 = kb_sample }
-		set_country_flag = yefkb_drawn_1947
+		set_country_flag = YEFkb_drawn_1947
 	}
 	set_variable = { kb_pool_1 = kb_cohort_1947_1 }
 	set_variable = { kb_pool_2 = kb_cohort_1947_2 }
@@ -6685,873 +7342,873 @@ YEF_KB_load_1947 = {
 YEF_KB_sample = {
 	random_list = {
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_1 }
-			set_country_flag = yefkb_used_1
+			modifier = { factor = 0 has_country_flag = YEFkb_used_1 }
+			set_country_flag = YEFkb_used_1
 			set_variable = { kb_sample = 1 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_2 }
-			set_country_flag = yefkb_used_2
+			modifier = { factor = 0 has_country_flag = YEFkb_used_2 }
+			set_country_flag = YEFkb_used_2
 			set_variable = { kb_sample = 2 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_3 }
-			set_country_flag = yefkb_used_3
+			modifier = { factor = 0 has_country_flag = YEFkb_used_3 }
+			set_country_flag = YEFkb_used_3
 			set_variable = { kb_sample = 3 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_4 }
-			set_country_flag = yefkb_used_4
+			modifier = { factor = 0 has_country_flag = YEFkb_used_4 }
+			set_country_flag = YEFkb_used_4
 			set_variable = { kb_sample = 4 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_5 }
-			set_country_flag = yefkb_used_5
+			modifier = { factor = 0 has_country_flag = YEFkb_used_5 }
+			set_country_flag = YEFkb_used_5
 			set_variable = { kb_sample = 5 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_6 }
-			set_country_flag = yefkb_used_6
+			modifier = { factor = 0 has_country_flag = YEFkb_used_6 }
+			set_country_flag = YEFkb_used_6
 			set_variable = { kb_sample = 6 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_7 }
-			set_country_flag = yefkb_used_7
+			modifier = { factor = 0 has_country_flag = YEFkb_used_7 }
+			set_country_flag = YEFkb_used_7
 			set_variable = { kb_sample = 7 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_8 }
-			set_country_flag = yefkb_used_8
+			modifier = { factor = 0 has_country_flag = YEFkb_used_8 }
+			set_country_flag = YEFkb_used_8
 			set_variable = { kb_sample = 8 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_9 }
-			set_country_flag = yefkb_used_9
+			modifier = { factor = 0 has_country_flag = YEFkb_used_9 }
+			set_country_flag = YEFkb_used_9
 			set_variable = { kb_sample = 9 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_10 }
-			set_country_flag = yefkb_used_10
+			modifier = { factor = 0 has_country_flag = YEFkb_used_10 }
+			set_country_flag = YEFkb_used_10
 			set_variable = { kb_sample = 10 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_11 }
-			set_country_flag = yefkb_used_11
+			modifier = { factor = 0 has_country_flag = YEFkb_used_11 }
+			set_country_flag = YEFkb_used_11
 			set_variable = { kb_sample = 11 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_12 }
-			set_country_flag = yefkb_used_12
+			modifier = { factor = 0 has_country_flag = YEFkb_used_12 }
+			set_country_flag = YEFkb_used_12
 			set_variable = { kb_sample = 12 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_13 }
-			set_country_flag = yefkb_used_13
+			modifier = { factor = 0 has_country_flag = YEFkb_used_13 }
+			set_country_flag = YEFkb_used_13
 			set_variable = { kb_sample = 13 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_14 }
-			set_country_flag = yefkb_used_14
+			modifier = { factor = 0 has_country_flag = YEFkb_used_14 }
+			set_country_flag = YEFkb_used_14
 			set_variable = { kb_sample = 14 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_15 }
-			set_country_flag = yefkb_used_15
+			modifier = { factor = 0 has_country_flag = YEFkb_used_15 }
+			set_country_flag = YEFkb_used_15
 			set_variable = { kb_sample = 15 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_16 }
-			set_country_flag = yefkb_used_16
+			modifier = { factor = 0 has_country_flag = YEFkb_used_16 }
+			set_country_flag = YEFkb_used_16
 			set_variable = { kb_sample = 16 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_17 }
-			set_country_flag = yefkb_used_17
+			modifier = { factor = 0 has_country_flag = YEFkb_used_17 }
+			set_country_flag = YEFkb_used_17
 			set_variable = { kb_sample = 17 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_18 }
-			set_country_flag = yefkb_used_18
+			modifier = { factor = 0 has_country_flag = YEFkb_used_18 }
+			set_country_flag = YEFkb_used_18
 			set_variable = { kb_sample = 18 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_19 }
-			set_country_flag = yefkb_used_19
+			modifier = { factor = 0 has_country_flag = YEFkb_used_19 }
+			set_country_flag = YEFkb_used_19
 			set_variable = { kb_sample = 19 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_20 }
-			set_country_flag = yefkb_used_20
+			modifier = { factor = 0 has_country_flag = YEFkb_used_20 }
+			set_country_flag = YEFkb_used_20
 			set_variable = { kb_sample = 20 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_21 }
-			set_country_flag = yefkb_used_21
+			modifier = { factor = 0 has_country_flag = YEFkb_used_21 }
+			set_country_flag = YEFkb_used_21
 			set_variable = { kb_sample = 21 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_22 }
-			set_country_flag = yefkb_used_22
+			modifier = { factor = 0 has_country_flag = YEFkb_used_22 }
+			set_country_flag = YEFkb_used_22
 			set_variable = { kb_sample = 22 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_23 }
-			set_country_flag = yefkb_used_23
+			modifier = { factor = 0 has_country_flag = YEFkb_used_23 }
+			set_country_flag = YEFkb_used_23
 			set_variable = { kb_sample = 23 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_24 }
-			set_country_flag = yefkb_used_24
+			modifier = { factor = 0 has_country_flag = YEFkb_used_24 }
+			set_country_flag = YEFkb_used_24
 			set_variable = { kb_sample = 24 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_25 }
-			set_country_flag = yefkb_used_25
+			modifier = { factor = 0 has_country_flag = YEFkb_used_25 }
+			set_country_flag = YEFkb_used_25
 			set_variable = { kb_sample = 25 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_26 }
-			set_country_flag = yefkb_used_26
+			modifier = { factor = 0 has_country_flag = YEFkb_used_26 }
+			set_country_flag = YEFkb_used_26
 			set_variable = { kb_sample = 26 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_27 }
-			set_country_flag = yefkb_used_27
+			modifier = { factor = 0 has_country_flag = YEFkb_used_27 }
+			set_country_flag = YEFkb_used_27
 			set_variable = { kb_sample = 27 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_28 }
-			set_country_flag = yefkb_used_28
+			modifier = { factor = 0 has_country_flag = YEFkb_used_28 }
+			set_country_flag = YEFkb_used_28
 			set_variable = { kb_sample = 28 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_29 }
-			set_country_flag = yefkb_used_29
+			modifier = { factor = 0 has_country_flag = YEFkb_used_29 }
+			set_country_flag = YEFkb_used_29
 			set_variable = { kb_sample = 29 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_30 }
-			set_country_flag = yefkb_used_30
+			modifier = { factor = 0 has_country_flag = YEFkb_used_30 }
+			set_country_flag = YEFkb_used_30
 			set_variable = { kb_sample = 30 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_31 }
-			set_country_flag = yefkb_used_31
+			modifier = { factor = 0 has_country_flag = YEFkb_used_31 }
+			set_country_flag = YEFkb_used_31
 			set_variable = { kb_sample = 31 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_32 }
-			set_country_flag = yefkb_used_32
+			modifier = { factor = 0 has_country_flag = YEFkb_used_32 }
+			set_country_flag = YEFkb_used_32
 			set_variable = { kb_sample = 32 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_33 }
-			set_country_flag = yefkb_used_33
+			modifier = { factor = 0 has_country_flag = YEFkb_used_33 }
+			set_country_flag = YEFkb_used_33
 			set_variable = { kb_sample = 33 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_34 }
-			set_country_flag = yefkb_used_34
+			modifier = { factor = 0 has_country_flag = YEFkb_used_34 }
+			set_country_flag = YEFkb_used_34
 			set_variable = { kb_sample = 34 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_35 }
-			set_country_flag = yefkb_used_35
+			modifier = { factor = 0 has_country_flag = YEFkb_used_35 }
+			set_country_flag = YEFkb_used_35
 			set_variable = { kb_sample = 35 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_36 }
-			set_country_flag = yefkb_used_36
+			modifier = { factor = 0 has_country_flag = YEFkb_used_36 }
+			set_country_flag = YEFkb_used_36
 			set_variable = { kb_sample = 36 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_37 }
-			set_country_flag = yefkb_used_37
+			modifier = { factor = 0 has_country_flag = YEFkb_used_37 }
+			set_country_flag = YEFkb_used_37
 			set_variable = { kb_sample = 37 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_38 }
-			set_country_flag = yefkb_used_38
+			modifier = { factor = 0 has_country_flag = YEFkb_used_38 }
+			set_country_flag = YEFkb_used_38
 			set_variable = { kb_sample = 38 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_39 }
-			set_country_flag = yefkb_used_39
+			modifier = { factor = 0 has_country_flag = YEFkb_used_39 }
+			set_country_flag = YEFkb_used_39
 			set_variable = { kb_sample = 39 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_40 }
-			set_country_flag = yefkb_used_40
+			modifier = { factor = 0 has_country_flag = YEFkb_used_40 }
+			set_country_flag = YEFkb_used_40
 			set_variable = { kb_sample = 40 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_41 }
-			set_country_flag = yefkb_used_41
+			modifier = { factor = 0 has_country_flag = YEFkb_used_41 }
+			set_country_flag = YEFkb_used_41
 			set_variable = { kb_sample = 41 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_42 }
-			set_country_flag = yefkb_used_42
+			modifier = { factor = 0 has_country_flag = YEFkb_used_42 }
+			set_country_flag = YEFkb_used_42
 			set_variable = { kb_sample = 42 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_43 }
-			set_country_flag = yefkb_used_43
+			modifier = { factor = 0 has_country_flag = YEFkb_used_43 }
+			set_country_flag = YEFkb_used_43
 			set_variable = { kb_sample = 43 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_44 }
-			set_country_flag = yefkb_used_44
+			modifier = { factor = 0 has_country_flag = YEFkb_used_44 }
+			set_country_flag = YEFkb_used_44
 			set_variable = { kb_sample = 44 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_45 }
-			set_country_flag = yefkb_used_45
+			modifier = { factor = 0 has_country_flag = YEFkb_used_45 }
+			set_country_flag = YEFkb_used_45
 			set_variable = { kb_sample = 45 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_46 }
-			set_country_flag = yefkb_used_46
+			modifier = { factor = 0 has_country_flag = YEFkb_used_46 }
+			set_country_flag = YEFkb_used_46
 			set_variable = { kb_sample = 46 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_47 }
-			set_country_flag = yefkb_used_47
+			modifier = { factor = 0 has_country_flag = YEFkb_used_47 }
+			set_country_flag = YEFkb_used_47
 			set_variable = { kb_sample = 47 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_48 }
-			set_country_flag = yefkb_used_48
+			modifier = { factor = 0 has_country_flag = YEFkb_used_48 }
+			set_country_flag = YEFkb_used_48
 			set_variable = { kb_sample = 48 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_49 }
-			set_country_flag = yefkb_used_49
+			modifier = { factor = 0 has_country_flag = YEFkb_used_49 }
+			set_country_flag = YEFkb_used_49
 			set_variable = { kb_sample = 49 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_50 }
-			set_country_flag = yefkb_used_50
+			modifier = { factor = 0 has_country_flag = YEFkb_used_50 }
+			set_country_flag = YEFkb_used_50
 			set_variable = { kb_sample = 50 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_51 }
-			set_country_flag = yefkb_used_51
+			modifier = { factor = 0 has_country_flag = YEFkb_used_51 }
+			set_country_flag = YEFkb_used_51
 			set_variable = { kb_sample = 51 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_52 }
-			set_country_flag = yefkb_used_52
+			modifier = { factor = 0 has_country_flag = YEFkb_used_52 }
+			set_country_flag = YEFkb_used_52
 			set_variable = { kb_sample = 52 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_53 }
-			set_country_flag = yefkb_used_53
+			modifier = { factor = 0 has_country_flag = YEFkb_used_53 }
+			set_country_flag = YEFkb_used_53
 			set_variable = { kb_sample = 53 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_54 }
-			set_country_flag = yefkb_used_54
+			modifier = { factor = 0 has_country_flag = YEFkb_used_54 }
+			set_country_flag = YEFkb_used_54
 			set_variable = { kb_sample = 54 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_55 }
-			set_country_flag = yefkb_used_55
+			modifier = { factor = 0 has_country_flag = YEFkb_used_55 }
+			set_country_flag = YEFkb_used_55
 			set_variable = { kb_sample = 55 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_56 }
-			set_country_flag = yefkb_used_56
+			modifier = { factor = 0 has_country_flag = YEFkb_used_56 }
+			set_country_flag = YEFkb_used_56
 			set_variable = { kb_sample = 56 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_57 }
-			set_country_flag = yefkb_used_57
+			modifier = { factor = 0 has_country_flag = YEFkb_used_57 }
+			set_country_flag = YEFkb_used_57
 			set_variable = { kb_sample = 57 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_58 }
-			set_country_flag = yefkb_used_58
+			modifier = { factor = 0 has_country_flag = YEFkb_used_58 }
+			set_country_flag = YEFkb_used_58
 			set_variable = { kb_sample = 58 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_59 }
-			set_country_flag = yefkb_used_59
+			modifier = { factor = 0 has_country_flag = YEFkb_used_59 }
+			set_country_flag = YEFkb_used_59
 			set_variable = { kb_sample = 59 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_60 }
-			set_country_flag = yefkb_used_60
+			modifier = { factor = 0 has_country_flag = YEFkb_used_60 }
+			set_country_flag = YEFkb_used_60
 			set_variable = { kb_sample = 60 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_61 }
-			set_country_flag = yefkb_used_61
+			modifier = { factor = 0 has_country_flag = YEFkb_used_61 }
+			set_country_flag = YEFkb_used_61
 			set_variable = { kb_sample = 61 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_62 }
-			set_country_flag = yefkb_used_62
+			modifier = { factor = 0 has_country_flag = YEFkb_used_62 }
+			set_country_flag = YEFkb_used_62
 			set_variable = { kb_sample = 62 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_63 }
-			set_country_flag = yefkb_used_63
+			modifier = { factor = 0 has_country_flag = YEFkb_used_63 }
+			set_country_flag = YEFkb_used_63
 			set_variable = { kb_sample = 63 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_64 }
-			set_country_flag = yefkb_used_64
+			modifier = { factor = 0 has_country_flag = YEFkb_used_64 }
+			set_country_flag = YEFkb_used_64
 			set_variable = { kb_sample = 64 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_65 }
-			set_country_flag = yefkb_used_65
+			modifier = { factor = 0 has_country_flag = YEFkb_used_65 }
+			set_country_flag = YEFkb_used_65
 			set_variable = { kb_sample = 65 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_66 }
-			set_country_flag = yefkb_used_66
+			modifier = { factor = 0 has_country_flag = YEFkb_used_66 }
+			set_country_flag = YEFkb_used_66
 			set_variable = { kb_sample = 66 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_67 }
-			set_country_flag = yefkb_used_67
+			modifier = { factor = 0 has_country_flag = YEFkb_used_67 }
+			set_country_flag = YEFkb_used_67
 			set_variable = { kb_sample = 67 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_68 }
-			set_country_flag = yefkb_used_68
+			modifier = { factor = 0 has_country_flag = YEFkb_used_68 }
+			set_country_flag = YEFkb_used_68
 			set_variable = { kb_sample = 68 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_69 }
-			set_country_flag = yefkb_used_69
+			modifier = { factor = 0 has_country_flag = YEFkb_used_69 }
+			set_country_flag = YEFkb_used_69
 			set_variable = { kb_sample = 69 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_70 }
-			set_country_flag = yefkb_used_70
+			modifier = { factor = 0 has_country_flag = YEFkb_used_70 }
+			set_country_flag = YEFkb_used_70
 			set_variable = { kb_sample = 70 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_71 }
-			set_country_flag = yefkb_used_71
+			modifier = { factor = 0 has_country_flag = YEFkb_used_71 }
+			set_country_flag = YEFkb_used_71
 			set_variable = { kb_sample = 71 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_72 }
-			set_country_flag = yefkb_used_72
+			modifier = { factor = 0 has_country_flag = YEFkb_used_72 }
+			set_country_flag = YEFkb_used_72
 			set_variable = { kb_sample = 72 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_73 }
-			set_country_flag = yefkb_used_73
+			modifier = { factor = 0 has_country_flag = YEFkb_used_73 }
+			set_country_flag = YEFkb_used_73
 			set_variable = { kb_sample = 73 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_74 }
-			set_country_flag = yefkb_used_74
+			modifier = { factor = 0 has_country_flag = YEFkb_used_74 }
+			set_country_flag = YEFkb_used_74
 			set_variable = { kb_sample = 74 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_75 }
-			set_country_flag = yefkb_used_75
+			modifier = { factor = 0 has_country_flag = YEFkb_used_75 }
+			set_country_flag = YEFkb_used_75
 			set_variable = { kb_sample = 75 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_76 }
-			set_country_flag = yefkb_used_76
+			modifier = { factor = 0 has_country_flag = YEFkb_used_76 }
+			set_country_flag = YEFkb_used_76
 			set_variable = { kb_sample = 76 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_77 }
-			set_country_flag = yefkb_used_77
+			modifier = { factor = 0 has_country_flag = YEFkb_used_77 }
+			set_country_flag = YEFkb_used_77
 			set_variable = { kb_sample = 77 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_78 }
-			set_country_flag = yefkb_used_78
+			modifier = { factor = 0 has_country_flag = YEFkb_used_78 }
+			set_country_flag = YEFkb_used_78
 			set_variable = { kb_sample = 78 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_79 }
-			set_country_flag = yefkb_used_79
+			modifier = { factor = 0 has_country_flag = YEFkb_used_79 }
+			set_country_flag = YEFkb_used_79
 			set_variable = { kb_sample = 79 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_80 }
-			set_country_flag = yefkb_used_80
+			modifier = { factor = 0 has_country_flag = YEFkb_used_80 }
+			set_country_flag = YEFkb_used_80
 			set_variable = { kb_sample = 80 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_81 }
-			set_country_flag = yefkb_used_81
+			modifier = { factor = 0 has_country_flag = YEFkb_used_81 }
+			set_country_flag = YEFkb_used_81
 			set_variable = { kb_sample = 81 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_82 }
-			set_country_flag = yefkb_used_82
+			modifier = { factor = 0 has_country_flag = YEFkb_used_82 }
+			set_country_flag = YEFkb_used_82
 			set_variable = { kb_sample = 82 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_83 }
-			set_country_flag = yefkb_used_83
+			modifier = { factor = 0 has_country_flag = YEFkb_used_83 }
+			set_country_flag = YEFkb_used_83
 			set_variable = { kb_sample = 83 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_84 }
-			set_country_flag = yefkb_used_84
+			modifier = { factor = 0 has_country_flag = YEFkb_used_84 }
+			set_country_flag = YEFkb_used_84
 			set_variable = { kb_sample = 84 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_85 }
-			set_country_flag = yefkb_used_85
+			modifier = { factor = 0 has_country_flag = YEFkb_used_85 }
+			set_country_flag = YEFkb_used_85
 			set_variable = { kb_sample = 85 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_86 }
-			set_country_flag = yefkb_used_86
+			modifier = { factor = 0 has_country_flag = YEFkb_used_86 }
+			set_country_flag = YEFkb_used_86
 			set_variable = { kb_sample = 86 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_87 }
-			set_country_flag = yefkb_used_87
+			modifier = { factor = 0 has_country_flag = YEFkb_used_87 }
+			set_country_flag = YEFkb_used_87
 			set_variable = { kb_sample = 87 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_88 }
-			set_country_flag = yefkb_used_88
+			modifier = { factor = 0 has_country_flag = YEFkb_used_88 }
+			set_country_flag = YEFkb_used_88
 			set_variable = { kb_sample = 88 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_89 }
-			set_country_flag = yefkb_used_89
+			modifier = { factor = 0 has_country_flag = YEFkb_used_89 }
+			set_country_flag = YEFkb_used_89
 			set_variable = { kb_sample = 89 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_90 }
-			set_country_flag = yefkb_used_90
+			modifier = { factor = 0 has_country_flag = YEFkb_used_90 }
+			set_country_flag = YEFkb_used_90
 			set_variable = { kb_sample = 90 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_91 }
-			set_country_flag = yefkb_used_91
+			modifier = { factor = 0 has_country_flag = YEFkb_used_91 }
+			set_country_flag = YEFkb_used_91
 			set_variable = { kb_sample = 91 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_92 }
-			set_country_flag = yefkb_used_92
+			modifier = { factor = 0 has_country_flag = YEFkb_used_92 }
+			set_country_flag = YEFkb_used_92
 			set_variable = { kb_sample = 92 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_93 }
-			set_country_flag = yefkb_used_93
+			modifier = { factor = 0 has_country_flag = YEFkb_used_93 }
+			set_country_flag = YEFkb_used_93
 			set_variable = { kb_sample = 93 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_94 }
-			set_country_flag = yefkb_used_94
+			modifier = { factor = 0 has_country_flag = YEFkb_used_94 }
+			set_country_flag = YEFkb_used_94
 			set_variable = { kb_sample = 94 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_95 }
-			set_country_flag = yefkb_used_95
+			modifier = { factor = 0 has_country_flag = YEFkb_used_95 }
+			set_country_flag = YEFkb_used_95
 			set_variable = { kb_sample = 95 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_96 }
-			set_country_flag = yefkb_used_96
+			modifier = { factor = 0 has_country_flag = YEFkb_used_96 }
+			set_country_flag = YEFkb_used_96
 			set_variable = { kb_sample = 96 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_97 }
-			set_country_flag = yefkb_used_97
+			modifier = { factor = 0 has_country_flag = YEFkb_used_97 }
+			set_country_flag = YEFkb_used_97
 			set_variable = { kb_sample = 97 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_98 }
-			set_country_flag = yefkb_used_98
+			modifier = { factor = 0 has_country_flag = YEFkb_used_98 }
+			set_country_flag = YEFkb_used_98
 			set_variable = { kb_sample = 98 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_99 }
-			set_country_flag = yefkb_used_99
+			modifier = { factor = 0 has_country_flag = YEFkb_used_99 }
+			set_country_flag = YEFkb_used_99
 			set_variable = { kb_sample = 99 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_100 }
-			set_country_flag = yefkb_used_100
+			modifier = { factor = 0 has_country_flag = YEFkb_used_100 }
+			set_country_flag = YEFkb_used_100
 			set_variable = { kb_sample = 100 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_101 }
-			set_country_flag = yefkb_used_101
+			modifier = { factor = 0 has_country_flag = YEFkb_used_101 }
+			set_country_flag = YEFkb_used_101
 			set_variable = { kb_sample = 101 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_102 }
-			set_country_flag = yefkb_used_102
+			modifier = { factor = 0 has_country_flag = YEFkb_used_102 }
+			set_country_flag = YEFkb_used_102
 			set_variable = { kb_sample = 102 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_103 }
-			set_country_flag = yefkb_used_103
+			modifier = { factor = 0 has_country_flag = YEFkb_used_103 }
+			set_country_flag = YEFkb_used_103
 			set_variable = { kb_sample = 103 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_104 }
-			set_country_flag = yefkb_used_104
+			modifier = { factor = 0 has_country_flag = YEFkb_used_104 }
+			set_country_flag = YEFkb_used_104
 			set_variable = { kb_sample = 104 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_105 }
-			set_country_flag = yefkb_used_105
+			modifier = { factor = 0 has_country_flag = YEFkb_used_105 }
+			set_country_flag = YEFkb_used_105
 			set_variable = { kb_sample = 105 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_106 }
-			set_country_flag = yefkb_used_106
+			modifier = { factor = 0 has_country_flag = YEFkb_used_106 }
+			set_country_flag = YEFkb_used_106
 			set_variable = { kb_sample = 106 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_107 }
-			set_country_flag = yefkb_used_107
+			modifier = { factor = 0 has_country_flag = YEFkb_used_107 }
+			set_country_flag = YEFkb_used_107
 			set_variable = { kb_sample = 107 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_108 }
-			set_country_flag = yefkb_used_108
+			modifier = { factor = 0 has_country_flag = YEFkb_used_108 }
+			set_country_flag = YEFkb_used_108
 			set_variable = { kb_sample = 108 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_109 }
-			set_country_flag = yefkb_used_109
+			modifier = { factor = 0 has_country_flag = YEFkb_used_109 }
+			set_country_flag = YEFkb_used_109
 			set_variable = { kb_sample = 109 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_110 }
-			set_country_flag = yefkb_used_110
+			modifier = { factor = 0 has_country_flag = YEFkb_used_110 }
+			set_country_flag = YEFkb_used_110
 			set_variable = { kb_sample = 110 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_111 }
-			set_country_flag = yefkb_used_111
+			modifier = { factor = 0 has_country_flag = YEFkb_used_111 }
+			set_country_flag = YEFkb_used_111
 			set_variable = { kb_sample = 111 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_112 }
-			set_country_flag = yefkb_used_112
+			modifier = { factor = 0 has_country_flag = YEFkb_used_112 }
+			set_country_flag = YEFkb_used_112
 			set_variable = { kb_sample = 112 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_113 }
-			set_country_flag = yefkb_used_113
+			modifier = { factor = 0 has_country_flag = YEFkb_used_113 }
+			set_country_flag = YEFkb_used_113
 			set_variable = { kb_sample = 113 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_114 }
-			set_country_flag = yefkb_used_114
+			modifier = { factor = 0 has_country_flag = YEFkb_used_114 }
+			set_country_flag = YEFkb_used_114
 			set_variable = { kb_sample = 114 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_115 }
-			set_country_flag = yefkb_used_115
+			modifier = { factor = 0 has_country_flag = YEFkb_used_115 }
+			set_country_flag = YEFkb_used_115
 			set_variable = { kb_sample = 115 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_116 }
-			set_country_flag = yefkb_used_116
+			modifier = { factor = 0 has_country_flag = YEFkb_used_116 }
+			set_country_flag = YEFkb_used_116
 			set_variable = { kb_sample = 116 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_117 }
-			set_country_flag = yefkb_used_117
+			modifier = { factor = 0 has_country_flag = YEFkb_used_117 }
+			set_country_flag = YEFkb_used_117
 			set_variable = { kb_sample = 117 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_118 }
-			set_country_flag = yefkb_used_118
+			modifier = { factor = 0 has_country_flag = YEFkb_used_118 }
+			set_country_flag = YEFkb_used_118
 			set_variable = { kb_sample = 118 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_119 }
-			set_country_flag = yefkb_used_119
+			modifier = { factor = 0 has_country_flag = YEFkb_used_119 }
+			set_country_flag = YEFkb_used_119
 			set_variable = { kb_sample = 119 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_120 }
-			set_country_flag = yefkb_used_120
+			modifier = { factor = 0 has_country_flag = YEFkb_used_120 }
+			set_country_flag = YEFkb_used_120
 			set_variable = { kb_sample = 120 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_121 }
-			set_country_flag = yefkb_used_121
+			modifier = { factor = 0 has_country_flag = YEFkb_used_121 }
+			set_country_flag = YEFkb_used_121
 			set_variable = { kb_sample = 121 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_122 }
-			set_country_flag = yefkb_used_122
+			modifier = { factor = 0 has_country_flag = YEFkb_used_122 }
+			set_country_flag = YEFkb_used_122
 			set_variable = { kb_sample = 122 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_123 }
-			set_country_flag = yefkb_used_123
+			modifier = { factor = 0 has_country_flag = YEFkb_used_123 }
+			set_country_flag = YEFkb_used_123
 			set_variable = { kb_sample = 123 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_124 }
-			set_country_flag = yefkb_used_124
+			modifier = { factor = 0 has_country_flag = YEFkb_used_124 }
+			set_country_flag = YEFkb_used_124
 			set_variable = { kb_sample = 124 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_125 }
-			set_country_flag = yefkb_used_125
+			modifier = { factor = 0 has_country_flag = YEFkb_used_125 }
+			set_country_flag = YEFkb_used_125
 			set_variable = { kb_sample = 125 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_126 }
-			set_country_flag = yefkb_used_126
+			modifier = { factor = 0 has_country_flag = YEFkb_used_126 }
+			set_country_flag = YEFkb_used_126
 			set_variable = { kb_sample = 126 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_127 }
-			set_country_flag = yefkb_used_127
+			modifier = { factor = 0 has_country_flag = YEFkb_used_127 }
+			set_country_flag = YEFkb_used_127
 			set_variable = { kb_sample = 127 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_128 }
-			set_country_flag = yefkb_used_128
+			modifier = { factor = 0 has_country_flag = YEFkb_used_128 }
+			set_country_flag = YEFkb_used_128
 			set_variable = { kb_sample = 128 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_129 }
-			set_country_flag = yefkb_used_129
+			modifier = { factor = 0 has_country_flag = YEFkb_used_129 }
+			set_country_flag = YEFkb_used_129
 			set_variable = { kb_sample = 129 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_130 }
-			set_country_flag = yefkb_used_130
+			modifier = { factor = 0 has_country_flag = YEFkb_used_130 }
+			set_country_flag = YEFkb_used_130
 			set_variable = { kb_sample = 130 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_131 }
-			set_country_flag = yefkb_used_131
+			modifier = { factor = 0 has_country_flag = YEFkb_used_131 }
+			set_country_flag = YEFkb_used_131
 			set_variable = { kb_sample = 131 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_132 }
-			set_country_flag = yefkb_used_132
+			modifier = { factor = 0 has_country_flag = YEFkb_used_132 }
+			set_country_flag = YEFkb_used_132
 			set_variable = { kb_sample = 132 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_133 }
-			set_country_flag = yefkb_used_133
+			modifier = { factor = 0 has_country_flag = YEFkb_used_133 }
+			set_country_flag = YEFkb_used_133
 			set_variable = { kb_sample = 133 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_134 }
-			set_country_flag = yefkb_used_134
+			modifier = { factor = 0 has_country_flag = YEFkb_used_134 }
+			set_country_flag = YEFkb_used_134
 			set_variable = { kb_sample = 134 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_135 }
-			set_country_flag = yefkb_used_135
+			modifier = { factor = 0 has_country_flag = YEFkb_used_135 }
+			set_country_flag = YEFkb_used_135
 			set_variable = { kb_sample = 135 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_136 }
-			set_country_flag = yefkb_used_136
+			modifier = { factor = 0 has_country_flag = YEFkb_used_136 }
+			set_country_flag = YEFkb_used_136
 			set_variable = { kb_sample = 136 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_137 }
-			set_country_flag = yefkb_used_137
+			modifier = { factor = 0 has_country_flag = YEFkb_used_137 }
+			set_country_flag = YEFkb_used_137
 			set_variable = { kb_sample = 137 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_138 }
-			set_country_flag = yefkb_used_138
+			modifier = { factor = 0 has_country_flag = YEFkb_used_138 }
+			set_country_flag = YEFkb_used_138
 			set_variable = { kb_sample = 138 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_139 }
-			set_country_flag = yefkb_used_139
+			modifier = { factor = 0 has_country_flag = YEFkb_used_139 }
+			set_country_flag = YEFkb_used_139
 			set_variable = { kb_sample = 139 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_140 }
-			set_country_flag = yefkb_used_140
+			modifier = { factor = 0 has_country_flag = YEFkb_used_140 }
+			set_country_flag = YEFkb_used_140
 			set_variable = { kb_sample = 140 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_141 }
-			set_country_flag = yefkb_used_141
+			modifier = { factor = 0 has_country_flag = YEFkb_used_141 }
+			set_country_flag = YEFkb_used_141
 			set_variable = { kb_sample = 141 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_142 }
-			set_country_flag = yefkb_used_142
+			modifier = { factor = 0 has_country_flag = YEFkb_used_142 }
+			set_country_flag = YEFkb_used_142
 			set_variable = { kb_sample = 142 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_143 }
-			set_country_flag = yefkb_used_143
+			modifier = { factor = 0 has_country_flag = YEFkb_used_143 }
+			set_country_flag = YEFkb_used_143
 			set_variable = { kb_sample = 143 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_144 }
-			set_country_flag = yefkb_used_144
+			modifier = { factor = 0 has_country_flag = YEFkb_used_144 }
+			set_country_flag = YEFkb_used_144
 			set_variable = { kb_sample = 144 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_145 }
-			set_country_flag = yefkb_used_145
+			modifier = { factor = 0 has_country_flag = YEFkb_used_145 }
+			set_country_flag = YEFkb_used_145
 			set_variable = { kb_sample = 145 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_146 }
-			set_country_flag = yefkb_used_146
+			modifier = { factor = 0 has_country_flag = YEFkb_used_146 }
+			set_country_flag = YEFkb_used_146
 			set_variable = { kb_sample = 146 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_147 }
-			set_country_flag = yefkb_used_147
+			modifier = { factor = 0 has_country_flag = YEFkb_used_147 }
+			set_country_flag = YEFkb_used_147
 			set_variable = { kb_sample = 147 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_148 }
-			set_country_flag = yefkb_used_148
+			modifier = { factor = 0 has_country_flag = YEFkb_used_148 }
+			set_country_flag = YEFkb_used_148
 			set_variable = { kb_sample = 148 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_149 }
-			set_country_flag = yefkb_used_149
+			modifier = { factor = 0 has_country_flag = YEFkb_used_149 }
+			set_country_flag = YEFkb_used_149
 			set_variable = { kb_sample = 149 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_150 }
-			set_country_flag = yefkb_used_150
+			modifier = { factor = 0 has_country_flag = YEFkb_used_150 }
+			set_country_flag = YEFkb_used_150
 			set_variable = { kb_sample = 150 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_151 }
-			set_country_flag = yefkb_used_151
+			modifier = { factor = 0 has_country_flag = YEFkb_used_151 }
+			set_country_flag = YEFkb_used_151
 			set_variable = { kb_sample = 151 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_152 }
-			set_country_flag = yefkb_used_152
+			modifier = { factor = 0 has_country_flag = YEFkb_used_152 }
+			set_country_flag = YEFkb_used_152
 			set_variable = { kb_sample = 152 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_153 }
-			set_country_flag = yefkb_used_153
+			modifier = { factor = 0 has_country_flag = YEFkb_used_153 }
+			set_country_flag = YEFkb_used_153
 			set_variable = { kb_sample = 153 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_154 }
-			set_country_flag = yefkb_used_154
+			modifier = { factor = 0 has_country_flag = YEFkb_used_154 }
+			set_country_flag = YEFkb_used_154
 			set_variable = { kb_sample = 154 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_155 }
-			set_country_flag = yefkb_used_155
+			modifier = { factor = 0 has_country_flag = YEFkb_used_155 }
+			set_country_flag = YEFkb_used_155
 			set_variable = { kb_sample = 155 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_156 }
-			set_country_flag = yefkb_used_156
+			modifier = { factor = 0 has_country_flag = YEFkb_used_156 }
+			set_country_flag = YEFkb_used_156
 			set_variable = { kb_sample = 156 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_157 }
-			set_country_flag = yefkb_used_157
+			modifier = { factor = 0 has_country_flag = YEFkb_used_157 }
+			set_country_flag = YEFkb_used_157
 			set_variable = { kb_sample = 157 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_158 }
-			set_country_flag = yefkb_used_158
+			modifier = { factor = 0 has_country_flag = YEFkb_used_158 }
+			set_country_flag = YEFkb_used_158
 			set_variable = { kb_sample = 158 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_159 }
-			set_country_flag = yefkb_used_159
+			modifier = { factor = 0 has_country_flag = YEFkb_used_159 }
+			set_country_flag = YEFkb_used_159
 			set_variable = { kb_sample = 159 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_160 }
-			set_country_flag = yefkb_used_160
+			modifier = { factor = 0 has_country_flag = YEFkb_used_160 }
+			set_country_flag = YEFkb_used_160
 			set_variable = { kb_sample = 160 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_161 }
-			set_country_flag = yefkb_used_161
+			modifier = { factor = 0 has_country_flag = YEFkb_used_161 }
+			set_country_flag = YEFkb_used_161
 			set_variable = { kb_sample = 161 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_162 }
-			set_country_flag = yefkb_used_162
+			modifier = { factor = 0 has_country_flag = YEFkb_used_162 }
+			set_country_flag = YEFkb_used_162
 			set_variable = { kb_sample = 162 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_163 }
-			set_country_flag = yefkb_used_163
+			modifier = { factor = 0 has_country_flag = YEFkb_used_163 }
+			set_country_flag = YEFkb_used_163
 			set_variable = { kb_sample = 163 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_164 }
-			set_country_flag = yefkb_used_164
+			modifier = { factor = 0 has_country_flag = YEFkb_used_164 }
+			set_country_flag = YEFkb_used_164
 			set_variable = { kb_sample = 164 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_165 }
-			set_country_flag = yefkb_used_165
+			modifier = { factor = 0 has_country_flag = YEFkb_used_165 }
+			set_country_flag = YEFkb_used_165
 			set_variable = { kb_sample = 165 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_166 }
-			set_country_flag = yefkb_used_166
+			modifier = { factor = 0 has_country_flag = YEFkb_used_166 }
+			set_country_flag = YEFkb_used_166
 			set_variable = { kb_sample = 166 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_167 }
-			set_country_flag = yefkb_used_167
+			modifier = { factor = 0 has_country_flag = YEFkb_used_167 }
+			set_country_flag = YEFkb_used_167
 			set_variable = { kb_sample = 167 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_168 }
-			set_country_flag = yefkb_used_168
+			modifier = { factor = 0 has_country_flag = YEFkb_used_168 }
+			set_country_flag = YEFkb_used_168
 			set_variable = { kb_sample = 168 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_169 }
-			set_country_flag = yefkb_used_169
+			modifier = { factor = 0 has_country_flag = YEFkb_used_169 }
+			set_country_flag = YEFkb_used_169
 			set_variable = { kb_sample = 169 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_170 }
-			set_country_flag = yefkb_used_170
+			modifier = { factor = 0 has_country_flag = YEFkb_used_170 }
+			set_country_flag = YEFkb_used_170
 			set_variable = { kb_sample = 170 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_171 }
-			set_country_flag = yefkb_used_171
+			modifier = { factor = 0 has_country_flag = YEFkb_used_171 }
+			set_country_flag = YEFkb_used_171
 			set_variable = { kb_sample = 171 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_172 }
-			set_country_flag = yefkb_used_172
+			modifier = { factor = 0 has_country_flag = YEFkb_used_172 }
+			set_country_flag = YEFkb_used_172
 			set_variable = { kb_sample = 172 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_173 }
-			set_country_flag = yefkb_used_173
+			modifier = { factor = 0 has_country_flag = YEFkb_used_173 }
+			set_country_flag = YEFkb_used_173
 			set_variable = { kb_sample = 173 }
 		}
 		1 = {
-			modifier = { factor = 0 has_country_flag = yefkb_used_174 }
-			set_country_flag = yefkb_used_174
+			modifier = { factor = 0 has_country_flag = YEFkb_used_174 }
+			set_country_flag = YEFkb_used_174
 			set_variable = { kb_sample = 174 }
 		}
 	}
@@ -10044,84 +10701,21 @@ YEF_KB_debug_setup = {
 		else = {
 			set_variable = { kb_race = 49 }
 		}
-		if = {
-			limit = { check_variable = { kb_race = 30 } }
-			YEF_KB_load_1944 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 32 } }
-			YEF_KB_load_1944 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 33 } }
-			YEF_KB_load_1944 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 35 } }
-			YEF_KB_load_1945 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 36 } }
-			YEF_KB_load_1944 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 37 } }
-			YEF_KB_load_1945 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 38 } }
-			YEF_KB_load_1945 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 39 } }
-			YEF_KB_load_1944 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 40 } }
-			YEF_KB_load_1946 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 41 } }
-			YEF_KB_load_1945 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 42 } }
-			YEF_KB_load_1946 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 43 } }
-			YEF_KB_load_1946 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 44 } }
-			YEF_KB_load_1945 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 45 } }
-			YEF_KB_load_1947 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 46 } }
-			YEF_KB_load_1946 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 47 } }
-			YEF_KB_load_1947 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 48 } }
-			YEF_KB_load_1947 = yes
-		}
-		if = {
-			limit = { check_variable = { kb_race = 49 } }
-			YEF_KB_load_1946 = yes
-		}
+		set_country_flag = kb_practice
+		clr_country_flag = YEFkb_pool_active
 		set_variable = { kb_mode = 0 }
 		set_variable = { kb_stake = 0 }
 		set_variable = { kb_net = 0 }
 		set_country_flag = kb_active
 		YEF_KB_prepare = yes
 	}
-	clr_country_flag = yefkb_book
+	clr_country_flag = YEFkb_book
 	set_country_flag = kb_open
+}
+
+YEF_KB_end_practice = {
+	if = {
+		limit = { has_country_flag = kb_practice }
+		YEF_KB_reset = yes
+	}
 }

@@ -2,8 +2,16 @@ on_actions = {
 	on_daily_JAP = {
 		effect = {
 			if = {
-				limit = { is_ai = no date > 1937.12.31 date < 1948.01.01 }
-				YEF_KB_tick = yes
+				limit = { is_ai = no date > 1938.04.30 date < 1948.01.01 }
+				if = {
+					limit = { NOT = { has_country_flag = kb_invited } }
+					set_country_flag = kb_invited
+					country_event = { id = YEFJAPflavor.1 }
+				}
+				if = {
+					limit = { has_country_flag = kb_subscribed }
+					YEF_KB_tick = yes
+				}
 			}
 		}
 	}

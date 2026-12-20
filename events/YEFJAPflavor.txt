@@ -1,0 +1,22 @@
+add_namespace = YEFJAPflavor
+
+country_event = {
+	id = YEFJAPflavor.1
+	title = YEFJAPflavor.1.t
+	desc = YEFJAPflavor.1.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = YEFJAPflavor.1.a
+		custom_effect_tooltip = YEF_KB_subscribe_tt
+		hidden_effect = {
+			set_country_flag = kb_subscribed
+			if = {
+				limit = { has_country_flag = kb_practice }
+				YEF_KB_reset = yes
+			}
+			YEF_KB_calendar = yes
+		}
+	}
+	option = { name = YEFJAPflavor.1.b }
+}

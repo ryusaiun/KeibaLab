@@ -1,11 +1,882 @@
 guiTypes = {
 	containerWindowType = {
+		name = "kb_heat_entry"
+		position = { x = 0 y = 0 }
+		size = { width = 740 height = 264 }
+		iconType = {
+			name = "kb1_1_1"
+			spriteType = "GFX_kb1_1_1"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_1_2"
+			spriteType = "GFX_kb1_1_2"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_1_3"
+			spriteType = "GFX_kb1_1_3"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_1_4"
+			spriteType = "GFX_kb1_1_4"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_1"
+			spriteType = "GFX_kb1_2_1"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_2"
+			spriteType = "GFX_kb1_2_2"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_3"
+			spriteType = "GFX_kb1_2_3"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_4"
+			spriteType = "GFX_kb1_2_4"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_1"
+			spriteType = "GFX_kb1_3_1"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_2"
+			spriteType = "GFX_kb1_3_2"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_3"
+			spriteType = "GFX_kb1_3_3"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_4"
+			spriteType = "GFX_kb1_3_4"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_1"
+			spriteType = "GFX_kb1_4_1"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_2"
+			spriteType = "GFX_kb1_4_2"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_3"
+			spriteType = "GFX_kb1_4_3"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_4"
+			spriteType = "GFX_kb1_4_4"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_1"
+			spriteType = "GFX_kb1_5_1"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_2"
+			spriteType = "GFX_kb1_5_2"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_3"
+			spriteType = "GFX_kb1_5_3"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_4"
+			spriteType = "GFX_kb1_5_4"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_1"
+			spriteType = "GFX_kb1_6_1"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_2"
+			spriteType = "GFX_kb1_6_2"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_3"
+			spriteType = "GFX_kb1_6_3"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_4"
+			spriteType = "GFX_kb1_6_4"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_1"
+			spriteType = "GFX_kb2_1_1"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_2"
+			spriteType = "GFX_kb2_1_2"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_3"
+			spriteType = "GFX_kb2_1_3"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_4"
+			spriteType = "GFX_kb2_1_4"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_1"
+			spriteType = "GFX_kb2_2_1"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_2"
+			spriteType = "GFX_kb2_2_2"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_3"
+			spriteType = "GFX_kb2_2_3"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_4"
+			spriteType = "GFX_kb2_2_4"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_1"
+			spriteType = "GFX_kb2_3_1"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_2"
+			spriteType = "GFX_kb2_3_2"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_3"
+			spriteType = "GFX_kb2_3_3"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_4"
+			spriteType = "GFX_kb2_3_4"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_1"
+			spriteType = "GFX_kb2_4_1"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_2"
+			spriteType = "GFX_kb2_4_2"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_3"
+			spriteType = "GFX_kb2_4_3"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_4"
+			spriteType = "GFX_kb2_4_4"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_1"
+			spriteType = "GFX_kb2_5_1"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_2"
+			spriteType = "GFX_kb2_5_2"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_3"
+			spriteType = "GFX_kb2_5_3"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_4"
+			spriteType = "GFX_kb2_5_4"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_1"
+			spriteType = "GFX_kb2_6_1"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_2"
+			spriteType = "GFX_kb2_6_2"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_3"
+			spriteType = "GFX_kb2_6_3"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_4"
+			spriteType = "GFX_kb2_6_4"
+			position = { x = 0 y = 44 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_1"
+			spriteType = "GFX_kb3_1_1"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_2"
+			spriteType = "GFX_kb3_1_2"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_3"
+			spriteType = "GFX_kb3_1_3"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_4"
+			spriteType = "GFX_kb3_1_4"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_1"
+			spriteType = "GFX_kb3_2_1"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_2"
+			spriteType = "GFX_kb3_2_2"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_3"
+			spriteType = "GFX_kb3_2_3"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_4"
+			spriteType = "GFX_kb3_2_4"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_1"
+			spriteType = "GFX_kb3_3_1"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_2"
+			spriteType = "GFX_kb3_3_2"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_3"
+			spriteType = "GFX_kb3_3_3"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_4"
+			spriteType = "GFX_kb3_3_4"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_1"
+			spriteType = "GFX_kb3_4_1"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_2"
+			spriteType = "GFX_kb3_4_2"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_3"
+			spriteType = "GFX_kb3_4_3"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_4"
+			spriteType = "GFX_kb3_4_4"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_1"
+			spriteType = "GFX_kb3_5_1"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_2"
+			spriteType = "GFX_kb3_5_2"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_3"
+			spriteType = "GFX_kb3_5_3"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_4"
+			spriteType = "GFX_kb3_5_4"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_1"
+			spriteType = "GFX_kb3_6_1"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_2"
+			spriteType = "GFX_kb3_6_2"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_3"
+			spriteType = "GFX_kb3_6_3"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_4"
+			spriteType = "GFX_kb3_6_4"
+			position = { x = 0 y = 88 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_1"
+			spriteType = "GFX_kb4_1_1"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_2"
+			spriteType = "GFX_kb4_1_2"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_3"
+			spriteType = "GFX_kb4_1_3"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_4"
+			spriteType = "GFX_kb4_1_4"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_1"
+			spriteType = "GFX_kb4_2_1"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_2"
+			spriteType = "GFX_kb4_2_2"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_3"
+			spriteType = "GFX_kb4_2_3"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_4"
+			spriteType = "GFX_kb4_2_4"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_1"
+			spriteType = "GFX_kb4_3_1"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_2"
+			spriteType = "GFX_kb4_3_2"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_3"
+			spriteType = "GFX_kb4_3_3"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_4"
+			spriteType = "GFX_kb4_3_4"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_1"
+			spriteType = "GFX_kb4_4_1"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_2"
+			spriteType = "GFX_kb4_4_2"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_3"
+			spriteType = "GFX_kb4_4_3"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_4"
+			spriteType = "GFX_kb4_4_4"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_1"
+			spriteType = "GFX_kb4_5_1"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_2"
+			spriteType = "GFX_kb4_5_2"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_3"
+			spriteType = "GFX_kb4_5_3"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_4"
+			spriteType = "GFX_kb4_5_4"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_1"
+			spriteType = "GFX_kb4_6_1"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_2"
+			spriteType = "GFX_kb4_6_2"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_3"
+			spriteType = "GFX_kb4_6_3"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_4"
+			spriteType = "GFX_kb4_6_4"
+			position = { x = 0 y = 132 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_1"
+			spriteType = "GFX_kb5_1_1"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_2"
+			spriteType = "GFX_kb5_1_2"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_3"
+			spriteType = "GFX_kb5_1_3"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_4"
+			spriteType = "GFX_kb5_1_4"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_1"
+			spriteType = "GFX_kb5_2_1"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_2"
+			spriteType = "GFX_kb5_2_2"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_3"
+			spriteType = "GFX_kb5_2_3"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_4"
+			spriteType = "GFX_kb5_2_4"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_1"
+			spriteType = "GFX_kb5_3_1"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_2"
+			spriteType = "GFX_kb5_3_2"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_3"
+			spriteType = "GFX_kb5_3_3"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_4"
+			spriteType = "GFX_kb5_3_4"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_1"
+			spriteType = "GFX_kb5_4_1"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_2"
+			spriteType = "GFX_kb5_4_2"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_3"
+			spriteType = "GFX_kb5_4_3"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_4"
+			spriteType = "GFX_kb5_4_4"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_1"
+			spriteType = "GFX_kb5_5_1"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_2"
+			spriteType = "GFX_kb5_5_2"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_3"
+			spriteType = "GFX_kb5_5_3"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_4"
+			spriteType = "GFX_kb5_5_4"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_1"
+			spriteType = "GFX_kb5_6_1"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_2"
+			spriteType = "GFX_kb5_6_2"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_3"
+			spriteType = "GFX_kb5_6_3"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_4"
+			spriteType = "GFX_kb5_6_4"
+			position = { x = 0 y = 176 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_1"
+			spriteType = "GFX_kb6_1_1"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_2"
+			spriteType = "GFX_kb6_1_2"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_3"
+			spriteType = "GFX_kb6_1_3"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_4"
+			spriteType = "GFX_kb6_1_4"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_1"
+			spriteType = "GFX_kb6_2_1"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_2"
+			spriteType = "GFX_kb6_2_2"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_3"
+			spriteType = "GFX_kb6_2_3"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_4"
+			spriteType = "GFX_kb6_2_4"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_1"
+			spriteType = "GFX_kb6_3_1"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_2"
+			spriteType = "GFX_kb6_3_2"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_3"
+			spriteType = "GFX_kb6_3_3"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_4"
+			spriteType = "GFX_kb6_3_4"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_1"
+			spriteType = "GFX_kb6_4_1"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_2"
+			spriteType = "GFX_kb6_4_2"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_3"
+			spriteType = "GFX_kb6_4_3"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_4"
+			spriteType = "GFX_kb6_4_4"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_1"
+			spriteType = "GFX_kb6_5_1"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_2"
+			spriteType = "GFX_kb6_5_2"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_3"
+			spriteType = "GFX_kb6_5_3"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_4"
+			spriteType = "GFX_kb6_5_4"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_1"
+			spriteType = "GFX_kb6_6_1"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_2"
+			spriteType = "GFX_kb6_6_2"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_3"
+			spriteType = "GFX_kb6_6_3"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_4"
+			spriteType = "GFX_kb6_6_4"
+			position = { x = 0 y = 220 }
+			alwaystransparent = yes
+		}
+	}
+	containerWindowType = {
 		name = "YEF_KB_panel"
+		moveable = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
 		iconType = {
 			name = "kb_track"
+			alwaystransparent = yes
 			spriteType = "GFX_kb_track"
 			position = { x = 0 y = 0 }
 		}
@@ -93,869 +964,13 @@ guiTypes = {
 			pdx_tooltip = "YEF_KB_6"
 			buttonFont = "hoi_18mbs"
 		}
-		iconType = {
-			name = "kb1_1_1"
-			spriteType = "GFX_kb1_1_1"
+		gridBoxType = {
+			name = "kb_heat_grid"
 			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_1_2"
-			spriteType = "GFX_kb1_1_2"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_1_3"
-			spriteType = "GFX_kb1_1_3"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_1_4"
-			spriteType = "GFX_kb1_1_4"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_1"
-			spriteType = "GFX_kb1_2_1"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_2"
-			spriteType = "GFX_kb1_2_2"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_3"
-			spriteType = "GFX_kb1_2_3"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_2_4"
-			spriteType = "GFX_kb1_2_4"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_1"
-			spriteType = "GFX_kb1_3_1"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_2"
-			spriteType = "GFX_kb1_3_2"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_3"
-			spriteType = "GFX_kb1_3_3"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_3_4"
-			spriteType = "GFX_kb1_3_4"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_1"
-			spriteType = "GFX_kb1_4_1"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_2"
-			spriteType = "GFX_kb1_4_2"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_3"
-			spriteType = "GFX_kb1_4_3"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_4_4"
-			spriteType = "GFX_kb1_4_4"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_1"
-			spriteType = "GFX_kb1_5_1"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_2"
-			spriteType = "GFX_kb1_5_2"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_3"
-			spriteType = "GFX_kb1_5_3"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_5_4"
-			spriteType = "GFX_kb1_5_4"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_1"
-			spriteType = "GFX_kb1_6_1"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_2"
-			spriteType = "GFX_kb1_6_2"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_3"
-			spriteType = "GFX_kb1_6_3"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb1_6_4"
-			spriteType = "GFX_kb1_6_4"
-			position = { x = 150 y = 230 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_1"
-			spriteType = "GFX_kb2_1_1"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_2"
-			spriteType = "GFX_kb2_1_2"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_3"
-			spriteType = "GFX_kb2_1_3"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_1_4"
-			spriteType = "GFX_kb2_1_4"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_1"
-			spriteType = "GFX_kb2_2_1"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_2"
-			spriteType = "GFX_kb2_2_2"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_3"
-			spriteType = "GFX_kb2_2_3"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_2_4"
-			spriteType = "GFX_kb2_2_4"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_1"
-			spriteType = "GFX_kb2_3_1"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_2"
-			spriteType = "GFX_kb2_3_2"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_3"
-			spriteType = "GFX_kb2_3_3"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_3_4"
-			spriteType = "GFX_kb2_3_4"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_1"
-			spriteType = "GFX_kb2_4_1"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_2"
-			spriteType = "GFX_kb2_4_2"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_3"
-			spriteType = "GFX_kb2_4_3"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_4_4"
-			spriteType = "GFX_kb2_4_4"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_1"
-			spriteType = "GFX_kb2_5_1"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_2"
-			spriteType = "GFX_kb2_5_2"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_3"
-			spriteType = "GFX_kb2_5_3"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_5_4"
-			spriteType = "GFX_kb2_5_4"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_1"
-			spriteType = "GFX_kb2_6_1"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_2"
-			spriteType = "GFX_kb2_6_2"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_3"
-			spriteType = "GFX_kb2_6_3"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb2_6_4"
-			spriteType = "GFX_kb2_6_4"
-			position = { x = 150 y = 274 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_1"
-			spriteType = "GFX_kb3_1_1"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_2"
-			spriteType = "GFX_kb3_1_2"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_3"
-			spriteType = "GFX_kb3_1_3"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_1_4"
-			spriteType = "GFX_kb3_1_4"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_1"
-			spriteType = "GFX_kb3_2_1"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_2"
-			spriteType = "GFX_kb3_2_2"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_3"
-			spriteType = "GFX_kb3_2_3"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_2_4"
-			spriteType = "GFX_kb3_2_4"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_1"
-			spriteType = "GFX_kb3_3_1"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_2"
-			spriteType = "GFX_kb3_3_2"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_3"
-			spriteType = "GFX_kb3_3_3"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_3_4"
-			spriteType = "GFX_kb3_3_4"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_1"
-			spriteType = "GFX_kb3_4_1"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_2"
-			spriteType = "GFX_kb3_4_2"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_3"
-			spriteType = "GFX_kb3_4_3"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_4_4"
-			spriteType = "GFX_kb3_4_4"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_1"
-			spriteType = "GFX_kb3_5_1"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_2"
-			spriteType = "GFX_kb3_5_2"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_3"
-			spriteType = "GFX_kb3_5_3"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_5_4"
-			spriteType = "GFX_kb3_5_4"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_1"
-			spriteType = "GFX_kb3_6_1"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_2"
-			spriteType = "GFX_kb3_6_2"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_3"
-			spriteType = "GFX_kb3_6_3"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb3_6_4"
-			spriteType = "GFX_kb3_6_4"
-			position = { x = 150 y = 318 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_1"
-			spriteType = "GFX_kb4_1_1"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_2"
-			spriteType = "GFX_kb4_1_2"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_3"
-			spriteType = "GFX_kb4_1_3"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_1_4"
-			spriteType = "GFX_kb4_1_4"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_1"
-			spriteType = "GFX_kb4_2_1"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_2"
-			spriteType = "GFX_kb4_2_2"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_3"
-			spriteType = "GFX_kb4_2_3"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_2_4"
-			spriteType = "GFX_kb4_2_4"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_1"
-			spriteType = "GFX_kb4_3_1"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_2"
-			spriteType = "GFX_kb4_3_2"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_3"
-			spriteType = "GFX_kb4_3_3"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_3_4"
-			spriteType = "GFX_kb4_3_4"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_1"
-			spriteType = "GFX_kb4_4_1"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_2"
-			spriteType = "GFX_kb4_4_2"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_3"
-			spriteType = "GFX_kb4_4_3"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_4_4"
-			spriteType = "GFX_kb4_4_4"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_1"
-			spriteType = "GFX_kb4_5_1"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_2"
-			spriteType = "GFX_kb4_5_2"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_3"
-			spriteType = "GFX_kb4_5_3"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_5_4"
-			spriteType = "GFX_kb4_5_4"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_1"
-			spriteType = "GFX_kb4_6_1"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_2"
-			spriteType = "GFX_kb4_6_2"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_3"
-			spriteType = "GFX_kb4_6_3"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb4_6_4"
-			spriteType = "GFX_kb4_6_4"
-			position = { x = 150 y = 362 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_1"
-			spriteType = "GFX_kb5_1_1"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_2"
-			spriteType = "GFX_kb5_1_2"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_3"
-			spriteType = "GFX_kb5_1_3"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_1_4"
-			spriteType = "GFX_kb5_1_4"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_1"
-			spriteType = "GFX_kb5_2_1"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_2"
-			spriteType = "GFX_kb5_2_2"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_3"
-			spriteType = "GFX_kb5_2_3"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_2_4"
-			spriteType = "GFX_kb5_2_4"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_1"
-			spriteType = "GFX_kb5_3_1"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_2"
-			spriteType = "GFX_kb5_3_2"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_3"
-			spriteType = "GFX_kb5_3_3"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_3_4"
-			spriteType = "GFX_kb5_3_4"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_1"
-			spriteType = "GFX_kb5_4_1"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_2"
-			spriteType = "GFX_kb5_4_2"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_3"
-			spriteType = "GFX_kb5_4_3"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_4_4"
-			spriteType = "GFX_kb5_4_4"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_1"
-			spriteType = "GFX_kb5_5_1"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_2"
-			spriteType = "GFX_kb5_5_2"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_3"
-			spriteType = "GFX_kb5_5_3"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_5_4"
-			spriteType = "GFX_kb5_5_4"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_1"
-			spriteType = "GFX_kb5_6_1"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_2"
-			spriteType = "GFX_kb5_6_2"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_3"
-			spriteType = "GFX_kb5_6_3"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb5_6_4"
-			spriteType = "GFX_kb5_6_4"
-			position = { x = 150 y = 406 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_1"
-			spriteType = "GFX_kb6_1_1"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_2"
-			spriteType = "GFX_kb6_1_2"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_3"
-			spriteType = "GFX_kb6_1_3"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_1_4"
-			spriteType = "GFX_kb6_1_4"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_1"
-			spriteType = "GFX_kb6_2_1"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_2"
-			spriteType = "GFX_kb6_2_2"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_3"
-			spriteType = "GFX_kb6_2_3"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_2_4"
-			spriteType = "GFX_kb6_2_4"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_1"
-			spriteType = "GFX_kb6_3_1"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_2"
-			spriteType = "GFX_kb6_3_2"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_3"
-			spriteType = "GFX_kb6_3_3"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_3_4"
-			spriteType = "GFX_kb6_3_4"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_1"
-			spriteType = "GFX_kb6_4_1"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_2"
-			spriteType = "GFX_kb6_4_2"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_3"
-			spriteType = "GFX_kb6_4_3"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_4_4"
-			spriteType = "GFX_kb6_4_4"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_1"
-			spriteType = "GFX_kb6_5_1"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_2"
-			spriteType = "GFX_kb6_5_2"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_3"
-			spriteType = "GFX_kb6_5_3"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_5_4"
-			spriteType = "GFX_kb6_5_4"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_1"
-			spriteType = "GFX_kb6_6_1"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_2"
-			spriteType = "GFX_kb6_6_2"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_3"
-			spriteType = "GFX_kb6_6_3"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
-		}
-		iconType = {
-			name = "kb6_6_4"
-			spriteType = "GFX_kb6_6_4"
-			position = { x = 150 y = 450 }
-			alwaystransparent = yes
+			size = { width = 740 height = 264 }
+			slotsize = { width = 740 height = 264 }
+			max_slots_horizontal = 1
+			max_slots_vertical = 1
 		}
 		instantTextBoxType = {
 			name = "kb_card1"
@@ -1114,11 +1129,13 @@ guiTypes = {
 	}
 	containerWindowType = {
 		name = "YEF_KB_archive"
+		moveable = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
 		iconType = {
 			name = "kb_bookbg"
+			alwaystransparent = yes
 			spriteType = "GFX_kb_book"
 			position = { x = 0 y = 0 }
 		}
@@ -1314,11 +1331,13 @@ guiTypes = {
 	}
 	containerWindowType = {
 		name = "YEF_KB_results"
+		moveable = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
 		iconType = {
 			name = "kb_finishbg"
+			alwaystransparent = yes
 			spriteType = "GFX_kb_book"
 			position = { x = 0 y = 0 }
 		}
