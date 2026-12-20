@@ -1,0 +1,1458 @@
+spriteTypes = {
+	spriteType = { name = "GFX_kb_key0" texturefile = "gfx/interface/key0.png" }
+	spriteType = { name = "GFX_kb_idle0" texturefile = "gfx/interface/idle0.png" }
+	spriteType = { name = "GFX_kb_key1" texturefile = "gfx/interface/key1.png" }
+	spriteType = { name = "GFX_kb_idle1" texturefile = "gfx/interface/idle1.png" }
+	spriteType = { name = "GFX_kb_key2" texturefile = "gfx/interface/key2.png" }
+	spriteType = { name = "GFX_kb_idle2" texturefile = "gfx/interface/idle2.png" }
+	spriteType = { name = "GFX_kb_key3" texturefile = "gfx/interface/key3.png" }
+	spriteType = { name = "GFX_kb_idle3" texturefile = "gfx/interface/idle3.png" }
+	spriteType = { name = "GFX_kb_key4" texturefile = "gfx/interface/key4.png" }
+	spriteType = { name = "GFX_kb_idle4" texturefile = "gfx/interface/idle4.png" }
+	spriteType = { name = "GFX_kb_key5" texturefile = "gfx/interface/key5.png" }
+	spriteType = { name = "GFX_kb_idle5" texturefile = "gfx/interface/idle5.png" }
+	spriteType = { name = "GFX_kb_key6" texturefile = "gfx/interface/key6.png" }
+	spriteType = { name = "GFX_kb_key7" texturefile = "gfx/interface/key7.png" }
+	spriteType = { name = "GFX_kb_track" texturefile = "gfx/interface/yef_track.png" }
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_1_1"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_1_2"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_1_3"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_1_4"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_2_1"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_2_2"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_2_3"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_2_4"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_3_1"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_3_2"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_3_3"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_3_4"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_4_1"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_4_2"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_4_3"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_4_4"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_5_1"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_5_2"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_5_3"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_5_4"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_6_1"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_6_2"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_6_3"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb1_6_4"
+		texturefile = "gfx/interface/run0.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_1_1"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_1_2"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_1_3"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_1_4"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_2_1"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_2_2"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_2_3"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_2_4"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_3_1"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_3_2"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_3_3"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_3_4"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_4_1"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_4_2"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_4_3"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_4_4"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_5_1"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_5_2"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_5_3"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_5_4"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_6_1"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_6_2"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_6_3"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb2_6_4"
+		texturefile = "gfx/interface/run1.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_1_1"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_1_2"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_1_3"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_1_4"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_2_1"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_2_2"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_2_3"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_2_4"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_3_1"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_3_2"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_3_3"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_3_4"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_4_1"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_4_2"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_4_3"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_4_4"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_5_1"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_5_2"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_5_3"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_5_4"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_6_1"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_6_2"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_6_3"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb3_6_4"
+		texturefile = "gfx/interface/run2.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_1_1"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_1_2"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_1_3"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_1_4"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_2_1"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_2_2"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_2_3"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_2_4"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_3_1"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_3_2"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_3_3"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_3_4"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_4_1"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_4_2"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_4_3"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_4_4"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_5_1"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_5_2"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_5_3"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_5_4"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_6_1"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_6_2"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_6_3"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb4_6_4"
+		texturefile = "gfx/interface/run3.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_1_1"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_1_2"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_1_3"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_1_4"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_2_1"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_2_2"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_2_3"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_2_4"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_3_1"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_3_2"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_3_3"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_3_4"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_4_1"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_4_2"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_4_3"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_4_4"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_5_1"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_5_2"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_5_3"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_5_4"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_6_1"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_6_2"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_6_3"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb5_6_4"
+		texturefile = "gfx/interface/run4.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_1_1"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_1_2"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_1_3"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_1_4"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_1_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_2_1"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_2_2"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_2_3"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_2_4"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_2_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_3_1"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_3_2"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_3_3"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_3_4"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_3_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_4_1"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_4_2"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_4_3"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_4_4"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_4_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_5_1"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_5_2"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_5_3"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_5_4"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_5_s4.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_6_1"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s1.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_6_2"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s2.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_6_3"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s3.shader"
+	}
+	frameAnimatedSpriteType = {
+		name = "GFX_kb6_6_4"
+		texturefile = "gfx/interface/run5.png"
+		noOfFrames = 121
+		animation_rate_fps = 10
+		looping = no
+		play_on_show = yes
+		alwaystransparent = yes
+		effectFile = "gfx/FX/yef_kb_6_s4.shader"
+	}
+	spriteType = { name = "GFX_kb_book" texturefile = "gfx/interface/kb_book.png" }
+}

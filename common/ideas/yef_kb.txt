@@ -1,0 +1,22 @@
+ideas = {
+	country = {
+		YEF_KB_derby = { # 府中一日
+			picture = HABSBURG_cavalry
+			allowed = { original_tag = JAP }
+			removal_cost = -1
+			modifier = { political_power_gain = 0.05 }
+		}
+		YEF_KB_upset = { # 一券千金
+			picture = HABSBURG_cavalry
+			allowed = { original_tag = JAP }
+			removal_cost = -1
+			modifier = { political_power_gain = 0.10 }
+		}
+		YEF_KB_crown = { # 三荣冠马的凯旋
+			picture = HABSBURG_cavalry
+			allowed = { original_tag = JAP }
+			removal_cost = -1
+			modifier = { stability_factor = 0.02 }
+		}
+	}
+}

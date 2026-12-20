@@ -1,0 +1,1637 @@
+guiTypes = {
+	containerWindowType = {
+		name = "YEF_KB_panel"
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		iconType = {
+			name = "kb_track"
+			spriteType = "GFX_kb_track"
+			position = { x = 0 y = 0 }
+		}
+		iconType = {
+			name = "idle0"
+			spriteType = "GFX_kb_idle0"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "idle1"
+			spriteType = "GFX_kb_idle1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "idle2"
+			spriteType = "GFX_kb_idle2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "idle3"
+			spriteType = "GFX_kb_idle3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "idle4"
+			spriteType = "GFX_kb_idle4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "idle5"
+			spriteType = "GFX_kb_idle5"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "pick1"
+			position = { x = 14 y = 231 }
+			quadTextureSprite = "GFX_kb_key0"
+			buttonText = "YEF_KB_1"
+			pdx_tooltip = "YEF_KB_1"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "pick2"
+			position = { x = 14 y = 275 }
+			quadTextureSprite = "GFX_kb_key1"
+			buttonText = "YEF_KB_2"
+			pdx_tooltip = "YEF_KB_2"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "pick3"
+			position = { x = 14 y = 319 }
+			quadTextureSprite = "GFX_kb_key2"
+			buttonText = "YEF_KB_3"
+			pdx_tooltip = "YEF_KB_3"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "pick4"
+			position = { x = 14 y = 363 }
+			quadTextureSprite = "GFX_kb_key3"
+			buttonText = "YEF_KB_4"
+			pdx_tooltip = "YEF_KB_4"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "pick5"
+			position = { x = 14 y = 407 }
+			quadTextureSprite = "GFX_kb_key4"
+			buttonText = "YEF_KB_5"
+			pdx_tooltip = "YEF_KB_5"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "pick6"
+			position = { x = 14 y = 451 }
+			quadTextureSprite = "GFX_kb_key5"
+			buttonText = "YEF_KB_6"
+			pdx_tooltip = "YEF_KB_6"
+			buttonFont = "hoi_18mbs"
+		}
+		iconType = {
+			name = "kb1_1_1"
+			spriteType = "GFX_kb1_1_1"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_1_2"
+			spriteType = "GFX_kb1_1_2"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_1_3"
+			spriteType = "GFX_kb1_1_3"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_1_4"
+			spriteType = "GFX_kb1_1_4"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_1"
+			spriteType = "GFX_kb1_2_1"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_2"
+			spriteType = "GFX_kb1_2_2"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_3"
+			spriteType = "GFX_kb1_2_3"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_2_4"
+			spriteType = "GFX_kb1_2_4"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_1"
+			spriteType = "GFX_kb1_3_1"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_2"
+			spriteType = "GFX_kb1_3_2"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_3"
+			spriteType = "GFX_kb1_3_3"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_3_4"
+			spriteType = "GFX_kb1_3_4"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_1"
+			spriteType = "GFX_kb1_4_1"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_2"
+			spriteType = "GFX_kb1_4_2"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_3"
+			spriteType = "GFX_kb1_4_3"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_4_4"
+			spriteType = "GFX_kb1_4_4"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_1"
+			spriteType = "GFX_kb1_5_1"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_2"
+			spriteType = "GFX_kb1_5_2"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_3"
+			spriteType = "GFX_kb1_5_3"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_5_4"
+			spriteType = "GFX_kb1_5_4"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_1"
+			spriteType = "GFX_kb1_6_1"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_2"
+			spriteType = "GFX_kb1_6_2"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_3"
+			spriteType = "GFX_kb1_6_3"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb1_6_4"
+			spriteType = "GFX_kb1_6_4"
+			position = { x = 150 y = 230 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_1"
+			spriteType = "GFX_kb2_1_1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_2"
+			spriteType = "GFX_kb2_1_2"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_3"
+			spriteType = "GFX_kb2_1_3"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_1_4"
+			spriteType = "GFX_kb2_1_4"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_1"
+			spriteType = "GFX_kb2_2_1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_2"
+			spriteType = "GFX_kb2_2_2"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_3"
+			spriteType = "GFX_kb2_2_3"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_2_4"
+			spriteType = "GFX_kb2_2_4"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_1"
+			spriteType = "GFX_kb2_3_1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_2"
+			spriteType = "GFX_kb2_3_2"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_3"
+			spriteType = "GFX_kb2_3_3"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_3_4"
+			spriteType = "GFX_kb2_3_4"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_1"
+			spriteType = "GFX_kb2_4_1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_2"
+			spriteType = "GFX_kb2_4_2"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_3"
+			spriteType = "GFX_kb2_4_3"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_4_4"
+			spriteType = "GFX_kb2_4_4"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_1"
+			spriteType = "GFX_kb2_5_1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_2"
+			spriteType = "GFX_kb2_5_2"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_3"
+			spriteType = "GFX_kb2_5_3"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_5_4"
+			spriteType = "GFX_kb2_5_4"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_1"
+			spriteType = "GFX_kb2_6_1"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_2"
+			spriteType = "GFX_kb2_6_2"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_3"
+			spriteType = "GFX_kb2_6_3"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb2_6_4"
+			spriteType = "GFX_kb2_6_4"
+			position = { x = 150 y = 274 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_1"
+			spriteType = "GFX_kb3_1_1"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_2"
+			spriteType = "GFX_kb3_1_2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_3"
+			spriteType = "GFX_kb3_1_3"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_1_4"
+			spriteType = "GFX_kb3_1_4"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_1"
+			spriteType = "GFX_kb3_2_1"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_2"
+			spriteType = "GFX_kb3_2_2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_3"
+			spriteType = "GFX_kb3_2_3"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_2_4"
+			spriteType = "GFX_kb3_2_4"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_1"
+			spriteType = "GFX_kb3_3_1"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_2"
+			spriteType = "GFX_kb3_3_2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_3"
+			spriteType = "GFX_kb3_3_3"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_3_4"
+			spriteType = "GFX_kb3_3_4"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_1"
+			spriteType = "GFX_kb3_4_1"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_2"
+			spriteType = "GFX_kb3_4_2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_3"
+			spriteType = "GFX_kb3_4_3"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_4_4"
+			spriteType = "GFX_kb3_4_4"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_1"
+			spriteType = "GFX_kb3_5_1"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_2"
+			spriteType = "GFX_kb3_5_2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_3"
+			spriteType = "GFX_kb3_5_3"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_5_4"
+			spriteType = "GFX_kb3_5_4"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_1"
+			spriteType = "GFX_kb3_6_1"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_2"
+			spriteType = "GFX_kb3_6_2"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_3"
+			spriteType = "GFX_kb3_6_3"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb3_6_4"
+			spriteType = "GFX_kb3_6_4"
+			position = { x = 150 y = 318 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_1"
+			spriteType = "GFX_kb4_1_1"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_2"
+			spriteType = "GFX_kb4_1_2"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_3"
+			spriteType = "GFX_kb4_1_3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_1_4"
+			spriteType = "GFX_kb4_1_4"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_1"
+			spriteType = "GFX_kb4_2_1"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_2"
+			spriteType = "GFX_kb4_2_2"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_3"
+			spriteType = "GFX_kb4_2_3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_2_4"
+			spriteType = "GFX_kb4_2_4"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_1"
+			spriteType = "GFX_kb4_3_1"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_2"
+			spriteType = "GFX_kb4_3_2"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_3"
+			spriteType = "GFX_kb4_3_3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_3_4"
+			spriteType = "GFX_kb4_3_4"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_1"
+			spriteType = "GFX_kb4_4_1"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_2"
+			spriteType = "GFX_kb4_4_2"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_3"
+			spriteType = "GFX_kb4_4_3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_4_4"
+			spriteType = "GFX_kb4_4_4"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_1"
+			spriteType = "GFX_kb4_5_1"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_2"
+			spriteType = "GFX_kb4_5_2"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_3"
+			spriteType = "GFX_kb4_5_3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_5_4"
+			spriteType = "GFX_kb4_5_4"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_1"
+			spriteType = "GFX_kb4_6_1"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_2"
+			spriteType = "GFX_kb4_6_2"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_3"
+			spriteType = "GFX_kb4_6_3"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb4_6_4"
+			spriteType = "GFX_kb4_6_4"
+			position = { x = 150 y = 362 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_1"
+			spriteType = "GFX_kb5_1_1"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_2"
+			spriteType = "GFX_kb5_1_2"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_3"
+			spriteType = "GFX_kb5_1_3"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_1_4"
+			spriteType = "GFX_kb5_1_4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_1"
+			spriteType = "GFX_kb5_2_1"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_2"
+			spriteType = "GFX_kb5_2_2"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_3"
+			spriteType = "GFX_kb5_2_3"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_2_4"
+			spriteType = "GFX_kb5_2_4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_1"
+			spriteType = "GFX_kb5_3_1"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_2"
+			spriteType = "GFX_kb5_3_2"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_3"
+			spriteType = "GFX_kb5_3_3"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_3_4"
+			spriteType = "GFX_kb5_3_4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_1"
+			spriteType = "GFX_kb5_4_1"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_2"
+			spriteType = "GFX_kb5_4_2"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_3"
+			spriteType = "GFX_kb5_4_3"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_4_4"
+			spriteType = "GFX_kb5_4_4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_1"
+			spriteType = "GFX_kb5_5_1"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_2"
+			spriteType = "GFX_kb5_5_2"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_3"
+			spriteType = "GFX_kb5_5_3"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_5_4"
+			spriteType = "GFX_kb5_5_4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_1"
+			spriteType = "GFX_kb5_6_1"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_2"
+			spriteType = "GFX_kb5_6_2"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_3"
+			spriteType = "GFX_kb5_6_3"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb5_6_4"
+			spriteType = "GFX_kb5_6_4"
+			position = { x = 150 y = 406 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_1"
+			spriteType = "GFX_kb6_1_1"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_2"
+			spriteType = "GFX_kb6_1_2"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_3"
+			spriteType = "GFX_kb6_1_3"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_1_4"
+			spriteType = "GFX_kb6_1_4"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_1"
+			spriteType = "GFX_kb6_2_1"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_2"
+			spriteType = "GFX_kb6_2_2"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_3"
+			spriteType = "GFX_kb6_2_3"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_2_4"
+			spriteType = "GFX_kb6_2_4"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_1"
+			spriteType = "GFX_kb6_3_1"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_2"
+			spriteType = "GFX_kb6_3_2"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_3"
+			spriteType = "GFX_kb6_3_3"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_3_4"
+			spriteType = "GFX_kb6_3_4"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_1"
+			spriteType = "GFX_kb6_4_1"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_2"
+			spriteType = "GFX_kb6_4_2"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_3"
+			spriteType = "GFX_kb6_4_3"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_4_4"
+			spriteType = "GFX_kb6_4_4"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_1"
+			spriteType = "GFX_kb6_5_1"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_2"
+			spriteType = "GFX_kb6_5_2"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_3"
+			spriteType = "GFX_kb6_5_3"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_5_4"
+			spriteType = "GFX_kb6_5_4"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_1"
+			spriteType = "GFX_kb6_6_1"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_2"
+			spriteType = "GFX_kb6_6_2"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_3"
+			spriteType = "GFX_kb6_6_3"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "kb6_6_4"
+			spriteType = "GFX_kb6_6_4"
+			position = { x = 150 y = 450 }
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "kb_card1"
+			position = { x = 233 y = 240 }
+			font = "hoi_18mbs"
+			text = "kb_card1"
+			maxWidth = 565
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_card2"
+			position = { x = 233 y = 284 }
+			font = "hoi_18mbs"
+			text = "kb_card2"
+			maxWidth = 565
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_card3"
+			position = { x = 233 y = 328 }
+			font = "hoi_18mbs"
+			text = "kb_card3"
+			maxWidth = 565
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_card4"
+			position = { x = 233 y = 372 }
+			font = "hoi_18mbs"
+			text = "kb_card4"
+			maxWidth = 565
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_card5"
+			position = { x = 233 y = 416 }
+			font = "hoi_18mbs"
+			text = "kb_card5"
+			maxWidth = 565
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_card6"
+			position = { x = 233 y = 460 }
+			font = "hoi_18mbs"
+			text = "kb_card6"
+			maxWidth = 565
+			maxHeight = 30
+		}
+		buttonType = {
+			name = "reveal"
+			position = { x = 14 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_KB_end"
+			pdx_tooltip = "kb_tip"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "leave"
+			position = { x = 756 y = 508 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonText = "YEF_KB_exit"
+			buttonFont = "hoi_18mbs"
+		}
+		instantTextBoxType = {
+			name = "date"
+			position = { x = 24 y = 18 }
+			font = "hoi_18mbs"
+			text = "kb_date"
+			maxWidth = 240
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "title"
+			position = { x = 310 y = 18 }
+			font = "hoi_18mbs"
+			text = "kb_title"
+			maxWidth = 340
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "place"
+			position = { x = 660 y = 18 }
+			font = "hoi_18mbs"
+			text = "kb_place"
+			maxWidth = 224
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "edition"
+			position = { x = 22 y = 202 }
+			font = "hoi_18mbs"
+			text = "kb_edition"
+			maxWidth = 250
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "info"
+			position = { x = 306 y = 202 }
+			font = "hoi_18mbs"
+			text = "kb_info"
+			maxWidth = 460
+			maxHeight = 28
+		}
+		buttonType = {
+			name = "mode"
+			position = { x = 14 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "kb_mode"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "stake"
+			position = { x = 155 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "kb_stake"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "confirm"
+			position = { x = 14 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "kb_yes"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "cancel"
+			position = { x = 756 y = 508 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonText = "kb_no"
+			buttonFont = "hoi_18mbs"
+		}
+		instantTextBoxType = {
+			name = "kb_asktext"
+			position = { x = 207 y = 516 }
+			font = "hoi_18mbs"
+			text = "kb_asktext"
+			maxWidth = 540
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_runningtext"
+			position = { x = 184 y = 516 }
+			font = "hoi_18mbs"
+			text = "kb_runningtext"
+			maxWidth = 590
+			maxHeight = 30
+		}
+		buttonType = {
+			name = "openbook"
+			position = { x = 571 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "kb_bookbtn"
+			buttonFont = "hoi_18mbs"
+		}
+	}
+	containerWindowType = {
+		name = "YEF_KB_archive"
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		iconType = {
+			name = "kb_bookbg"
+			spriteType = "GFX_kb_book"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "kb_bookhead"
+			position = { x = 25 y = 18 }
+			font = "hoi_18mbs"
+			text = "kb_bookhead"
+			maxWidth = 440
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_bookyear"
+			position = { x = 698 y = 18 }
+			font = "hoi_18mbs"
+			text = "kb_bookyear"
+			maxWidth = 173
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_bookhint"
+			position = { x = 52 y = 201 }
+			font = "hoi_18mbs"
+			text = "kb_bookhint"
+			maxWidth = 710
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histtitle1"
+			position = { x = 56 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_racetitle1"
+			maxWidth = 315
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histname1"
+			position = { x = 415 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_histrow1"
+			maxWidth = 294
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histlane1"
+			position = { x = 740 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_laneval1"
+			maxWidth = 100
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histtitle2"
+			position = { x = 56 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_racetitle2"
+			maxWidth = 315
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histname2"
+			position = { x = 415 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_histrow2"
+			maxWidth = 294
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histlane2"
+			position = { x = 740 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_laneval2"
+			maxWidth = 100
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histtitle3"
+			position = { x = 56 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_racetitle3"
+			maxWidth = 315
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histname3"
+			position = { x = 415 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_histrow3"
+			maxWidth = 294
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histlane3"
+			position = { x = 740 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_laneval3"
+			maxWidth = 100
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histtitle4"
+			position = { x = 56 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_racetitle4"
+			maxWidth = 315
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histname4"
+			position = { x = 415 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_histrow4"
+			maxWidth = 294
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histlane4"
+			position = { x = 740 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_laneval4"
+			maxWidth = 100
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histtitle5"
+			position = { x = 56 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_racetitle5"
+			maxWidth = 315
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histname5"
+			position = { x = 415 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_histrow5"
+			maxWidth = 294
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histlane5"
+			position = { x = 740 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_laneval5"
+			maxWidth = 100
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histtitle6"
+			position = { x = 56 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_racetitle6"
+			maxWidth = 315
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histname6"
+			position = { x = 415 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_histrow6"
+			maxWidth = 294
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_histlane6"
+			position = { x = 740 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_laneval6"
+			maxWidth = 100
+			maxHeight = 30
+		}
+		buttonType = {
+			name = "bookprev"
+			position = { x = 14 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "kb_prev"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "booknext"
+			position = { x = 150 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "kb_next"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "bookback"
+			position = { x = 756 y = 508 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonText = "kb_back"
+			buttonFont = "hoi_18mbs"
+		}
+	}
+	containerWindowType = {
+		name = "YEF_KB_results"
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		iconType = {
+			name = "kb_finishbg"
+			spriteType = "GFX_kb_book"
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "kb_resulttitle"
+			position = { x = 22 y = 17 }
+			font = "hoi_18mbs"
+			text = "kb_resulttitle"
+			maxWidth = 425
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_bonuslabel"
+			position = { x = 438 y = 17 }
+			font = "hoi_18mbs"
+			text = "kb_bonuslabel"
+			maxWidth = 450
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_col0"
+			position = { x = 49 y = 201 }
+			font = "hoi_18mbs"
+			text = "kb_col0"
+			maxWidth = 80
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_col1"
+			position = { x = 216 y = 201 }
+			font = "hoi_18mbs"
+			text = "kb_col1"
+			maxWidth = 80
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_col2"
+			position = { x = 402 y = 201 }
+			font = "hoi_18mbs"
+			text = "kb_col2"
+			maxWidth = 80
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_col3"
+			position = { x = 718 y = 201 }
+			font = "hoi_18mbs"
+			text = "kb_col3"
+			maxWidth = 80
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_col4"
+			position = { x = 804 y = 201 }
+			font = "hoi_18mbs"
+			text = "kb_col4"
+			maxWidth = 80
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_result_rank1"
+			position = { x = 49 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_result_rank1"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rown1"
+			position = { x = 216 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_rown1"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowh1"
+			position = { x = 402 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_rowh1"
+			maxWidth = 296
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_roww1"
+			position = { x = 718 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_roww1"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowp1"
+			position = { x = 804 y = 235 }
+			font = "hoi_18mbs"
+			text = "kb_rowp1"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_result_rank2"
+			position = { x = 49 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_result_rank2"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rown2"
+			position = { x = 216 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_rown2"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowh2"
+			position = { x = 402 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_rowh2"
+			maxWidth = 296
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_roww2"
+			position = { x = 718 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_roww2"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowp2"
+			position = { x = 804 y = 279 }
+			font = "hoi_18mbs"
+			text = "kb_rowp2"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_result_rank3"
+			position = { x = 49 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_result_rank3"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rown3"
+			position = { x = 216 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_rown3"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowh3"
+			position = { x = 402 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_rowh3"
+			maxWidth = 296
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_roww3"
+			position = { x = 718 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_roww3"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowp3"
+			position = { x = 804 y = 323 }
+			font = "hoi_18mbs"
+			text = "kb_rowp3"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_result_rank4"
+			position = { x = 49 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_result_rank4"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rown4"
+			position = { x = 216 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_rown4"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowh4"
+			position = { x = 402 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_rowh4"
+			maxWidth = 296
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_roww4"
+			position = { x = 718 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_roww4"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowp4"
+			position = { x = 804 y = 367 }
+			font = "hoi_18mbs"
+			text = "kb_rowp4"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_result_rank5"
+			position = { x = 49 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_result_rank5"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rown5"
+			position = { x = 216 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_rown5"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowh5"
+			position = { x = 402 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_rowh5"
+			maxWidth = 296
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_roww5"
+			position = { x = 718 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_roww5"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowp5"
+			position = { x = 804 y = 411 }
+			font = "hoi_18mbs"
+			text = "kb_rowp5"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_result_rank6"
+			position = { x = 49 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_result_rank6"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rown6"
+			position = { x = 216 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_rown6"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowh6"
+			position = { x = 402 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_rowh6"
+			maxWidth = 296
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_roww6"
+			position = { x = 718 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_roww6"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_rowp6"
+			position = { x = 804 y = 455 }
+			font = "hoi_18mbs"
+			text = "kb_rowp6"
+			maxWidth = 85
+			maxHeight = 30
+		}
+		instantTextBoxType = {
+			name = "kb_payout"
+			position = { x = 28 y = 517 }
+			font = "hoi_18mbs"
+			text = "kb_payout"
+			maxWidth = 704
+			maxHeight = 30
+		}
+		buttonType = {
+			name = "finish"
+			position = { x = 756 y = 508 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonText = "kb_finish"
+			buttonFont = "hoi_18mbs"
+		}
+	}
+}

@@ -1,0 +1,10 @@
+on_actions = {
+	on_daily_JAP = {
+		effect = {
+			if = {
+				limit = { is_ai = no date > 1937.12.31 date < 1948.01.01 }
+				YEF_KB_tick = yes
+			}
+		}
+	}
+}

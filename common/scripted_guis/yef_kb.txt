@@ -1,0 +1,1071 @@
+scripted_gui = {
+	YEF_KB_view = {
+		context_type = player_context
+		window_name = "YEF_KB_panel"
+		visible = {
+			has_country_flag = kb_open
+			NOT = { has_country_flag = yefkb_book }
+			NOT = { has_country_flag = kb_reveal }
+		}
+		triggers = {
+			openbook_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb_card1_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb1_1_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 1 }
+				check_variable = { kb_style1 = 1 }
+			}
+			kb1_1_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 1 }
+				check_variable = { kb_style1 = 2 }
+			}
+			kb1_1_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 1 }
+				check_variable = { kb_style1 = 3 }
+			}
+			kb1_1_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 1 }
+				check_variable = { kb_style1 = 4 }
+			}
+			kb1_2_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 2 }
+				check_variable = { kb_style1 = 1 }
+			}
+			kb1_2_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 2 }
+				check_variable = { kb_style1 = 2 }
+			}
+			kb1_2_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 2 }
+				check_variable = { kb_style1 = 3 }
+			}
+			kb1_2_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 2 }
+				check_variable = { kb_style1 = 4 }
+			}
+			kb1_3_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 3 }
+				check_variable = { kb_style1 = 1 }
+			}
+			kb1_3_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 3 }
+				check_variable = { kb_style1 = 2 }
+			}
+			kb1_3_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 3 }
+				check_variable = { kb_style1 = 3 }
+			}
+			kb1_3_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 3 }
+				check_variable = { kb_style1 = 4 }
+			}
+			kb1_4_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 4 }
+				check_variable = { kb_style1 = 1 }
+			}
+			kb1_4_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 4 }
+				check_variable = { kb_style1 = 2 }
+			}
+			kb1_4_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 4 }
+				check_variable = { kb_style1 = 3 }
+			}
+			kb1_4_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 4 }
+				check_variable = { kb_style1 = 4 }
+			}
+			kb1_5_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 5 }
+				check_variable = { kb_style1 = 1 }
+			}
+			kb1_5_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 5 }
+				check_variable = { kb_style1 = 2 }
+			}
+			kb1_5_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 5 }
+				check_variable = { kb_style1 = 3 }
+			}
+			kb1_5_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 5 }
+				check_variable = { kb_style1 = 4 }
+			}
+			kb1_6_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 6 }
+				check_variable = { kb_style1 = 1 }
+			}
+			kb1_6_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 6 }
+				check_variable = { kb_style1 = 2 }
+			}
+			kb1_6_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 6 }
+				check_variable = { kb_style1 = 3 }
+			}
+			kb1_6_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank1 = 6 }
+				check_variable = { kb_style1 = 4 }
+			}
+			kb_card2_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb2_1_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 1 }
+				check_variable = { kb_style2 = 1 }
+			}
+			kb2_1_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 1 }
+				check_variable = { kb_style2 = 2 }
+			}
+			kb2_1_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 1 }
+				check_variable = { kb_style2 = 3 }
+			}
+			kb2_1_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 1 }
+				check_variable = { kb_style2 = 4 }
+			}
+			kb2_2_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 2 }
+				check_variable = { kb_style2 = 1 }
+			}
+			kb2_2_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 2 }
+				check_variable = { kb_style2 = 2 }
+			}
+			kb2_2_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 2 }
+				check_variable = { kb_style2 = 3 }
+			}
+			kb2_2_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 2 }
+				check_variable = { kb_style2 = 4 }
+			}
+			kb2_3_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 3 }
+				check_variable = { kb_style2 = 1 }
+			}
+			kb2_3_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 3 }
+				check_variable = { kb_style2 = 2 }
+			}
+			kb2_3_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 3 }
+				check_variable = { kb_style2 = 3 }
+			}
+			kb2_3_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 3 }
+				check_variable = { kb_style2 = 4 }
+			}
+			kb2_4_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 4 }
+				check_variable = { kb_style2 = 1 }
+			}
+			kb2_4_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 4 }
+				check_variable = { kb_style2 = 2 }
+			}
+			kb2_4_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 4 }
+				check_variable = { kb_style2 = 3 }
+			}
+			kb2_4_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 4 }
+				check_variable = { kb_style2 = 4 }
+			}
+			kb2_5_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 5 }
+				check_variable = { kb_style2 = 1 }
+			}
+			kb2_5_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 5 }
+				check_variable = { kb_style2 = 2 }
+			}
+			kb2_5_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 5 }
+				check_variable = { kb_style2 = 3 }
+			}
+			kb2_5_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 5 }
+				check_variable = { kb_style2 = 4 }
+			}
+			kb2_6_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 6 }
+				check_variable = { kb_style2 = 1 }
+			}
+			kb2_6_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 6 }
+				check_variable = { kb_style2 = 2 }
+			}
+			kb2_6_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 6 }
+				check_variable = { kb_style2 = 3 }
+			}
+			kb2_6_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank2 = 6 }
+				check_variable = { kb_style2 = 4 }
+			}
+			kb_card3_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb3_1_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 1 }
+				check_variable = { kb_style3 = 1 }
+			}
+			kb3_1_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 1 }
+				check_variable = { kb_style3 = 2 }
+			}
+			kb3_1_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 1 }
+				check_variable = { kb_style3 = 3 }
+			}
+			kb3_1_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 1 }
+				check_variable = { kb_style3 = 4 }
+			}
+			kb3_2_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 2 }
+				check_variable = { kb_style3 = 1 }
+			}
+			kb3_2_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 2 }
+				check_variable = { kb_style3 = 2 }
+			}
+			kb3_2_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 2 }
+				check_variable = { kb_style3 = 3 }
+			}
+			kb3_2_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 2 }
+				check_variable = { kb_style3 = 4 }
+			}
+			kb3_3_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 3 }
+				check_variable = { kb_style3 = 1 }
+			}
+			kb3_3_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 3 }
+				check_variable = { kb_style3 = 2 }
+			}
+			kb3_3_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 3 }
+				check_variable = { kb_style3 = 3 }
+			}
+			kb3_3_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 3 }
+				check_variable = { kb_style3 = 4 }
+			}
+			kb3_4_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 4 }
+				check_variable = { kb_style3 = 1 }
+			}
+			kb3_4_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 4 }
+				check_variable = { kb_style3 = 2 }
+			}
+			kb3_4_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 4 }
+				check_variable = { kb_style3 = 3 }
+			}
+			kb3_4_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 4 }
+				check_variable = { kb_style3 = 4 }
+			}
+			kb3_5_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 5 }
+				check_variable = { kb_style3 = 1 }
+			}
+			kb3_5_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 5 }
+				check_variable = { kb_style3 = 2 }
+			}
+			kb3_5_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 5 }
+				check_variable = { kb_style3 = 3 }
+			}
+			kb3_5_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 5 }
+				check_variable = { kb_style3 = 4 }
+			}
+			kb3_6_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 6 }
+				check_variable = { kb_style3 = 1 }
+			}
+			kb3_6_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 6 }
+				check_variable = { kb_style3 = 2 }
+			}
+			kb3_6_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 6 }
+				check_variable = { kb_style3 = 3 }
+			}
+			kb3_6_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank3 = 6 }
+				check_variable = { kb_style3 = 4 }
+			}
+			kb_card4_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb4_1_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 1 }
+				check_variable = { kb_style4 = 1 }
+			}
+			kb4_1_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 1 }
+				check_variable = { kb_style4 = 2 }
+			}
+			kb4_1_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 1 }
+				check_variable = { kb_style4 = 3 }
+			}
+			kb4_1_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 1 }
+				check_variable = { kb_style4 = 4 }
+			}
+			kb4_2_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 2 }
+				check_variable = { kb_style4 = 1 }
+			}
+			kb4_2_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 2 }
+				check_variable = { kb_style4 = 2 }
+			}
+			kb4_2_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 2 }
+				check_variable = { kb_style4 = 3 }
+			}
+			kb4_2_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 2 }
+				check_variable = { kb_style4 = 4 }
+			}
+			kb4_3_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 3 }
+				check_variable = { kb_style4 = 1 }
+			}
+			kb4_3_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 3 }
+				check_variable = { kb_style4 = 2 }
+			}
+			kb4_3_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 3 }
+				check_variable = { kb_style4 = 3 }
+			}
+			kb4_3_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 3 }
+				check_variable = { kb_style4 = 4 }
+			}
+			kb4_4_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 4 }
+				check_variable = { kb_style4 = 1 }
+			}
+			kb4_4_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 4 }
+				check_variable = { kb_style4 = 2 }
+			}
+			kb4_4_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 4 }
+				check_variable = { kb_style4 = 3 }
+			}
+			kb4_4_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 4 }
+				check_variable = { kb_style4 = 4 }
+			}
+			kb4_5_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 5 }
+				check_variable = { kb_style4 = 1 }
+			}
+			kb4_5_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 5 }
+				check_variable = { kb_style4 = 2 }
+			}
+			kb4_5_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 5 }
+				check_variable = { kb_style4 = 3 }
+			}
+			kb4_5_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 5 }
+				check_variable = { kb_style4 = 4 }
+			}
+			kb4_6_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 6 }
+				check_variable = { kb_style4 = 1 }
+			}
+			kb4_6_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 6 }
+				check_variable = { kb_style4 = 2 }
+			}
+			kb4_6_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 6 }
+				check_variable = { kb_style4 = 3 }
+			}
+			kb4_6_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank4 = 6 }
+				check_variable = { kb_style4 = 4 }
+			}
+			kb_card5_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb5_1_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 1 }
+				check_variable = { kb_style5 = 1 }
+			}
+			kb5_1_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 1 }
+				check_variable = { kb_style5 = 2 }
+			}
+			kb5_1_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 1 }
+				check_variable = { kb_style5 = 3 }
+			}
+			kb5_1_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 1 }
+				check_variable = { kb_style5 = 4 }
+			}
+			kb5_2_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 2 }
+				check_variable = { kb_style5 = 1 }
+			}
+			kb5_2_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 2 }
+				check_variable = { kb_style5 = 2 }
+			}
+			kb5_2_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 2 }
+				check_variable = { kb_style5 = 3 }
+			}
+			kb5_2_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 2 }
+				check_variable = { kb_style5 = 4 }
+			}
+			kb5_3_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 3 }
+				check_variable = { kb_style5 = 1 }
+			}
+			kb5_3_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 3 }
+				check_variable = { kb_style5 = 2 }
+			}
+			kb5_3_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 3 }
+				check_variable = { kb_style5 = 3 }
+			}
+			kb5_3_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 3 }
+				check_variable = { kb_style5 = 4 }
+			}
+			kb5_4_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 4 }
+				check_variable = { kb_style5 = 1 }
+			}
+			kb5_4_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 4 }
+				check_variable = { kb_style5 = 2 }
+			}
+			kb5_4_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 4 }
+				check_variable = { kb_style5 = 3 }
+			}
+			kb5_4_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 4 }
+				check_variable = { kb_style5 = 4 }
+			}
+			kb5_5_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 5 }
+				check_variable = { kb_style5 = 1 }
+			}
+			kb5_5_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 5 }
+				check_variable = { kb_style5 = 2 }
+			}
+			kb5_5_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 5 }
+				check_variable = { kb_style5 = 3 }
+			}
+			kb5_5_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 5 }
+				check_variable = { kb_style5 = 4 }
+			}
+			kb5_6_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 6 }
+				check_variable = { kb_style5 = 1 }
+			}
+			kb5_6_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 6 }
+				check_variable = { kb_style5 = 2 }
+			}
+			kb5_6_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 6 }
+				check_variable = { kb_style5 = 3 }
+			}
+			kb5_6_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank5 = 6 }
+				check_variable = { kb_style5 = 4 }
+			}
+			kb_card6_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb6_1_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 1 }
+				check_variable = { kb_style6 = 1 }
+			}
+			kb6_1_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 1 }
+				check_variable = { kb_style6 = 2 }
+			}
+			kb6_1_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 1 }
+				check_variable = { kb_style6 = 3 }
+			}
+			kb6_1_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 1 }
+				check_variable = { kb_style6 = 4 }
+			}
+			kb6_2_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 2 }
+				check_variable = { kb_style6 = 1 }
+			}
+			kb6_2_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 2 }
+				check_variable = { kb_style6 = 2 }
+			}
+			kb6_2_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 2 }
+				check_variable = { kb_style6 = 3 }
+			}
+			kb6_2_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 2 }
+				check_variable = { kb_style6 = 4 }
+			}
+			kb6_3_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 3 }
+				check_variable = { kb_style6 = 1 }
+			}
+			kb6_3_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 3 }
+				check_variable = { kb_style6 = 2 }
+			}
+			kb6_3_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 3 }
+				check_variable = { kb_style6 = 3 }
+			}
+			kb6_3_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 3 }
+				check_variable = { kb_style6 = 4 }
+			}
+			kb6_4_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 4 }
+				check_variable = { kb_style6 = 1 }
+			}
+			kb6_4_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 4 }
+				check_variable = { kb_style6 = 2 }
+			}
+			kb6_4_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 4 }
+				check_variable = { kb_style6 = 3 }
+			}
+			kb6_4_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 4 }
+				check_variable = { kb_style6 = 4 }
+			}
+			kb6_5_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 5 }
+				check_variable = { kb_style6 = 1 }
+			}
+			kb6_5_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 5 }
+				check_variable = { kb_style6 = 2 }
+			}
+			kb6_5_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 5 }
+				check_variable = { kb_style6 = 3 }
+			}
+			kb6_5_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 5 }
+				check_variable = { kb_style6 = 4 }
+			}
+			kb6_6_1_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 6 }
+				check_variable = { kb_style6 = 1 }
+			}
+			kb6_6_2_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 6 }
+				check_variable = { kb_style6 = 2 }
+			}
+			kb6_6_3_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 6 }
+				check_variable = { kb_style6 = 3 }
+			}
+			kb6_6_4_visible = {
+				has_country_flag = kb_running
+				check_variable = { kb_rank6 = 6 }
+				check_variable = { kb_style6 = 4 }
+			}
+			mode_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			stake_visible = {
+				NOT = { has_country_flag = kb_running }
+				check_variable = { kb_mode > 0 }
+			}
+			info_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			idle0_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			idle1_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			idle2_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			idle3_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			idle4_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			idle5_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			pick1_click_enabled = {
+				has_country_flag = kb_active
+				NOT = { has_country_flag = kb_running }
+				OR = {
+					check_variable = { kb_mode = 0 }
+					AND = {
+						check_variable = { kb_stake = 5 }
+						has_political_power > 4
+					}
+					AND = {
+						check_variable = { kb_stake = 10 }
+						has_political_power > 9
+					}
+					AND = {
+						check_variable = { kb_stake = 20 }
+						has_political_power > 19
+					}
+				}
+			}
+			pick2_click_enabled = {
+				has_country_flag = kb_active
+				NOT = { has_country_flag = kb_running }
+				OR = {
+					check_variable = { kb_mode = 0 }
+					AND = {
+						check_variable = { kb_stake = 5 }
+						has_political_power > 4
+					}
+					AND = {
+						check_variable = { kb_stake = 10 }
+						has_political_power > 9
+					}
+					AND = {
+						check_variable = { kb_stake = 20 }
+						has_political_power > 19
+					}
+				}
+			}
+			pick3_click_enabled = {
+				has_country_flag = kb_active
+				NOT = { has_country_flag = kb_running }
+				OR = {
+					check_variable = { kb_mode = 0 }
+					AND = {
+						check_variable = { kb_stake = 5 }
+						has_political_power > 4
+					}
+					AND = {
+						check_variable = { kb_stake = 10 }
+						has_political_power > 9
+					}
+					AND = {
+						check_variable = { kb_stake = 20 }
+						has_political_power > 19
+					}
+				}
+			}
+			pick4_click_enabled = {
+				has_country_flag = kb_active
+				NOT = { has_country_flag = kb_running }
+				OR = {
+					check_variable = { kb_mode = 0 }
+					AND = {
+						check_variable = { kb_stake = 5 }
+						has_political_power > 4
+					}
+					AND = {
+						check_variable = { kb_stake = 10 }
+						has_political_power > 9
+					}
+					AND = {
+						check_variable = { kb_stake = 20 }
+						has_political_power > 19
+					}
+				}
+			}
+			pick5_click_enabled = {
+				has_country_flag = kb_active
+				NOT = { has_country_flag = kb_running }
+				OR = {
+					check_variable = { kb_mode = 0 }
+					AND = {
+						check_variable = { kb_stake = 5 }
+						has_political_power > 4
+					}
+					AND = {
+						check_variable = { kb_stake = 10 }
+						has_political_power > 9
+					}
+					AND = {
+						check_variable = { kb_stake = 20 }
+						has_political_power > 19
+					}
+				}
+			}
+			pick6_click_enabled = {
+				has_country_flag = kb_active
+				NOT = { has_country_flag = kb_running }
+				OR = {
+					check_variable = { kb_mode = 0 }
+					AND = {
+						check_variable = { kb_stake = 5 }
+						has_political_power > 4
+					}
+					AND = {
+						check_variable = { kb_stake = 10 }
+						has_political_power > 9
+					}
+					AND = {
+						check_variable = { kb_stake = 20 }
+						has_political_power > 19
+					}
+				}
+			}
+			reveal_visible = {
+				has_country_flag = kb_running
+				NOT = { has_country_flag = kb_ask }
+			}
+			leave_visible = {
+				NOT = { has_country_flag = kb_running }
+			}
+			kb_runningtext_visible = {
+				has_country_flag = kb_running
+				NOT = { has_country_flag = kb_ask }
+			}
+			confirm_visible = { has_country_flag = kb_ask }
+			cancel_visible = { has_country_flag = kb_ask }
+			kb_asktext_visible = { has_country_flag = kb_ask }
+		}
+		effects = {
+			openbook_click = {
+				set_country_flag = yefkb_book
+				set_variable = { kb_year = 1938 }
+				if = {
+					limit = { date > 1938.12.31 }
+					set_variable = { kb_year = 1939 }
+				}
+				if = {
+					limit = { date > 1939.12.31 }
+					set_variable = { kb_year = 1940 }
+				}
+				if = {
+					limit = { date > 1940.12.31 }
+					set_variable = { kb_year = 1941 }
+				}
+				if = {
+					limit = { date > 1941.12.31 }
+					set_variable = { kb_year = 1942 }
+				}
+				if = {
+					limit = { date > 1942.12.31 }
+					set_variable = { kb_year = 1943 }
+				}
+				if = {
+					limit = { date > 1943.12.31 }
+					set_variable = { kb_year = 1944 }
+				}
+				if = {
+					limit = { date > 1944.12.31 }
+					set_variable = { kb_year = 1945 }
+				}
+				if = {
+					limit = { date > 1945.12.31 }
+					set_variable = { kb_year = 1946 }
+				}
+				if = {
+					limit = { date > 1946.12.31 }
+					set_variable = { kb_year = 1947 }
+				}
+				YEF_KB_book = yes
+			}
+			mode_click = {
+				add_to_variable = { kb_mode = 1 }
+				if = {
+					limit = {
+						check_variable = { kb_mode > 2 }
+					}
+					set_variable = { kb_mode = 0 }
+					set_variable = { kb_stake = 0 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { kb_stake = 0 }
+					}
+					set_variable = { kb_stake = 5 }
+				}
+			}
+			stake_click = {
+				if = {
+					limit = {
+						check_variable = { kb_stake = 5 }
+					}
+					set_variable = { kb_stake = 10 }
+				}
+				else_if = {
+					limit = {
+						check_variable = { kb_stake = 10 }
+					}
+					set_variable = { kb_stake = 20 }
+				}
+				else = {
+					set_variable = { kb_stake = 5 }
+				}
+			}
+			pick1_click = {
+				set_variable = { kb_pick = 1 }
+				YEF_KB_draw = yes
+			}
+			pick2_click = {
+				set_variable = { kb_pick = 2 }
+				YEF_KB_draw = yes
+			}
+			pick3_click = {
+				set_variable = { kb_pick = 3 }
+				YEF_KB_draw = yes
+			}
+			pick4_click = {
+				set_variable = { kb_pick = 4 }
+				YEF_KB_draw = yes
+			}
+			pick5_click = {
+				set_variable = { kb_pick = 5 }
+				YEF_KB_draw = yes
+			}
+			pick6_click = {
+				set_variable = { kb_pick = 6 }
+				YEF_KB_draw = yes
+			}
+			reveal_click = { set_country_flag = kb_ask }
+			cancel_click = { clr_country_flag = kb_ask }
+			confirm_click = {
+				if = {
+					limit = { has_country_flag = kb_ask has_country_flag = kb_running }
+					clr_country_flag = kb_ask
+					YEF_KB_finish = yes
+					set_country_flag = kb_reveal
+				}
+			}
+			leave_click = { clr_country_flag = kb_open }
+		}
+	}
+	YEF_KB_archive_view = {
+		context_type = player_context
+		window_name = "YEF_KB_archive"
+		visible = { has_country_flag = yefkb_book }
+		triggers = {
+			kb_histlane1_visible = {
+				check_variable = { kb_lane1 > 0 }
+			}
+			kb_histlane2_visible = {
+				check_variable = { kb_lane2 > 0 }
+			}
+			kb_histlane3_visible = {
+				check_variable = { kb_lane3 > 0 }
+			}
+			kb_histlane4_visible = {
+				check_variable = { kb_lane4 > 0 }
+			}
+			kb_histlane5_visible = {
+				check_variable = { kb_lane5 > 0 }
+			}
+			kb_histlane6_visible = {
+				check_variable = { kb_lane6 > 0 }
+			}
+			bookprev_click_enabled = {
+				check_variable = { kb_year > 1938 }
+			}
+			booknext_click_enabled = {
+				check_variable = { kb_year < 1947 }
+			}
+		}
+		effects = {
+			bookprev_click = {
+				add_to_variable = { kb_year = -1 }
+				YEF_KB_book = yes
+			}
+			booknext_click = {
+				add_to_variable = { kb_year = 1 }
+				YEF_KB_book = yes
+			}
+			bookback_click = { clr_country_flag = yefkb_book }
+		}
+	}
+	YEF_KB_results_view = {
+		context_type = player_context
+		window_name = "YEF_KB_results"
+		visible = { has_country_flag = kb_open has_country_flag = kb_reveal }
+		effects = {
+			finish_click = { YEF_KB_reset = yes YEF_KB_calendar = yes }
+		}
+	}
+}
