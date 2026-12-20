@@ -18712,6 +18712,8 @@ defined_text = {
 }
 defined_text = {
 	name = KBticket
+	text = { trigger = { check_variable = { kb_stake = 40 } } localization_key = YEF_KB_two }
+	text = { trigger = { check_variable = { kb_stake = 80 } } localization_key = YEF_KB_four }
 	text = {
 		trigger = {
 			check_variable = { kb_mode = 0 }
@@ -19758,18 +19760,8 @@ defined_text = {
 
 defined_text = {
 	name = YEFKbNotice
-	text = {
-		trigger = { check_variable = { kb_stake = 5 } has_political_power < 5 }
-		localization_key = YEF_KB_low
-	}
-	text = {
-		trigger = { check_variable = { kb_stake = 10 } has_political_power < 10 }
-		localization_key = YEF_KB_low
-	}
-	text = {
-		trigger = { check_variable = { kb_stake = 20 } has_political_power < 20 }
-		localization_key = YEF_KB_low
-	}
+	text = { trigger = { YEF_KB_can_buy = no } localization_key = YEF_KB_low }
+	text = { trigger = { check_variable = { kb_confirm > 0 } } localization_key = YEF_KB_confirm }
 	text = { trigger = { has_country_flag = kb_practice } localization_key = YEF_KB_preview }
 	text = { localization_key = YEF_KB_normal }
 }
@@ -19832,4 +19824,611 @@ defined_text = {
 	name = YEFKbChase6
 	text = { trigger = { check_variable = { kb_contender > 0 } check_variable = { kb_contender = kb_id6 } } localization_key = YEF_KB_double }
 	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbTip1
+	text = { trigger = { check_variable = { kb_forecast1 = 1 } } localization_key = YEF_KB_tip1 }
+	text = { trigger = { check_variable = { kb_forecast1 = 2 } } localization_key = YEF_KB_tip2 }
+	text = { trigger = { check_variable = { kb_forecast1 = 3 } } localization_key = YEF_KB_tip3 }
+	text = { trigger = { check_variable = { kb_forecast1 = 4 } } localization_key = YEF_KB_tip4 }
+	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbLine1
+	text = { trigger = { has_country_flag = kb_stats } localization_key = YEF_KB_stats1 }
+	text = { localization_key = YEF_KB_form1 }
+}
+
+defined_text = {
+	name = YEFKbTip2
+	text = { trigger = { check_variable = { kb_forecast2 = 1 } } localization_key = YEF_KB_tip1 }
+	text = { trigger = { check_variable = { kb_forecast2 = 2 } } localization_key = YEF_KB_tip2 }
+	text = { trigger = { check_variable = { kb_forecast2 = 3 } } localization_key = YEF_KB_tip3 }
+	text = { trigger = { check_variable = { kb_forecast2 = 4 } } localization_key = YEF_KB_tip4 }
+	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbLine2
+	text = { trigger = { has_country_flag = kb_stats } localization_key = YEF_KB_stats2 }
+	text = { localization_key = YEF_KB_form2 }
+}
+
+defined_text = {
+	name = YEFKbTip3
+	text = { trigger = { check_variable = { kb_forecast3 = 1 } } localization_key = YEF_KB_tip1 }
+	text = { trigger = { check_variable = { kb_forecast3 = 2 } } localization_key = YEF_KB_tip2 }
+	text = { trigger = { check_variable = { kb_forecast3 = 3 } } localization_key = YEF_KB_tip3 }
+	text = { trigger = { check_variable = { kb_forecast3 = 4 } } localization_key = YEF_KB_tip4 }
+	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbLine3
+	text = { trigger = { has_country_flag = kb_stats } localization_key = YEF_KB_stats3 }
+	text = { localization_key = YEF_KB_form3 }
+}
+
+defined_text = {
+	name = YEFKbTip4
+	text = { trigger = { check_variable = { kb_forecast4 = 1 } } localization_key = YEF_KB_tip1 }
+	text = { trigger = { check_variable = { kb_forecast4 = 2 } } localization_key = YEF_KB_tip2 }
+	text = { trigger = { check_variable = { kb_forecast4 = 3 } } localization_key = YEF_KB_tip3 }
+	text = { trigger = { check_variable = { kb_forecast4 = 4 } } localization_key = YEF_KB_tip4 }
+	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbLine4
+	text = { trigger = { has_country_flag = kb_stats } localization_key = YEF_KB_stats4 }
+	text = { localization_key = YEF_KB_form4 }
+}
+
+defined_text = {
+	name = YEFKbTip5
+	text = { trigger = { check_variable = { kb_forecast5 = 1 } } localization_key = YEF_KB_tip1 }
+	text = { trigger = { check_variable = { kb_forecast5 = 2 } } localization_key = YEF_KB_tip2 }
+	text = { trigger = { check_variable = { kb_forecast5 = 3 } } localization_key = YEF_KB_tip3 }
+	text = { trigger = { check_variable = { kb_forecast5 = 4 } } localization_key = YEF_KB_tip4 }
+	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbLine5
+	text = { trigger = { has_country_flag = kb_stats } localization_key = YEF_KB_stats5 }
+	text = { localization_key = YEF_KB_form5 }
+}
+
+defined_text = {
+	name = YEFKbTip6
+	text = { trigger = { check_variable = { kb_forecast6 = 1 } } localization_key = YEF_KB_tip1 }
+	text = { trigger = { check_variable = { kb_forecast6 = 2 } } localization_key = YEF_KB_tip2 }
+	text = { trigger = { check_variable = { kb_forecast6 = 3 } } localization_key = YEF_KB_tip3 }
+	text = { trigger = { check_variable = { kb_forecast6 = 4 } } localization_key = YEF_KB_tip4 }
+	text = { localization_key = YEF_KB_blank }
+}
+
+defined_text = {
+	name = YEFKbLine6
+	text = { trigger = { has_country_flag = kb_stats } localization_key = YEF_KB_stats6 }
+	text = { localization_key = YEF_KB_form6 }
+}
+
+defined_text = {
+	name = YEFKbTurf
+	text = { trigger = { check_variable = { kb_turf = 1 } } localization_key = YEF_KB_turf1 }
+	text = { trigger = { check_variable = { kb_turf = 2 } } localization_key = YEF_KB_turf2 }
+	text = { trigger = { check_variable = { kb_turf = 3 } } localization_key = YEF_KB_turf3 }
+	text = { trigger = { check_variable = { kb_turf = 4 } } localization_key = YEF_KB_turf4 }
+}
+
+defined_text = {
+	name = YEFArcHorse
+	text = { trigger = { check_variable = { kb_arc_id = 1 } } localization_key = kb_name_1 }
+	text = { trigger = { check_variable = { kb_arc_id = 2 } } localization_key = kb_name_2 }
+	text = { trigger = { check_variable = { kb_arc_id = 3 } } localization_key = kb_name_3 }
+	text = { trigger = { check_variable = { kb_arc_id = 4 } } localization_key = kb_name_4 }
+	text = { trigger = { check_variable = { kb_arc_id = 5 } } localization_key = kb_name_5 }
+	text = { trigger = { check_variable = { kb_arc_id = 6 } } localization_key = kb_name_6 }
+	text = { trigger = { check_variable = { kb_arc_id = 7 } } localization_key = kb_name_7 }
+	text = { trigger = { check_variable = { kb_arc_id = 8 } } localization_key = kb_name_8 }
+	text = { trigger = { check_variable = { kb_arc_id = 9 } } localization_key = kb_name_9 }
+	text = { trigger = { check_variable = { kb_arc_id = 10 } } localization_key = kb_name_10 }
+	text = { trigger = { check_variable = { kb_arc_id = 11 } } localization_key = kb_name_11 }
+	text = { trigger = { check_variable = { kb_arc_id = 12 } } localization_key = kb_name_12 }
+	text = { trigger = { check_variable = { kb_arc_id = 13 } } localization_key = kb_name_13 }
+	text = { trigger = { check_variable = { kb_arc_id = 14 } } localization_key = kb_name_14 }
+	text = { trigger = { check_variable = { kb_arc_id = 15 } } localization_key = kb_name_15 }
+	text = { trigger = { check_variable = { kb_arc_id = 16 } } localization_key = kb_name_16 }
+	text = { trigger = { check_variable = { kb_arc_id = 17 } } localization_key = kb_name_17 }
+	text = { trigger = { check_variable = { kb_arc_id = 18 } } localization_key = kb_name_18 }
+	text = { trigger = { check_variable = { kb_arc_id = 19 } } localization_key = kb_name_19 }
+	text = { trigger = { check_variable = { kb_arc_id = 20 } } localization_key = kb_name_20 }
+	text = { trigger = { check_variable = { kb_arc_id = 21 } } localization_key = kb_name_21 }
+	text = { trigger = { check_variable = { kb_arc_id = 22 } } localization_key = kb_name_22 }
+	text = { trigger = { check_variable = { kb_arc_id = 23 } } localization_key = kb_name_23 }
+	text = { trigger = { check_variable = { kb_arc_id = 24 } } localization_key = kb_name_24 }
+	text = { trigger = { check_variable = { kb_arc_id = 25 } } localization_key = kb_name_25 }
+	text = { trigger = { check_variable = { kb_arc_id = 26 } } localization_key = kb_name_26 }
+	text = { trigger = { check_variable = { kb_arc_id = 27 } } localization_key = kb_name_27 }
+	text = { trigger = { check_variable = { kb_arc_id = 28 } } localization_key = kb_name_28 }
+	text = { trigger = { check_variable = { kb_arc_id = 29 } } localization_key = kb_name_29 }
+	text = { trigger = { check_variable = { kb_arc_id = 30 } } localization_key = kb_name_30 }
+	text = { trigger = { check_variable = { kb_arc_id = 31 } } localization_key = kb_name_31 }
+	text = { trigger = { check_variable = { kb_arc_id = 32 } } localization_key = kb_name_32 }
+	text = { trigger = { check_variable = { kb_arc_id = 33 } } localization_key = kb_name_33 }
+	text = { trigger = { check_variable = { kb_arc_id = 34 } } localization_key = kb_name_34 }
+	text = { trigger = { check_variable = { kb_arc_id = 35 } } localization_key = kb_name_35 }
+	text = { trigger = { check_variable = { kb_arc_id = 36 } } localization_key = kb_name_36 }
+	text = { trigger = { check_variable = { kb_arc_id = 37 } } localization_key = kb_name_37 }
+	text = { trigger = { check_variable = { kb_arc_id = 38 } } localization_key = kb_name_38 }
+	text = { trigger = { check_variable = { kb_arc_id = 39 } } localization_key = kb_name_39 }
+	text = { trigger = { check_variable = { kb_arc_id = 40 } } localization_key = kb_name_40 }
+	text = { trigger = { check_variable = { kb_arc_id = 41 } } localization_key = kb_name_41 }
+	text = { trigger = { check_variable = { kb_arc_id = 42 } } localization_key = kb_name_42 }
+	text = { trigger = { check_variable = { kb_arc_id = 43 } } localization_key = kb_name_43 }
+	text = { trigger = { check_variable = { kb_arc_id = 44 } } localization_key = kb_name_44 }
+	text = { trigger = { check_variable = { kb_arc_id = 45 } } localization_key = kb_name_45 }
+	text = { trigger = { check_variable = { kb_arc_id = 46 } } localization_key = kb_name_46 }
+	text = { trigger = { check_variable = { kb_arc_id = 47 } } localization_key = kb_name_47 }
+	text = { trigger = { check_variable = { kb_arc_id = 48 } } localization_key = kb_name_48 }
+	text = { trigger = { check_variable = { kb_arc_id = 49 } } localization_key = kb_name_49 }
+	text = { trigger = { check_variable = { kb_arc_id = 50 } } localization_key = kb_name_50 }
+	text = { trigger = { check_variable = { kb_arc_id = 51 } } localization_key = kb_name_51 }
+	text = { trigger = { check_variable = { kb_arc_id = 52 } } localization_key = kb_name_52 }
+	text = { trigger = { check_variable = { kb_arc_id = 53 } } localization_key = kb_name_53 }
+	text = { trigger = { check_variable = { kb_arc_id = 54 } } localization_key = kb_name_54 }
+	text = { trigger = { check_variable = { kb_arc_id = 55 } } localization_key = kb_name_55 }
+	text = { trigger = { check_variable = { kb_arc_id = 56 } } localization_key = kb_name_56 }
+	text = { trigger = { check_variable = { kb_arc_id = 57 } } localization_key = kb_name_57 }
+	text = { trigger = { check_variable = { kb_arc_id = 58 } } localization_key = kb_name_58 }
+	text = { trigger = { check_variable = { kb_arc_id = 59 } } localization_key = kb_name_59 }
+	text = { trigger = { check_variable = { kb_arc_id = 60 } } localization_key = kb_name_60 }
+	text = { trigger = { check_variable = { kb_arc_id = 61 } } localization_key = kb_name_61 }
+	text = { trigger = { check_variable = { kb_arc_id = 62 } } localization_key = kb_name_62 }
+	text = { trigger = { check_variable = { kb_arc_id = 63 } } localization_key = kb_name_63 }
+	text = { trigger = { check_variable = { kb_arc_id = 64 } } localization_key = kb_name_64 }
+	text = { trigger = { check_variable = { kb_arc_id = 65 } } localization_key = kb_name_65 }
+	text = { trigger = { check_variable = { kb_arc_id = 66 } } localization_key = kb_name_66 }
+	text = { trigger = { check_variable = { kb_arc_id = 67 } } localization_key = kb_name_67 }
+	text = { trigger = { check_variable = { kb_arc_id = 68 } } localization_key = kb_name_68 }
+	text = { trigger = { check_variable = { kb_arc_id = 69 } } localization_key = kb_name_69 }
+	text = { trigger = { check_variable = { kb_arc_id = 70 } } localization_key = kb_name_70 }
+	text = { trigger = { check_variable = { kb_arc_id = 71 } } localization_key = kb_name_71 }
+	text = { trigger = { check_variable = { kb_arc_id = 72 } } localization_key = kb_name_72 }
+	text = { trigger = { check_variable = { kb_arc_id = 73 } } localization_key = kb_name_73 }
+	text = { trigger = { check_variable = { kb_arc_id = 74 } } localization_key = kb_name_74 }
+	text = { trigger = { check_variable = { kb_arc_id = 75 } } localization_key = kb_name_75 }
+	text = { trigger = { check_variable = { kb_arc_id = 76 } } localization_key = kb_name_76 }
+	text = { trigger = { check_variable = { kb_arc_id = 77 } } localization_key = kb_name_77 }
+	text = { trigger = { check_variable = { kb_arc_id = 78 } } localization_key = kb_name_78 }
+	text = { trigger = { check_variable = { kb_arc_id = 79 } } localization_key = kb_name_79 }
+	text = { trigger = { check_variable = { kb_arc_id = 80 } } localization_key = kb_name_80 }
+	text = { trigger = { check_variable = { kb_arc_id = 81 } } localization_key = kb_name_81 }
+	text = { trigger = { check_variable = { kb_arc_id = 82 } } localization_key = kb_name_82 }
+	text = { trigger = { check_variable = { kb_arc_id = 83 } } localization_key = kb_name_83 }
+	text = { trigger = { check_variable = { kb_arc_id = 84 } } localization_key = kb_name_84 }
+	text = { trigger = { check_variable = { kb_arc_id = 85 } } localization_key = kb_name_85 }
+	text = { trigger = { check_variable = { kb_arc_id = 86 } } localization_key = kb_name_86 }
+	text = { trigger = { check_variable = { kb_arc_id = 87 } } localization_key = kb_name_87 }
+	text = { trigger = { check_variable = { kb_arc_id = 88 } } localization_key = kb_name_88 }
+	text = { trigger = { check_variable = { kb_arc_id = 89 } } localization_key = kb_name_89 }
+	text = { trigger = { check_variable = { kb_arc_id = 90 } } localization_key = kb_name_90 }
+	text = { trigger = { check_variable = { kb_arc_id = 91 } } localization_key = kb_name_91 }
+	text = { trigger = { check_variable = { kb_arc_id = 92 } } localization_key = kb_name_92 }
+	text = { trigger = { check_variable = { kb_arc_id = 93 } } localization_key = kb_name_93 }
+	text = { trigger = { check_variable = { kb_arc_id = 94 } } localization_key = kb_name_94 }
+	text = { trigger = { check_variable = { kb_arc_id = 95 } } localization_key = kb_name_95 }
+	text = { trigger = { check_variable = { kb_arc_id = 96 } } localization_key = kb_name_96 }
+	text = { trigger = { check_variable = { kb_arc_id = 97 } } localization_key = kb_name_97 }
+	text = { trigger = { check_variable = { kb_arc_id = 98 } } localization_key = kb_name_98 }
+	text = { trigger = { check_variable = { kb_arc_id = 99 } } localization_key = kb_name_99 }
+	text = { trigger = { check_variable = { kb_arc_id = 100 } } localization_key = kb_name_100 }
+	text = { trigger = { check_variable = { kb_arc_id = 101 } } localization_key = kb_name_101 }
+	text = { trigger = { check_variable = { kb_arc_id = 102 } } localization_key = kb_name_102 }
+	text = { trigger = { check_variable = { kb_arc_id = 103 } } localization_key = kb_name_103 }
+	text = { trigger = { check_variable = { kb_arc_id = 104 } } localization_key = kb_name_104 }
+	text = { trigger = { check_variable = { kb_arc_id = 105 } } localization_key = kb_name_105 }
+	text = { trigger = { check_variable = { kb_arc_id = 106 } } localization_key = kb_name_106 }
+	text = { trigger = { check_variable = { kb_arc_id = 107 } } localization_key = kb_name_107 }
+	text = { trigger = { check_variable = { kb_arc_id = 108 } } localization_key = kb_name_108 }
+	text = { trigger = { check_variable = { kb_arc_id = 109 } } localization_key = kb_name_109 }
+	text = { trigger = { check_variable = { kb_arc_id = 110 } } localization_key = kb_name_110 }
+	text = { trigger = { check_variable = { kb_arc_id = 111 } } localization_key = kb_name_111 }
+	text = { trigger = { check_variable = { kb_arc_id = 112 } } localization_key = kb_name_112 }
+	text = { trigger = { check_variable = { kb_arc_id = 113 } } localization_key = kb_name_113 }
+	text = { trigger = { check_variable = { kb_arc_id = 114 } } localization_key = kb_name_114 }
+	text = { trigger = { check_variable = { kb_arc_id = 115 } } localization_key = kb_name_115 }
+	text = { trigger = { check_variable = { kb_arc_id = 116 } } localization_key = kb_name_116 }
+	text = { trigger = { check_variable = { kb_arc_id = 117 } } localization_key = kb_name_117 }
+	text = { trigger = { check_variable = { kb_arc_id = 118 } } localization_key = kb_name_118 }
+	text = { trigger = { check_variable = { kb_arc_id = 119 } } localization_key = kb_name_119 }
+	text = { trigger = { check_variable = { kb_arc_id = 120 } } localization_key = kb_name_120 }
+	text = { trigger = { check_variable = { kb_arc_id = 121 } } localization_key = kb_name_121 }
+	text = { trigger = { check_variable = { kb_arc_id = 122 } } localization_key = kb_name_122 }
+	text = { trigger = { check_variable = { kb_arc_id = 123 } } localization_key = kb_name_123 }
+	text = { trigger = { check_variable = { kb_arc_id = 124 } } localization_key = kb_name_124 }
+	text = { trigger = { check_variable = { kb_arc_id = 125 } } localization_key = kb_name_125 }
+	text = { trigger = { check_variable = { kb_arc_id = 126 } } localization_key = kb_name_126 }
+	text = { trigger = { check_variable = { kb_arc_id = 127 } } localization_key = kb_name_127 }
+	text = { trigger = { check_variable = { kb_arc_id = 128 } } localization_key = kb_name_128 }
+	text = { trigger = { check_variable = { kb_arc_id = 129 } } localization_key = kb_name_129 }
+	text = { trigger = { check_variable = { kb_arc_id = 130 } } localization_key = kb_name_130 }
+	text = { trigger = { check_variable = { kb_arc_id = 131 } } localization_key = kb_name_131 }
+	text = { trigger = { check_variable = { kb_arc_id = 132 } } localization_key = kb_name_132 }
+	text = { trigger = { check_variable = { kb_arc_id = 133 } } localization_key = kb_name_133 }
+	text = { trigger = { check_variable = { kb_arc_id = 134 } } localization_key = kb_name_134 }
+	text = { trigger = { check_variable = { kb_arc_id = 135 } } localization_key = kb_name_135 }
+	text = { trigger = { check_variable = { kb_arc_id = 136 } } localization_key = kb_name_136 }
+	text = { trigger = { check_variable = { kb_arc_id = 137 } } localization_key = kb_name_137 }
+	text = { trigger = { check_variable = { kb_arc_id = 138 } } localization_key = kb_name_138 }
+	text = { trigger = { check_variable = { kb_arc_id = 139 } } localization_key = kb_name_139 }
+	text = { trigger = { check_variable = { kb_arc_id = 140 } } localization_key = kb_name_140 }
+	text = { trigger = { check_variable = { kb_arc_id = 141 } } localization_key = kb_name_141 }
+	text = { trigger = { check_variable = { kb_arc_id = 142 } } localization_key = kb_name_142 }
+	text = { trigger = { check_variable = { kb_arc_id = 143 } } localization_key = kb_name_143 }
+	text = { trigger = { check_variable = { kb_arc_id = 144 } } localization_key = kb_name_144 }
+	text = { trigger = { check_variable = { kb_arc_id = 145 } } localization_key = kb_name_145 }
+	text = { trigger = { check_variable = { kb_arc_id = 146 } } localization_key = kb_name_146 }
+	text = { trigger = { check_variable = { kb_arc_id = 147 } } localization_key = kb_name_147 }
+	text = { trigger = { check_variable = { kb_arc_id = 148 } } localization_key = kb_name_148 }
+	text = { trigger = { check_variable = { kb_arc_id = 149 } } localization_key = kb_name_149 }
+	text = { trigger = { check_variable = { kb_arc_id = 150 } } localization_key = kb_name_150 }
+	text = { trigger = { check_variable = { kb_arc_id = 151 } } localization_key = kb_name_151 }
+	text = { trigger = { check_variable = { kb_arc_id = 152 } } localization_key = kb_name_152 }
+	text = { trigger = { check_variable = { kb_arc_id = 153 } } localization_key = kb_name_153 }
+	text = { trigger = { check_variable = { kb_arc_id = 154 } } localization_key = kb_name_154 }
+	text = { trigger = { check_variable = { kb_arc_id = 155 } } localization_key = kb_name_155 }
+	text = { trigger = { check_variable = { kb_arc_id = 156 } } localization_key = kb_name_156 }
+	text = { trigger = { check_variable = { kb_arc_id = 157 } } localization_key = kb_name_157 }
+	text = { trigger = { check_variable = { kb_arc_id = 158 } } localization_key = kb_name_158 }
+	text = { trigger = { check_variable = { kb_arc_id = 159 } } localization_key = kb_name_159 }
+	text = { trigger = { check_variable = { kb_arc_id = 160 } } localization_key = kb_name_160 }
+	text = { trigger = { check_variable = { kb_arc_id = 161 } } localization_key = kb_name_161 }
+	text = { trigger = { check_variable = { kb_arc_id = 162 } } localization_key = kb_name_162 }
+	text = { trigger = { check_variable = { kb_arc_id = 163 } } localization_key = kb_name_163 }
+	text = { trigger = { check_variable = { kb_arc_id = 164 } } localization_key = kb_name_164 }
+	text = { trigger = { check_variable = { kb_arc_id = 165 } } localization_key = kb_name_165 }
+	text = { trigger = { check_variable = { kb_arc_id = 166 } } localization_key = kb_name_166 }
+	text = { trigger = { check_variable = { kb_arc_id = 167 } } localization_key = kb_name_167 }
+	text = { trigger = { check_variable = { kb_arc_id = 168 } } localization_key = kb_name_168 }
+	text = { trigger = { check_variable = { kb_arc_id = 169 } } localization_key = kb_name_169 }
+	text = { trigger = { check_variable = { kb_arc_id = 170 } } localization_key = kb_name_170 }
+	text = { trigger = { check_variable = { kb_arc_id = 171 } } localization_key = kb_name_171 }
+	text = { trigger = { check_variable = { kb_arc_id = 172 } } localization_key = kb_name_172 }
+	text = { trigger = { check_variable = { kb_arc_id = 173 } } localization_key = kb_name_173 }
+	text = { trigger = { check_variable = { kb_arc_id = 174 } } localization_key = kb_name_174 }
+	text = { trigger = { check_variable = { kb_arc_id = 175 } } localization_key = kb_name_175 }
+	text = { trigger = { check_variable = { kb_arc_id = 176 } } localization_key = kb_name_176 }
+	text = { trigger = { check_variable = { kb_arc_id = 177 } } localization_key = kb_name_177 }
+	text = { trigger = { check_variable = { kb_arc_id = 178 } } localization_key = kb_name_178 }
+	text = { trigger = { check_variable = { kb_arc_id = 179 } } localization_key = kb_name_179 }
+	text = { trigger = { check_variable = { kb_arc_id = 180 } } localization_key = kb_name_180 }
+	text = { trigger = { check_variable = { kb_arc_id = 181 } } localization_key = kb_name_181 }
+	text = { trigger = { check_variable = { kb_arc_id = 182 } } localization_key = kb_name_182 }
+	text = { trigger = { check_variable = { kb_arc_id = 183 } } localization_key = kb_name_183 }
+	text = { trigger = { check_variable = { kb_arc_id = 184 } } localization_key = kb_name_184 }
+	text = { trigger = { check_variable = { kb_arc_id = 185 } } localization_key = kb_name_185 }
+	text = { trigger = { check_variable = { kb_arc_id = 186 } } localization_key = kb_name_186 }
+	text = { trigger = { check_variable = { kb_arc_id = 187 } } localization_key = kb_name_187 }
+	text = { trigger = { check_variable = { kb_arc_id = 188 } } localization_key = kb_name_188 }
+	text = { trigger = { check_variable = { kb_arc_id = 189 } } localization_key = kb_name_189 }
+	text = { trigger = { check_variable = { kb_arc_id = 190 } } localization_key = kb_name_190 }
+	text = { trigger = { check_variable = { kb_arc_id = 191 } } localization_key = kb_name_191 }
+	text = { trigger = { check_variable = { kb_arc_id = 192 } } localization_key = kb_name_192 }
+	text = { trigger = { check_variable = { kb_arc_id = 193 } } localization_key = kb_name_193 }
+	text = { trigger = { check_variable = { kb_arc_id = 194 } } localization_key = kb_name_194 }
+	text = { trigger = { check_variable = { kb_arc_id = 195 } } localization_key = kb_name_195 }
+	text = { trigger = { check_variable = { kb_arc_id = 196 } } localization_key = kb_name_196 }
+	text = { trigger = { check_variable = { kb_arc_id = 197 } } localization_key = kb_name_197 }
+	text = { trigger = { check_variable = { kb_arc_id = 198 } } localization_key = kb_name_198 }
+	text = { trigger = { check_variable = { kb_arc_id = 199 } } localization_key = kb_name_199 }
+	text = { trigger = { check_variable = { kb_arc_id = 200 } } localization_key = kb_name_200 }
+	text = { trigger = { check_variable = { kb_arc_id = 201 } } localization_key = kb_name_201 }
+	text = { trigger = { check_variable = { kb_arc_id = 202 } } localization_key = kb_name_202 }
+	text = { trigger = { check_variable = { kb_arc_id = 203 } } localization_key = kb_name_203 }
+	text = { trigger = { check_variable = { kb_arc_id = 204 } } localization_key = kb_name_204 }
+	text = { trigger = { check_variable = { kb_arc_id = 205 } } localization_key = kb_name_205 }
+	text = { trigger = { check_variable = { kb_arc_id = 206 } } localization_key = kb_name_206 }
+	text = { trigger = { check_variable = { kb_arc_id = 207 } } localization_key = kb_name_207 }
+	text = { trigger = { check_variable = { kb_arc_id = 208 } } localization_key = kb_name_208 }
+	text = { trigger = { check_variable = { kb_arc_id = 209 } } localization_key = kb_name_209 }
+	text = { trigger = { check_variable = { kb_arc_id = 210 } } localization_key = kb_name_210 }
+	text = { trigger = { check_variable = { kb_arc_id = 211 } } localization_key = kb_name_211 }
+	text = { trigger = { check_variable = { kb_arc_id = 212 } } localization_key = kb_name_212 }
+	text = { trigger = { check_variable = { kb_arc_id = 213 } } localization_key = kb_name_213 }
+	text = { trigger = { check_variable = { kb_arc_id = 214 } } localization_key = kb_name_214 }
+	text = { trigger = { check_variable = { kb_arc_id = 215 } } localization_key = kb_name_215 }
+	text = { trigger = { check_variable = { kb_arc_id = 216 } } localization_key = kb_name_216 }
+	text = { trigger = { check_variable = { kb_arc_id = 217 } } localization_key = kb_name_217 }
+	text = { trigger = { check_variable = { kb_arc_id = 218 } } localization_key = kb_name_218 }
+	text = { trigger = { check_variable = { kb_arc_id = 219 } } localization_key = kb_name_219 }
+	text = { trigger = { check_variable = { kb_arc_id = 220 } } localization_key = kb_name_220 }
+	text = { trigger = { check_variable = { kb_arc_id = 221 } } localization_key = kb_name_221 }
+	text = { trigger = { check_variable = { kb_arc_id = 222 } } localization_key = kb_name_222 }
+	text = { trigger = { check_variable = { kb_arc_id = 223 } } localization_key = kb_name_223 }
+	text = { trigger = { check_variable = { kb_arc_id = 224 } } localization_key = kb_name_224 }
+	text = { trigger = { check_variable = { kb_arc_id = 225 } } localization_key = kb_name_225 }
+	text = { trigger = { check_variable = { kb_arc_id = 226 } } localization_key = kb_name_226 }
+	text = { trigger = { check_variable = { kb_arc_id = 227 } } localization_key = kb_name_227 }
+	text = { trigger = { check_variable = { kb_arc_id = 228 } } localization_key = kb_name_228 }
+}
+
+defined_text = {
+	name = YEFArcSource
+	text = { trigger = { check_variable = { kb_arc_id = kb_arc_derby } } localization_key = YEF_arc_derby }
+	text = { localization_key = YEF_arc_spring }
+}
+
+defined_text = {
+	name = YEFArcPlan
+	text = { trigger = { check_variable = { kb_arc_plan = 1 } } localization_key = YEF_arc_fast }
+	text = { localization_key = YEF_arc_endure }
+}
+
+defined_text = {
+	name = YEFArcAim
+	text = { trigger = { check_variable = { kb_arc_plan = 1 } } localization_key = YEF_arc_dry }
+	text = { localization_key = YEF_arc_rain }
+}
+
+defined_text = {
+	name = YEFArcDate
+	text = { trigger = { has_country_flag = kb_arc_trial } localization_key = YEF_arc_demo }
+	text = { localization_key = YEF_arc_day }
+}
+
+defined_text = {
+	name = YEFArcGround
+	text = { trigger = { check_variable = { kb_arc_wet = 1 } } localization_key = YEF_arc_wet }
+	text = { localization_key = YEF_arc_firm }
+}
+
+defined_text = {
+	name = YEFArcReport
+	text = { trigger = { check_variable = { kb_arc_place = 1 } } localization_key = YEF_arc_gold }
+	text = { trigger = { check_variable = { kb_arc_place < 4 } } localization_key = YEF_arc_near }
+	text = { localization_key = YEF_arc_out }
+}
+
+defined_text = {
+	name = YEFKbCall
+	text = { trigger = { check_variable = { kb_movement = 1 } } localization_key = YEF_call_1 }
+	text = { trigger = { check_variable = { kb_movement = 2 } } localization_key = YEF_call_2 }
+	text = { trigger = { check_variable = { kb_movement = 3 } } localization_key = YEF_call_3 }
+	text = { trigger = { check_variable = { kb_movement = 4 } } localization_key = YEF_call_4 }
+}
+
+defined_text = {
+	name = YEFKbLaureate
+	text = { trigger = { check_variable = { kb_laureate = 1 } } localization_key = kb_name_1 }
+	text = { trigger = { check_variable = { kb_laureate = 2 } } localization_key = kb_name_2 }
+	text = { trigger = { check_variable = { kb_laureate = 3 } } localization_key = kb_name_3 }
+	text = { trigger = { check_variable = { kb_laureate = 4 } } localization_key = kb_name_4 }
+	text = { trigger = { check_variable = { kb_laureate = 5 } } localization_key = kb_name_5 }
+	text = { trigger = { check_variable = { kb_laureate = 6 } } localization_key = kb_name_6 }
+	text = { trigger = { check_variable = { kb_laureate = 7 } } localization_key = kb_name_7 }
+	text = { trigger = { check_variable = { kb_laureate = 8 } } localization_key = kb_name_8 }
+	text = { trigger = { check_variable = { kb_laureate = 9 } } localization_key = kb_name_9 }
+	text = { trigger = { check_variable = { kb_laureate = 10 } } localization_key = kb_name_10 }
+	text = { trigger = { check_variable = { kb_laureate = 11 } } localization_key = kb_name_11 }
+	text = { trigger = { check_variable = { kb_laureate = 12 } } localization_key = kb_name_12 }
+	text = { trigger = { check_variable = { kb_laureate = 13 } } localization_key = kb_name_13 }
+	text = { trigger = { check_variable = { kb_laureate = 14 } } localization_key = kb_name_14 }
+	text = { trigger = { check_variable = { kb_laureate = 15 } } localization_key = kb_name_15 }
+	text = { trigger = { check_variable = { kb_laureate = 16 } } localization_key = kb_name_16 }
+	text = { trigger = { check_variable = { kb_laureate = 17 } } localization_key = kb_name_17 }
+	text = { trigger = { check_variable = { kb_laureate = 18 } } localization_key = kb_name_18 }
+	text = { trigger = { check_variable = { kb_laureate = 19 } } localization_key = kb_name_19 }
+	text = { trigger = { check_variable = { kb_laureate = 20 } } localization_key = kb_name_20 }
+	text = { trigger = { check_variable = { kb_laureate = 21 } } localization_key = kb_name_21 }
+	text = { trigger = { check_variable = { kb_laureate = 22 } } localization_key = kb_name_22 }
+	text = { trigger = { check_variable = { kb_laureate = 23 } } localization_key = kb_name_23 }
+	text = { trigger = { check_variable = { kb_laureate = 24 } } localization_key = kb_name_24 }
+	text = { trigger = { check_variable = { kb_laureate = 25 } } localization_key = kb_name_25 }
+	text = { trigger = { check_variable = { kb_laureate = 26 } } localization_key = kb_name_26 }
+	text = { trigger = { check_variable = { kb_laureate = 27 } } localization_key = kb_name_27 }
+	text = { trigger = { check_variable = { kb_laureate = 28 } } localization_key = kb_name_28 }
+	text = { trigger = { check_variable = { kb_laureate = 29 } } localization_key = kb_name_29 }
+	text = { trigger = { check_variable = { kb_laureate = 30 } } localization_key = kb_name_30 }
+	text = { trigger = { check_variable = { kb_laureate = 31 } } localization_key = kb_name_31 }
+	text = { trigger = { check_variable = { kb_laureate = 32 } } localization_key = kb_name_32 }
+	text = { trigger = { check_variable = { kb_laureate = 33 } } localization_key = kb_name_33 }
+	text = { trigger = { check_variable = { kb_laureate = 34 } } localization_key = kb_name_34 }
+	text = { trigger = { check_variable = { kb_laureate = 35 } } localization_key = kb_name_35 }
+	text = { trigger = { check_variable = { kb_laureate = 36 } } localization_key = kb_name_36 }
+	text = { trigger = { check_variable = { kb_laureate = 37 } } localization_key = kb_name_37 }
+	text = { trigger = { check_variable = { kb_laureate = 38 } } localization_key = kb_name_38 }
+	text = { trigger = { check_variable = { kb_laureate = 39 } } localization_key = kb_name_39 }
+	text = { trigger = { check_variable = { kb_laureate = 40 } } localization_key = kb_name_40 }
+	text = { trigger = { check_variable = { kb_laureate = 41 } } localization_key = kb_name_41 }
+	text = { trigger = { check_variable = { kb_laureate = 42 } } localization_key = kb_name_42 }
+	text = { trigger = { check_variable = { kb_laureate = 43 } } localization_key = kb_name_43 }
+	text = { trigger = { check_variable = { kb_laureate = 44 } } localization_key = kb_name_44 }
+	text = { trigger = { check_variable = { kb_laureate = 45 } } localization_key = kb_name_45 }
+	text = { trigger = { check_variable = { kb_laureate = 46 } } localization_key = kb_name_46 }
+	text = { trigger = { check_variable = { kb_laureate = 47 } } localization_key = kb_name_47 }
+	text = { trigger = { check_variable = { kb_laureate = 48 } } localization_key = kb_name_48 }
+	text = { trigger = { check_variable = { kb_laureate = 49 } } localization_key = kb_name_49 }
+	text = { trigger = { check_variable = { kb_laureate = 50 } } localization_key = kb_name_50 }
+	text = { trigger = { check_variable = { kb_laureate = 51 } } localization_key = kb_name_51 }
+	text = { trigger = { check_variable = { kb_laureate = 52 } } localization_key = kb_name_52 }
+	text = { trigger = { check_variable = { kb_laureate = 53 } } localization_key = kb_name_53 }
+	text = { trigger = { check_variable = { kb_laureate = 54 } } localization_key = kb_name_54 }
+	text = { trigger = { check_variable = { kb_laureate = 55 } } localization_key = kb_name_55 }
+	text = { trigger = { check_variable = { kb_laureate = 56 } } localization_key = kb_name_56 }
+	text = { trigger = { check_variable = { kb_laureate = 57 } } localization_key = kb_name_57 }
+	text = { trigger = { check_variable = { kb_laureate = 58 } } localization_key = kb_name_58 }
+	text = { trigger = { check_variable = { kb_laureate = 59 } } localization_key = kb_name_59 }
+	text = { trigger = { check_variable = { kb_laureate = 60 } } localization_key = kb_name_60 }
+	text = { trigger = { check_variable = { kb_laureate = 61 } } localization_key = kb_name_61 }
+	text = { trigger = { check_variable = { kb_laureate = 62 } } localization_key = kb_name_62 }
+	text = { trigger = { check_variable = { kb_laureate = 63 } } localization_key = kb_name_63 }
+	text = { trigger = { check_variable = { kb_laureate = 64 } } localization_key = kb_name_64 }
+	text = { trigger = { check_variable = { kb_laureate = 65 } } localization_key = kb_name_65 }
+	text = { trigger = { check_variable = { kb_laureate = 66 } } localization_key = kb_name_66 }
+	text = { trigger = { check_variable = { kb_laureate = 67 } } localization_key = kb_name_67 }
+	text = { trigger = { check_variable = { kb_laureate = 68 } } localization_key = kb_name_68 }
+	text = { trigger = { check_variable = { kb_laureate = 69 } } localization_key = kb_name_69 }
+	text = { trigger = { check_variable = { kb_laureate = 70 } } localization_key = kb_name_70 }
+	text = { trigger = { check_variable = { kb_laureate = 71 } } localization_key = kb_name_71 }
+	text = { trigger = { check_variable = { kb_laureate = 72 } } localization_key = kb_name_72 }
+	text = { trigger = { check_variable = { kb_laureate = 73 } } localization_key = kb_name_73 }
+	text = { trigger = { check_variable = { kb_laureate = 74 } } localization_key = kb_name_74 }
+	text = { trigger = { check_variable = { kb_laureate = 75 } } localization_key = kb_name_75 }
+	text = { trigger = { check_variable = { kb_laureate = 76 } } localization_key = kb_name_76 }
+	text = { trigger = { check_variable = { kb_laureate = 77 } } localization_key = kb_name_77 }
+	text = { trigger = { check_variable = { kb_laureate = 78 } } localization_key = kb_name_78 }
+	text = { trigger = { check_variable = { kb_laureate = 79 } } localization_key = kb_name_79 }
+	text = { trigger = { check_variable = { kb_laureate = 80 } } localization_key = kb_name_80 }
+	text = { trigger = { check_variable = { kb_laureate = 81 } } localization_key = kb_name_81 }
+	text = { trigger = { check_variable = { kb_laureate = 82 } } localization_key = kb_name_82 }
+	text = { trigger = { check_variable = { kb_laureate = 83 } } localization_key = kb_name_83 }
+	text = { trigger = { check_variable = { kb_laureate = 84 } } localization_key = kb_name_84 }
+	text = { trigger = { check_variable = { kb_laureate = 85 } } localization_key = kb_name_85 }
+	text = { trigger = { check_variable = { kb_laureate = 86 } } localization_key = kb_name_86 }
+	text = { trigger = { check_variable = { kb_laureate = 87 } } localization_key = kb_name_87 }
+	text = { trigger = { check_variable = { kb_laureate = 88 } } localization_key = kb_name_88 }
+	text = { trigger = { check_variable = { kb_laureate = 89 } } localization_key = kb_name_89 }
+	text = { trigger = { check_variable = { kb_laureate = 90 } } localization_key = kb_name_90 }
+	text = { trigger = { check_variable = { kb_laureate = 91 } } localization_key = kb_name_91 }
+	text = { trigger = { check_variable = { kb_laureate = 92 } } localization_key = kb_name_92 }
+	text = { trigger = { check_variable = { kb_laureate = 93 } } localization_key = kb_name_93 }
+	text = { trigger = { check_variable = { kb_laureate = 94 } } localization_key = kb_name_94 }
+	text = { trigger = { check_variable = { kb_laureate = 95 } } localization_key = kb_name_95 }
+	text = { trigger = { check_variable = { kb_laureate = 96 } } localization_key = kb_name_96 }
+	text = { trigger = { check_variable = { kb_laureate = 97 } } localization_key = kb_name_97 }
+	text = { trigger = { check_variable = { kb_laureate = 98 } } localization_key = kb_name_98 }
+	text = { trigger = { check_variable = { kb_laureate = 99 } } localization_key = kb_name_99 }
+	text = { trigger = { check_variable = { kb_laureate = 100 } } localization_key = kb_name_100 }
+	text = { trigger = { check_variable = { kb_laureate = 101 } } localization_key = kb_name_101 }
+	text = { trigger = { check_variable = { kb_laureate = 102 } } localization_key = kb_name_102 }
+	text = { trigger = { check_variable = { kb_laureate = 103 } } localization_key = kb_name_103 }
+	text = { trigger = { check_variable = { kb_laureate = 104 } } localization_key = kb_name_104 }
+	text = { trigger = { check_variable = { kb_laureate = 105 } } localization_key = kb_name_105 }
+	text = { trigger = { check_variable = { kb_laureate = 106 } } localization_key = kb_name_106 }
+	text = { trigger = { check_variable = { kb_laureate = 107 } } localization_key = kb_name_107 }
+	text = { trigger = { check_variable = { kb_laureate = 108 } } localization_key = kb_name_108 }
+	text = { trigger = { check_variable = { kb_laureate = 109 } } localization_key = kb_name_109 }
+	text = { trigger = { check_variable = { kb_laureate = 110 } } localization_key = kb_name_110 }
+	text = { trigger = { check_variable = { kb_laureate = 111 } } localization_key = kb_name_111 }
+	text = { trigger = { check_variable = { kb_laureate = 112 } } localization_key = kb_name_112 }
+	text = { trigger = { check_variable = { kb_laureate = 113 } } localization_key = kb_name_113 }
+	text = { trigger = { check_variable = { kb_laureate = 114 } } localization_key = kb_name_114 }
+	text = { trigger = { check_variable = { kb_laureate = 115 } } localization_key = kb_name_115 }
+	text = { trigger = { check_variable = { kb_laureate = 116 } } localization_key = kb_name_116 }
+	text = { trigger = { check_variable = { kb_laureate = 117 } } localization_key = kb_name_117 }
+	text = { trigger = { check_variable = { kb_laureate = 118 } } localization_key = kb_name_118 }
+	text = { trigger = { check_variable = { kb_laureate = 119 } } localization_key = kb_name_119 }
+	text = { trigger = { check_variable = { kb_laureate = 120 } } localization_key = kb_name_120 }
+	text = { trigger = { check_variable = { kb_laureate = 121 } } localization_key = kb_name_121 }
+	text = { trigger = { check_variable = { kb_laureate = 122 } } localization_key = kb_name_122 }
+	text = { trigger = { check_variable = { kb_laureate = 123 } } localization_key = kb_name_123 }
+	text = { trigger = { check_variable = { kb_laureate = 124 } } localization_key = kb_name_124 }
+	text = { trigger = { check_variable = { kb_laureate = 125 } } localization_key = kb_name_125 }
+	text = { trigger = { check_variable = { kb_laureate = 126 } } localization_key = kb_name_126 }
+	text = { trigger = { check_variable = { kb_laureate = 127 } } localization_key = kb_name_127 }
+	text = { trigger = { check_variable = { kb_laureate = 128 } } localization_key = kb_name_128 }
+	text = { trigger = { check_variable = { kb_laureate = 129 } } localization_key = kb_name_129 }
+	text = { trigger = { check_variable = { kb_laureate = 130 } } localization_key = kb_name_130 }
+	text = { trigger = { check_variable = { kb_laureate = 131 } } localization_key = kb_name_131 }
+	text = { trigger = { check_variable = { kb_laureate = 132 } } localization_key = kb_name_132 }
+	text = { trigger = { check_variable = { kb_laureate = 133 } } localization_key = kb_name_133 }
+	text = { trigger = { check_variable = { kb_laureate = 134 } } localization_key = kb_name_134 }
+	text = { trigger = { check_variable = { kb_laureate = 135 } } localization_key = kb_name_135 }
+	text = { trigger = { check_variable = { kb_laureate = 136 } } localization_key = kb_name_136 }
+	text = { trigger = { check_variable = { kb_laureate = 137 } } localization_key = kb_name_137 }
+	text = { trigger = { check_variable = { kb_laureate = 138 } } localization_key = kb_name_138 }
+	text = { trigger = { check_variable = { kb_laureate = 139 } } localization_key = kb_name_139 }
+	text = { trigger = { check_variable = { kb_laureate = 140 } } localization_key = kb_name_140 }
+	text = { trigger = { check_variable = { kb_laureate = 141 } } localization_key = kb_name_141 }
+	text = { trigger = { check_variable = { kb_laureate = 142 } } localization_key = kb_name_142 }
+	text = { trigger = { check_variable = { kb_laureate = 143 } } localization_key = kb_name_143 }
+	text = { trigger = { check_variable = { kb_laureate = 144 } } localization_key = kb_name_144 }
+	text = { trigger = { check_variable = { kb_laureate = 145 } } localization_key = kb_name_145 }
+	text = { trigger = { check_variable = { kb_laureate = 146 } } localization_key = kb_name_146 }
+	text = { trigger = { check_variable = { kb_laureate = 147 } } localization_key = kb_name_147 }
+	text = { trigger = { check_variable = { kb_laureate = 148 } } localization_key = kb_name_148 }
+	text = { trigger = { check_variable = { kb_laureate = 149 } } localization_key = kb_name_149 }
+	text = { trigger = { check_variable = { kb_laureate = 150 } } localization_key = kb_name_150 }
+	text = { trigger = { check_variable = { kb_laureate = 151 } } localization_key = kb_name_151 }
+	text = { trigger = { check_variable = { kb_laureate = 152 } } localization_key = kb_name_152 }
+	text = { trigger = { check_variable = { kb_laureate = 153 } } localization_key = kb_name_153 }
+	text = { trigger = { check_variable = { kb_laureate = 154 } } localization_key = kb_name_154 }
+	text = { trigger = { check_variable = { kb_laureate = 155 } } localization_key = kb_name_155 }
+	text = { trigger = { check_variable = { kb_laureate = 156 } } localization_key = kb_name_156 }
+	text = { trigger = { check_variable = { kb_laureate = 157 } } localization_key = kb_name_157 }
+	text = { trigger = { check_variable = { kb_laureate = 158 } } localization_key = kb_name_158 }
+	text = { trigger = { check_variable = { kb_laureate = 159 } } localization_key = kb_name_159 }
+	text = { trigger = { check_variable = { kb_laureate = 160 } } localization_key = kb_name_160 }
+	text = { trigger = { check_variable = { kb_laureate = 161 } } localization_key = kb_name_161 }
+	text = { trigger = { check_variable = { kb_laureate = 162 } } localization_key = kb_name_162 }
+	text = { trigger = { check_variable = { kb_laureate = 163 } } localization_key = kb_name_163 }
+	text = { trigger = { check_variable = { kb_laureate = 164 } } localization_key = kb_name_164 }
+	text = { trigger = { check_variable = { kb_laureate = 165 } } localization_key = kb_name_165 }
+	text = { trigger = { check_variable = { kb_laureate = 166 } } localization_key = kb_name_166 }
+	text = { trigger = { check_variable = { kb_laureate = 167 } } localization_key = kb_name_167 }
+	text = { trigger = { check_variable = { kb_laureate = 168 } } localization_key = kb_name_168 }
+	text = { trigger = { check_variable = { kb_laureate = 169 } } localization_key = kb_name_169 }
+	text = { trigger = { check_variable = { kb_laureate = 170 } } localization_key = kb_name_170 }
+	text = { trigger = { check_variable = { kb_laureate = 171 } } localization_key = kb_name_171 }
+	text = { trigger = { check_variable = { kb_laureate = 172 } } localization_key = kb_name_172 }
+	text = { trigger = { check_variable = { kb_laureate = 173 } } localization_key = kb_name_173 }
+	text = { trigger = { check_variable = { kb_laureate = 174 } } localization_key = kb_name_174 }
+	text = { trigger = { check_variable = { kb_laureate = 175 } } localization_key = kb_name_175 }
+	text = { trigger = { check_variable = { kb_laureate = 176 } } localization_key = kb_name_176 }
+	text = { trigger = { check_variable = { kb_laureate = 177 } } localization_key = kb_name_177 }
+	text = { trigger = { check_variable = { kb_laureate = 178 } } localization_key = kb_name_178 }
+	text = { trigger = { check_variable = { kb_laureate = 179 } } localization_key = kb_name_179 }
+	text = { trigger = { check_variable = { kb_laureate = 180 } } localization_key = kb_name_180 }
+	text = { trigger = { check_variable = { kb_laureate = 181 } } localization_key = kb_name_181 }
+	text = { trigger = { check_variable = { kb_laureate = 182 } } localization_key = kb_name_182 }
+	text = { trigger = { check_variable = { kb_laureate = 183 } } localization_key = kb_name_183 }
+	text = { trigger = { check_variable = { kb_laureate = 184 } } localization_key = kb_name_184 }
+	text = { trigger = { check_variable = { kb_laureate = 185 } } localization_key = kb_name_185 }
+	text = { trigger = { check_variable = { kb_laureate = 186 } } localization_key = kb_name_186 }
+	text = { trigger = { check_variable = { kb_laureate = 187 } } localization_key = kb_name_187 }
+	text = { trigger = { check_variable = { kb_laureate = 188 } } localization_key = kb_name_188 }
+	text = { trigger = { check_variable = { kb_laureate = 189 } } localization_key = kb_name_189 }
+	text = { trigger = { check_variable = { kb_laureate = 190 } } localization_key = kb_name_190 }
+	text = { trigger = { check_variable = { kb_laureate = 191 } } localization_key = kb_name_191 }
+	text = { trigger = { check_variable = { kb_laureate = 192 } } localization_key = kb_name_192 }
+	text = { trigger = { check_variable = { kb_laureate = 193 } } localization_key = kb_name_193 }
+	text = { trigger = { check_variable = { kb_laureate = 194 } } localization_key = kb_name_194 }
+	text = { trigger = { check_variable = { kb_laureate = 195 } } localization_key = kb_name_195 }
+	text = { trigger = { check_variable = { kb_laureate = 196 } } localization_key = kb_name_196 }
+	text = { trigger = { check_variable = { kb_laureate = 197 } } localization_key = kb_name_197 }
+	text = { trigger = { check_variable = { kb_laureate = 198 } } localization_key = kb_name_198 }
+	text = { trigger = { check_variable = { kb_laureate = 199 } } localization_key = kb_name_199 }
+	text = { trigger = { check_variable = { kb_laureate = 200 } } localization_key = kb_name_200 }
+	text = { trigger = { check_variable = { kb_laureate = 201 } } localization_key = kb_name_201 }
+	text = { trigger = { check_variable = { kb_laureate = 202 } } localization_key = kb_name_202 }
+	text = { trigger = { check_variable = { kb_laureate = 203 } } localization_key = kb_name_203 }
+	text = { trigger = { check_variable = { kb_laureate = 204 } } localization_key = kb_name_204 }
+	text = { trigger = { check_variable = { kb_laureate = 205 } } localization_key = kb_name_205 }
+	text = { trigger = { check_variable = { kb_laureate = 206 } } localization_key = kb_name_206 }
+	text = { trigger = { check_variable = { kb_laureate = 207 } } localization_key = kb_name_207 }
+	text = { trigger = { check_variable = { kb_laureate = 208 } } localization_key = kb_name_208 }
+	text = { trigger = { check_variable = { kb_laureate = 209 } } localization_key = kb_name_209 }
+	text = { trigger = { check_variable = { kb_laureate = 210 } } localization_key = kb_name_210 }
+	text = { trigger = { check_variable = { kb_laureate = 211 } } localization_key = kb_name_211 }
+	text = { trigger = { check_variable = { kb_laureate = 212 } } localization_key = kb_name_212 }
+	text = { trigger = { check_variable = { kb_laureate = 213 } } localization_key = kb_name_213 }
+	text = { trigger = { check_variable = { kb_laureate = 214 } } localization_key = kb_name_214 }
+	text = { trigger = { check_variable = { kb_laureate = 215 } } localization_key = kb_name_215 }
+	text = { trigger = { check_variable = { kb_laureate = 216 } } localization_key = kb_name_216 }
+	text = { trigger = { check_variable = { kb_laureate = 217 } } localization_key = kb_name_217 }
+	text = { trigger = { check_variable = { kb_laureate = 218 } } localization_key = kb_name_218 }
+	text = { trigger = { check_variable = { kb_laureate = 219 } } localization_key = kb_name_219 }
+	text = { trigger = { check_variable = { kb_laureate = 220 } } localization_key = kb_name_220 }
+	text = { trigger = { check_variable = { kb_laureate = 221 } } localization_key = kb_name_221 }
+	text = { trigger = { check_variable = { kb_laureate = 222 } } localization_key = kb_name_222 }
+	text = { trigger = { check_variable = { kb_laureate = 223 } } localization_key = kb_name_223 }
+	text = { trigger = { check_variable = { kb_laureate = 224 } } localization_key = kb_name_224 }
+	text = { trigger = { check_variable = { kb_laureate = 225 } } localization_key = kb_name_225 }
+	text = { trigger = { check_variable = { kb_laureate = 226 } } localization_key = kb_name_226 }
+	text = { trigger = { check_variable = { kb_laureate = 227 } } localization_key = kb_name_227 }
+	text = { trigger = { check_variable = { kb_laureate = 228 } } localization_key = kb_name_228 }
 }

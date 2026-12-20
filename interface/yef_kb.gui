@@ -977,7 +977,7 @@ guiTypes = {
 			position = { x = 233 y = 240 }
 			font = "hoi_18mbs"
 			text = "kb_card1"
-			maxWidth = 565
+			maxWidth = 648
 			maxHeight = 30
 		}
 		instantTextBoxType = {
@@ -985,7 +985,7 @@ guiTypes = {
 			position = { x = 233 y = 284 }
 			font = "hoi_18mbs"
 			text = "kb_card2"
-			maxWidth = 565
+			maxWidth = 648
 			maxHeight = 30
 		}
 		instantTextBoxType = {
@@ -993,7 +993,7 @@ guiTypes = {
 			position = { x = 233 y = 328 }
 			font = "hoi_18mbs"
 			text = "kb_card3"
-			maxWidth = 565
+			maxWidth = 648
 			maxHeight = 30
 		}
 		instantTextBoxType = {
@@ -1001,7 +1001,7 @@ guiTypes = {
 			position = { x = 233 y = 372 }
 			font = "hoi_18mbs"
 			text = "kb_card4"
-			maxWidth = 565
+			maxWidth = 648
 			maxHeight = 30
 		}
 		instantTextBoxType = {
@@ -1009,7 +1009,7 @@ guiTypes = {
 			position = { x = 233 y = 416 }
 			font = "hoi_18mbs"
 			text = "kb_card5"
-			maxWidth = 565
+			maxWidth = 648
 			maxHeight = 30
 		}
 		instantTextBoxType = {
@@ -1017,7 +1017,7 @@ guiTypes = {
 			position = { x = 233 y = 460 }
 			font = "hoi_18mbs"
 			text = "kb_card6"
-			maxWidth = 565
+			maxWidth = 648
 			maxHeight = 30
 		}
 		buttonType = {
@@ -1084,6 +1084,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "stake"
+			pdx_tooltip = "YEF_KB_risk"
 			position = { x = 155 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_stake"
@@ -1118,6 +1119,14 @@ guiTypes = {
 			text = "kb_runningtext"
 			maxWidth = 590
 			maxHeight = 30
+		}
+		buttonType = {
+			name = "stats"
+			position = { x = 309 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_KB_history"
+			pdx_tooltip = "YEF_KB_marks"
+			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
 			name = "openbook"
@@ -1650,6 +1659,208 @@ guiTypes = {
 			position = { x = 756 y = 508 }
 			quadTextureSprite = "GFX_kb_key7"
 			buttonText = "kb_finish"
+			buttonFont = "hoi_18mbs"
+		}
+	}
+
+	containerWindowType = {
+		name = "YEF_KB_arc"
+		moveable = yes
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		iconType = {
+			name = "arc_bg"
+			spriteType = "GFX_YEF_arc"
+			alwaystransparent = yes
+			position = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_head"
+			position = { x = 24 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_head"
+			maxWidth = 850
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_city"
+			position = { x = 36 y = 201 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_city"
+			maxWidth = 840
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_key0"
+			position = { x = 52 y = 236 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_key0"
+			maxWidth = 314
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_value0"
+			position = { x = 394 y = 236 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_value0"
+			maxWidth = 307
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_note0"
+			position = { x = 721 y = 236 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_note0"
+			maxWidth = 161
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_key1"
+			position = { x = 52 y = 280 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_key1"
+			maxWidth = 314
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_value1"
+			position = { x = 394 y = 280 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_value1"
+			maxWidth = 307
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_note1"
+			position = { x = 721 y = 280 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_note1"
+			maxWidth = 161
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_key2"
+			position = { x = 52 y = 324 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_key2"
+			maxWidth = 314
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_value2"
+			position = { x = 394 y = 324 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_value2"
+			maxWidth = 307
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_note2"
+			position = { x = 721 y = 324 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_note2"
+			maxWidth = 161
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_key3"
+			position = { x = 52 y = 368 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_key3"
+			maxWidth = 314
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_value3"
+			position = { x = 394 y = 368 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_value3"
+			maxWidth = 307
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_note3"
+			position = { x = 721 y = 368 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_note3"
+			maxWidth = 161
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_key4"
+			position = { x = 52 y = 412 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_key4"
+			maxWidth = 314
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_value4"
+			position = { x = 394 y = 412 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_value4"
+			maxWidth = 307
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_note4"
+			position = { x = 721 y = 412 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_note4"
+			maxWidth = 161
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_key5"
+			position = { x = 52 y = 456 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_key5"
+			maxWidth = 314
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_value5"
+			position = { x = 394 y = 456 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_value5"
+			maxWidth = 307
+			maxHeight = 28
+		}
+		instantTextBoxType = {
+			name = "YEF_arc_note5"
+			position = { x = 721 y = 456 }
+			font = "hoi_18mbs"
+			text = "YEF_arc_note5"
+			maxWidth = 161
+			maxHeight = 28
+		}
+		buttonType = {
+			name = "arc_swap"
+			position = { x = 16 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_arc_swap"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "arc_plan"
+			position = { x = 182 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_arc_plan"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "arc_send"
+			position = { x = 580 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_arc_send"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "arc_close"
+			position = { x = 753 y = 508 }
+			quadTextureSprite = "GFX_kb_key7"
+			buttonText = "YEF_arc_close"
 			buttonFont = "hoi_18mbs"
 		}
 	}

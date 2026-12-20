@@ -1,5 +1,11 @@
 ideas = {
 	country = {
+		YEF_KB_debt = {
+			picture = HABSBURG_cavalry
+			allowed = { original_tag = JAP }
+			removal_cost = -1
+			modifier = { civilian_factory_use = 2 }
+		}
 		YEF_KB_derby = { # 府中一日
 			picture = HABSBURG_cavalry
 			allowed = { original_tag = JAP }

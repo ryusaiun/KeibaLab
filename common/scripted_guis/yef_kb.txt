@@ -15,6 +15,7 @@ scripted_gui = {
 			}
 		}
 		triggers = {
+			stats_visible = { NOT = { has_country_flag = kb_running } }
 			openbook_visible = {
 				NOT = { has_country_flag = kb_running }
 			}
@@ -787,116 +788,32 @@ scripted_gui = {
 			pick1_click_enabled = {
 				has_country_flag = kb_active
 				NOT = { has_country_flag = kb_running }
-				OR = {
-					check_variable = { kb_mode = 0 }
-					AND = {
-						check_variable = { kb_stake = 5 }
-						NOT = { has_political_power < 5 }
-					}
-					AND = {
-						check_variable = { kb_stake = 10 }
-						NOT = { has_political_power < 10 }
-					}
-					AND = {
-						check_variable = { kb_stake = 20 }
-						NOT = { has_political_power < 20 }
-					}
-				}
+				YEF_KB_can_buy = yes
 			}
 			pick2_click_enabled = {
 				has_country_flag = kb_active
 				NOT = { has_country_flag = kb_running }
-				OR = {
-					check_variable = { kb_mode = 0 }
-					AND = {
-						check_variable = { kb_stake = 5 }
-						NOT = { has_political_power < 5 }
-					}
-					AND = {
-						check_variable = { kb_stake = 10 }
-						NOT = { has_political_power < 10 }
-					}
-					AND = {
-						check_variable = { kb_stake = 20 }
-						NOT = { has_political_power < 20 }
-					}
-				}
+				YEF_KB_can_buy = yes
 			}
 			pick3_click_enabled = {
 				has_country_flag = kb_active
 				NOT = { has_country_flag = kb_running }
-				OR = {
-					check_variable = { kb_mode = 0 }
-					AND = {
-						check_variable = { kb_stake = 5 }
-						NOT = { has_political_power < 5 }
-					}
-					AND = {
-						check_variable = { kb_stake = 10 }
-						NOT = { has_political_power < 10 }
-					}
-					AND = {
-						check_variable = { kb_stake = 20 }
-						NOT = { has_political_power < 20 }
-					}
-				}
+				YEF_KB_can_buy = yes
 			}
 			pick4_click_enabled = {
 				has_country_flag = kb_active
 				NOT = { has_country_flag = kb_running }
-				OR = {
-					check_variable = { kb_mode = 0 }
-					AND = {
-						check_variable = { kb_stake = 5 }
-						NOT = { has_political_power < 5 }
-					}
-					AND = {
-						check_variable = { kb_stake = 10 }
-						NOT = { has_political_power < 10 }
-					}
-					AND = {
-						check_variable = { kb_stake = 20 }
-						NOT = { has_political_power < 20 }
-					}
-				}
+				YEF_KB_can_buy = yes
 			}
 			pick5_click_enabled = {
 				has_country_flag = kb_active
 				NOT = { has_country_flag = kb_running }
-				OR = {
-					check_variable = { kb_mode = 0 }
-					AND = {
-						check_variable = { kb_stake = 5 }
-						NOT = { has_political_power < 5 }
-					}
-					AND = {
-						check_variable = { kb_stake = 10 }
-						NOT = { has_political_power < 10 }
-					}
-					AND = {
-						check_variable = { kb_stake = 20 }
-						NOT = { has_political_power < 20 }
-					}
-				}
+				YEF_KB_can_buy = yes
 			}
 			pick6_click_enabled = {
 				has_country_flag = kb_active
 				NOT = { has_country_flag = kb_running }
-				OR = {
-					check_variable = { kb_mode = 0 }
-					AND = {
-						check_variable = { kb_stake = 5 }
-						NOT = { has_political_power < 5 }
-					}
-					AND = {
-						check_variable = { kb_stake = 10 }
-						NOT = { has_political_power < 10 }
-					}
-					AND = {
-						check_variable = { kb_stake = 20 }
-						NOT = { has_political_power < 20 }
-					}
-				}
+				YEF_KB_can_buy = yes
 			}
 			reveal_visible = {
 				has_country_flag = kb_running
@@ -914,6 +831,10 @@ scripted_gui = {
 			kb_asktext_visible = { has_country_flag = kb_ask }
 		}
 		effects = {
+			stats_click = {
+				if = { limit = { has_country_flag = kb_stats } clr_country_flag = kb_stats }
+				else = { set_country_flag = kb_stats }
+			}
 			openbook_click = {
 				set_country_flag = YEFkb_book
 				set_variable = { kb_year = 1938 }
@@ -956,6 +877,7 @@ scripted_gui = {
 				YEF_KB_book = yes
 			}
 			mode_click = {
+				set_variable = { kb_confirm = 0 }
 				add_to_variable = { kb_mode = 1 }
 				if = {
 					limit = {
@@ -972,6 +894,7 @@ scripted_gui = {
 				}
 			}
 			stake_click = {
+				set_variable = { kb_confirm = 0 }
 				if = {
 					limit = {
 						check_variable = { kb_stake = 5 }
@@ -984,33 +907,65 @@ scripted_gui = {
 					}
 					set_variable = { kb_stake = 20 }
 				}
+				else_if = {
+					limit = { check_variable = { kb_stake = 20 } }
+					set_variable = { kb_stake = 40 }
+				}
+				else_if = {
+					limit = { check_variable = { kb_stake = 40 } }
+					set_variable = { kb_stake = 80 }
+				}
 				else = {
 					set_variable = { kb_stake = 5 }
 				}
 			}
 			pick1_click = {
 				set_variable = { kb_pick = 1 }
-				YEF_KB_draw = yes
+				if = {
+					limit = { check_variable = { kb_stake > 20 } NOT = { check_variable = { kb_confirm = kb_pick } } }
+					set_variable = { kb_confirm = kb_pick }
+				}
+				else = { YEF_KB_draw = yes }
 			}
 			pick2_click = {
 				set_variable = { kb_pick = 2 }
-				YEF_KB_draw = yes
+				if = {
+					limit = { check_variable = { kb_stake > 20 } NOT = { check_variable = { kb_confirm = kb_pick } } }
+					set_variable = { kb_confirm = kb_pick }
+				}
+				else = { YEF_KB_draw = yes }
 			}
 			pick3_click = {
 				set_variable = { kb_pick = 3 }
-				YEF_KB_draw = yes
+				if = {
+					limit = { check_variable = { kb_stake > 20 } NOT = { check_variable = { kb_confirm = kb_pick } } }
+					set_variable = { kb_confirm = kb_pick }
+				}
+				else = { YEF_KB_draw = yes }
 			}
 			pick4_click = {
 				set_variable = { kb_pick = 4 }
-				YEF_KB_draw = yes
+				if = {
+					limit = { check_variable = { kb_stake > 20 } NOT = { check_variable = { kb_confirm = kb_pick } } }
+					set_variable = { kb_confirm = kb_pick }
+				}
+				else = { YEF_KB_draw = yes }
 			}
 			pick5_click = {
 				set_variable = { kb_pick = 5 }
-				YEF_KB_draw = yes
+				if = {
+					limit = { check_variable = { kb_stake > 20 } NOT = { check_variable = { kb_confirm = kb_pick } } }
+					set_variable = { kb_confirm = kb_pick }
+				}
+				else = { YEF_KB_draw = yes }
 			}
 			pick6_click = {
 				set_variable = { kb_pick = 6 }
-				YEF_KB_draw = yes
+				if = {
+					limit = { check_variable = { kb_stake > 20 } NOT = { check_variable = { kb_confirm = kb_pick } } }
+					set_variable = { kb_confirm = kb_pick }
+				}
+				else = { YEF_KB_draw = yes }
 			}
 			reveal_click = { set_country_flag = kb_ask }
 			cancel_click = { clr_country_flag = kb_ask }
@@ -1023,6 +978,7 @@ scripted_gui = {
 				}
 			}
 			leave_click = {
+				set_variable = { kb_confirm = 0 }
 				clr_country_flag = kb_open
 				if = {
 					limit = { has_country_flag = kb_practice }
@@ -1079,6 +1035,37 @@ scripted_gui = {
 		visible = { has_country_flag = kb_open has_country_flag = kb_reveal }
 		effects = {
 			finish_click = { YEF_KB_reset = yes YEF_KB_calendar = yes }
+		}
+	}
+
+	YEF_KB_arc_view = {
+		context_type = player_context
+		window_name = "YEF_KB_arc"
+		visible = { has_country_flag = kb_arc_open }
+		effects = {
+			arc_swap_click = {
+				if = {
+					limit = { check_variable = { kb_arc_id = kb_arc_derby } }
+					set_variable = { kb_arc_id = kb_arc_spring }
+				}
+				else = { set_variable = { kb_arc_id = kb_arc_derby } }
+				YEF_KB_arc_profile = yes
+			}
+			arc_plan_click = {
+				if = { limit = { check_variable = { kb_arc_plan = 1 } } set_variable = { kb_arc_plan = 2 } }
+				else = { set_variable = { kb_arc_plan = 1 } }
+			}
+			arc_send_click = {
+				clr_country_flag = kb_arc_open
+				if = {
+					limit = { has_country_flag = kb_arc_trial }
+					YEF_KB_arc_run = yes
+					clr_country_flag = kb_arc_trial
+					country_event = { id = YEFJAPflavor.3 }
+				}
+				else_if = { limit = { has_country_flag = kb_arc_pending } set_country_flag = kb_arc_entered }
+			}
+			arc_close_click = { clr_country_flag = kb_arc_open clr_country_flag = kb_arc_trial }
 		}
 	}
 }

@@ -23,40 +23,31 @@ PixelShader = {
   float2 p = floor(v.uv*size);
   float x = p.x;
   float y = p.y;
-  float4 c = tex2D(MapTexture,v.uv);
-  if (x >= 12.0 && x < 888.0 && y >= 48.0 && y < 117.0) {
-   float dx = abs(x-450.0);
-   float tick = floor(Time*8.0);
-   float sx = floor(x*0.5)*2.0;
-   float sy = floor(y*0.5)*2.0;
-   float3 rgb = float3(0.025,0.40,0.96);
-   // Two drifting banks, quantised to the same pixel grid as the hills.
-   float a = frac((sx-2.0*floor(Time*3.0))/292.0)*292.0-72.0;
-   float b = frac((sx-2.0*floor(Time*2.0)+63.0)/208.0)*208.0-42.0;
-   float h = max(0.0,1.0-abs(a)/48.0);
-   float top = 74.0-h*(20.0+5.0*cos(a*0.26));
-   if (h>0.0 && sy>=top && sy<=74.0) rgb = sy>70.0 ? float3(0.72,0.89,1.0) : float3(1.0,1.0,0.97);
-   if (abs(b)<24.0 && sy>=82.0-(24.0-abs(b))*0.44 && sy<=82.0) rgb = float3(0.87,0.95,1.0);
-   float ridge = 96.0+7.0*sin(sx*0.029)+4.0*cos(sx*0.066)+1.5*sin(sx*0.18);
-   if (sy>=ridge) rgb = float3(0.05,0.35,0.39);
-   float hill = 102.0+9.0*cos(sx*0.036)+3.0*sin(sx*0.083);
-   if (sy>=hill) rgb = sy<hill+3.0 ? float3(0.07,0.46,0.26) : float3(0.0,0.24,0.18);
-   if (sy>=hill+4.0 && sin(sx*0.93+sy*0.73)>0.86) rgb = float3(0.04,0.36,0.18);
-   if (y<83.0 || dx>min(35.0,(y-82.0)*1.18+4.0)) c.rgb = rgb;
-   float fx = frac((x-28.0)/38.0)*38.0;
-   float fy = y-104.0;
-   if (dx<38.0) { fx=x-449.0; fy=y-67.0; }
-   if (fx>=0.0 && fx<1.0 && fy>=0.0 && fy<16.0) c.rgb=float3(1.0,0.85,0.52);
-   float wave = floor(1.5*sin(fx*0.45-tick*0.8+x*0.012));
-   if (fx>=1.0 && fx<15.0 && abs(fy-4.0-wave)<4.2-fx*0.22) c.rgb=float3(0.91,0.10,0.12);
+  float2 delta = float2(0.0,0.0);
+  if (y>=48.0 && y<194.0 && x>=12.0 && x<888.0) {
+   // Move each cloud within open sky, away from the skyline.
+   if (x>=201.0 && x<342.0 && y>=49.0 && y<84.0) delta.x = floor(0.5+9.0*sin(Time*0.26+0.0)*saturate(min(x-201.0,342.0-x)*0.08));
+   if (x>=345.0 && x<415.0 && y>=78.0 && y<98.0) delta.x = floor(0.5+9.0*sin(Time*0.26+1.0)*saturate(min(x-345.0,415.0-x)*0.08));
+   if (x>=635.0 && x<789.0 && y>=52.0 && y<89.0) delta.x = floor(0.5+9.0*sin(Time*0.26+2.0)*saturate(min(x-635.0,789.0-x)*0.08));
+   if (x>=797.0 && x<886.0 && y>=49.0 && y<84.0) delta.x = floor(0.5+4.0*sin(Time*0.26+3.0)*saturate(min(x-797.0,886.0-x)*0.08));
+   float pole = -100.0;
+   if (x>450.0 && x<472.0 && y>=50.0 && y<67.0) pole = 450.0;
+   if (x>43.0 && x<65.0 && y>=98.0 && y<115.0) pole = 43.0;
+   if (x>138.0 && x<160.0 && y>=106.0 && y<123.0) pole = 138.0;
+   if (x>211.0 && x<233.0 && y>=106.0 && y<123.0) pole = 211.0;
+   if (x>294.0 && x<316.0 && y>=106.0 && y<123.0) pole = 294.0;
+   if (x>365.0 && x<387.0 && y>=106.0 && y<123.0) pole = 365.0;
+   if (x>535.0 && x<557.0 && y>=106.0 && y<123.0) pole = 535.0;
+   if (x>614.0 && x<636.0 && y>=106.0 && y<123.0) pole = 614.0;
+   if (x>696.0 && x<718.0 && y>=106.0 && y<123.0) pole = 696.0;
+   if (x>762.0 && x<784.0 && y>=106.0 && y<123.0) pole = 762.0;
+   if (x>856.0 && x<878.0 && y>=98.0 && y<115.0) pole = 856.0;
+   if (pole>0.0) delta.y = floor(0.5+1.6*saturate((x-pole)/16.0)*sin((x-pole)*0.42-floor(Time*9.0)*0.8+pole));
+   if ((y>=172.0 && y<184.0) || (y>=155.0 && y<167.0 && ((x>=79.0 && x<405.0) || (x>=495.0 && x<834.0)))) {
+    delta.y = floor(1.0+0.99*sin(floor(Time*7.0)+floor(x/7.0)*8.1+floor(y/17.0)));
+   }
   }
-  // Stagger cheers by seating section, keeping railings and clock still.
-  if (x>=12.0 && x<888.0 && abs(x-450.0)>37.0 && ((y>=143.0 && y<156.0)||(y>=169.0 && y<182.0))) {
-   float seat = floor(x/8.0);
-   float lift = floor(1.25+1.24*sin(floor(Time*6.0)+seat*7.7+floor(y/32.0)));
-   if (c.r<0.95 || c.g<0.75) c = tex2D(MapTexture,v.uv+float2(0.0,lift/560.0));
-  }
-  return c*Color;
+  return tex2D(MapTexture,v.uv+delta/size)*Color;
  }
  ]]
 }

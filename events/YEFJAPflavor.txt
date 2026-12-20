@@ -20,3 +20,36 @@ country_event = {
 	}
 	option = { name = YEFJAPflavor.1.b }
 }
+
+country_event = {
+	id = YEFJAPflavor.2
+	title = YEFJAPflavor.2.t
+	desc = YEFJAPflavor.2.d
+	is_triggered_only = yes
+	option = {
+		name = YEFJAPflavor.2.a
+		trigger = { has_country_flag = kb_arc_pending NOT = { has_country_flag = kb_arc_entered } }
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = kb_open } NOT = { has_country_flag = YEFkb_book } NOT = { has_country_flag = kb_arc_open } }
+				YEF_KB_arc_show = yes
+			}
+		}
+	}
+	option = { name = YEFJAPflavor.2.b }
+}
+country_event = {
+	id = YEFJAPflavor.3
+	title = YEFJAPflavor.3.t
+	desc = YEFJAPflavor.3.d
+	is_triggered_only = yes
+	option = { name = YEFJAPflavor.3.a }
+}
+
+country_event = {
+	id = YEFJAPflavor.4
+	title = YEFJAPflavor.4.t
+	desc = YEFJAPflavor.4.d
+	is_triggered_only = yes
+	option = { name = YEFJAPflavor.4.a }
+}

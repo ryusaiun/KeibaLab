@@ -1454,5 +1454,6 @@ spriteTypes = {
 		alwaystransparent = yes
 		effectFile = "gfx/FX/YEF_kb_6_s4.shader"
 	}
-	spriteType = { name = "GFX_kb_book" texturefile = "gfx/interface/kb_book.png" }
+	spriteType = { name = "GFX_kb_book" texturefile = "gfx/interface/kb_book.png" effectFile = "gfx/FX/YEF_KB_terrace.shader" }
+	spriteType = { name = "GFX_YEF_arc" texturefile = "gfx/interface/YEF_arc.png" effectFile = "gfx/FX/YEF_KB_longchamp.shader" }
 }

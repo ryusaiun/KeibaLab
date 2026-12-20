@@ -1243,6 +1243,20 @@ YEF_KB_calendar = {
 
 # 属性、状态与赔率
 YEF_KB_prepare = {
+	set_variable = { kb_confirm = 0 }
+	clr_country_flag = kb_stats
+	random_list = {
+		55 = { set_variable = { kb_turf = 1 } }
+		25 = { set_variable = { kb_turf = 2 } }
+		15 = { set_variable = { kb_turf = 3 } }
+		5 = { set_variable = { kb_turf = 4 } }
+	}
+	while = {
+		limit = { check_variable = { kb_starts^num < 229 } }
+		add_to_array = { kb_starts = 0 }
+		add_to_array = { kb_wins = 0 }
+		add_to_array = { kb_podium = 0 }
+	}
 	clear_array = kb_heat
 	set_variable = { kb_pick = 0 }
 	set_variable = { kb_place = 0 }
@@ -2319,6 +2333,20 @@ YEF_KB_prepare = {
 			add_to_variable = { kb_power1 = 1 }
 		}
 	}
+	# 湿草地考验耐力，重场削弱末脚优势。
+	if = {
+		limit = { check_variable = { kb_turf > 1 } check_variable = { kb_stamina1 > 7 } }
+		add_to_variable = { kb_power1 = 1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf > 2 } }
+		add_to_variable = { kb_power1 = kb_stamina1 }
+		subtract_from_variable = { kb_power1 = kb_kick1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina1 < 7 } }
+		subtract_from_variable = { kb_power1 = 2 }
+	}
 	set_variable = { kb_weight1 = 3 }
 	if = {
 		limit = {
@@ -2413,6 +2441,20 @@ YEF_KB_prepare = {
 			}
 			add_to_variable = { kb_power2 = 1 }
 		}
+	}
+	# 湿草地考验耐力，重场削弱末脚优势。
+	if = {
+		limit = { check_variable = { kb_turf > 1 } check_variable = { kb_stamina2 > 7 } }
+		add_to_variable = { kb_power2 = 1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf > 2 } }
+		add_to_variable = { kb_power2 = kb_stamina2 }
+		subtract_from_variable = { kb_power2 = kb_kick2 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina2 < 7 } }
+		subtract_from_variable = { kb_power2 = 2 }
 	}
 	set_variable = { kb_weight2 = 3 }
 	if = {
@@ -2509,6 +2551,20 @@ YEF_KB_prepare = {
 			add_to_variable = { kb_power3 = 1 }
 		}
 	}
+	# 湿草地考验耐力，重场削弱末脚优势。
+	if = {
+		limit = { check_variable = { kb_turf > 1 } check_variable = { kb_stamina3 > 7 } }
+		add_to_variable = { kb_power3 = 1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf > 2 } }
+		add_to_variable = { kb_power3 = kb_stamina3 }
+		subtract_from_variable = { kb_power3 = kb_kick3 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina3 < 7 } }
+		subtract_from_variable = { kb_power3 = 2 }
+	}
 	set_variable = { kb_weight3 = 3 }
 	if = {
 		limit = {
@@ -2603,6 +2659,20 @@ YEF_KB_prepare = {
 			}
 			add_to_variable = { kb_power4 = 1 }
 		}
+	}
+	# 湿草地考验耐力，重场削弱末脚优势。
+	if = {
+		limit = { check_variable = { kb_turf > 1 } check_variable = { kb_stamina4 > 7 } }
+		add_to_variable = { kb_power4 = 1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf > 2 } }
+		add_to_variable = { kb_power4 = kb_stamina4 }
+		subtract_from_variable = { kb_power4 = kb_kick4 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina4 < 7 } }
+		subtract_from_variable = { kb_power4 = 2 }
 	}
 	set_variable = { kb_weight4 = 3 }
 	if = {
@@ -2699,6 +2769,20 @@ YEF_KB_prepare = {
 			add_to_variable = { kb_power5 = 1 }
 		}
 	}
+	# 湿草地考验耐力，重场削弱末脚优势。
+	if = {
+		limit = { check_variable = { kb_turf > 1 } check_variable = { kb_stamina5 > 7 } }
+		add_to_variable = { kb_power5 = 1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf > 2 } }
+		add_to_variable = { kb_power5 = kb_stamina5 }
+		subtract_from_variable = { kb_power5 = kb_kick5 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina5 < 7 } }
+		subtract_from_variable = { kb_power5 = 2 }
+	}
 	set_variable = { kb_weight5 = 3 }
 	if = {
 		limit = {
@@ -2793,6 +2877,20 @@ YEF_KB_prepare = {
 			}
 			add_to_variable = { kb_power6 = 1 }
 		}
+	}
+	# 湿草地考验耐力，重场削弱末脚优势。
+	if = {
+		limit = { check_variable = { kb_turf > 1 } check_variable = { kb_stamina6 > 7 } }
+		add_to_variable = { kb_power6 = 1 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf > 2 } }
+		add_to_variable = { kb_power6 = kb_stamina6 }
+		subtract_from_variable = { kb_power6 = kb_kick6 }
+	}
+	if = {
+		limit = { check_variable = { kb_turf = 4 } check_variable = { kb_stamina6 < 7 } }
+		subtract_from_variable = { kb_power6 = 2 }
 	}
 	set_variable = { kb_weight6 = 3 }
 	if = {
@@ -2892,6 +2990,60 @@ YEF_KB_prepare = {
 	round_variable = kb_placepay6
 	multiply_variable = { kb_placepay6 = 0.1 }
 	multiply_variable = { kb_winpay6 = 0.1 }
+	set_variable = { kb_forecast1 = 1 }
+	set_variable = { kb_runs1 = kb_starts^kb_id1 }
+	set_variable = { kb_firsts1 = kb_wins^kb_id1 }
+	set_variable = { kb_places1 = kb_podium^kb_id1 }
+	if = { limit = { check_variable = { kb_power2 > kb_power1 } } add_to_variable = { kb_forecast1 = 1 } }
+	if = { limit = { check_variable = { kb_power3 > kb_power1 } } add_to_variable = { kb_forecast1 = 1 } }
+	if = { limit = { check_variable = { kb_power4 > kb_power1 } } add_to_variable = { kb_forecast1 = 1 } }
+	if = { limit = { check_variable = { kb_power5 > kb_power1 } } add_to_variable = { kb_forecast1 = 1 } }
+	if = { limit = { check_variable = { kb_power6 > kb_power1 } } add_to_variable = { kb_forecast1 = 1 } }
+	set_variable = { kb_forecast2 = 1 }
+	set_variable = { kb_runs2 = kb_starts^kb_id2 }
+	set_variable = { kb_firsts2 = kb_wins^kb_id2 }
+	set_variable = { kb_places2 = kb_podium^kb_id2 }
+	if = { limit = { NOT = { check_variable = { kb_power1 < kb_power2 } } } add_to_variable = { kb_forecast2 = 1 } }
+	if = { limit = { check_variable = { kb_power3 > kb_power2 } } add_to_variable = { kb_forecast2 = 1 } }
+	if = { limit = { check_variable = { kb_power4 > kb_power2 } } add_to_variable = { kb_forecast2 = 1 } }
+	if = { limit = { check_variable = { kb_power5 > kb_power2 } } add_to_variable = { kb_forecast2 = 1 } }
+	if = { limit = { check_variable = { kb_power6 > kb_power2 } } add_to_variable = { kb_forecast2 = 1 } }
+	set_variable = { kb_forecast3 = 1 }
+	set_variable = { kb_runs3 = kb_starts^kb_id3 }
+	set_variable = { kb_firsts3 = kb_wins^kb_id3 }
+	set_variable = { kb_places3 = kb_podium^kb_id3 }
+	if = { limit = { NOT = { check_variable = { kb_power1 < kb_power3 } } } add_to_variable = { kb_forecast3 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power2 < kb_power3 } } } add_to_variable = { kb_forecast3 = 1 } }
+	if = { limit = { check_variable = { kb_power4 > kb_power3 } } add_to_variable = { kb_forecast3 = 1 } }
+	if = { limit = { check_variable = { kb_power5 > kb_power3 } } add_to_variable = { kb_forecast3 = 1 } }
+	if = { limit = { check_variable = { kb_power6 > kb_power3 } } add_to_variable = { kb_forecast3 = 1 } }
+	set_variable = { kb_forecast4 = 1 }
+	set_variable = { kb_runs4 = kb_starts^kb_id4 }
+	set_variable = { kb_firsts4 = kb_wins^kb_id4 }
+	set_variable = { kb_places4 = kb_podium^kb_id4 }
+	if = { limit = { NOT = { check_variable = { kb_power1 < kb_power4 } } } add_to_variable = { kb_forecast4 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power2 < kb_power4 } } } add_to_variable = { kb_forecast4 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power3 < kb_power4 } } } add_to_variable = { kb_forecast4 = 1 } }
+	if = { limit = { check_variable = { kb_power5 > kb_power4 } } add_to_variable = { kb_forecast4 = 1 } }
+	if = { limit = { check_variable = { kb_power6 > kb_power4 } } add_to_variable = { kb_forecast4 = 1 } }
+	set_variable = { kb_forecast5 = 1 }
+	set_variable = { kb_runs5 = kb_starts^kb_id5 }
+	set_variable = { kb_firsts5 = kb_wins^kb_id5 }
+	set_variable = { kb_places5 = kb_podium^kb_id5 }
+	if = { limit = { NOT = { check_variable = { kb_power1 < kb_power5 } } } add_to_variable = { kb_forecast5 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power2 < kb_power5 } } } add_to_variable = { kb_forecast5 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power3 < kb_power5 } } } add_to_variable = { kb_forecast5 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power4 < kb_power5 } } } add_to_variable = { kb_forecast5 = 1 } }
+	if = { limit = { check_variable = { kb_power6 > kb_power5 } } add_to_variable = { kb_forecast5 = 1 } }
+	set_variable = { kb_forecast6 = 1 }
+	set_variable = { kb_runs6 = kb_starts^kb_id6 }
+	set_variable = { kb_firsts6 = kb_wins^kb_id6 }
+	set_variable = { kb_places6 = kb_podium^kb_id6 }
+	if = { limit = { NOT = { check_variable = { kb_power1 < kb_power6 } } } add_to_variable = { kb_forecast6 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power2 < kb_power6 } } } add_to_variable = { kb_forecast6 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power3 < kb_power6 } } } add_to_variable = { kb_forecast6 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power4 < kb_power6 } } } add_to_variable = { kb_forecast6 = 1 } }
+	if = { limit = { NOT = { check_variable = { kb_power5 < kb_power6 } } } add_to_variable = { kb_forecast6 = 1 } }
 	set_country_flag = YEFkb_ready
 }
 
@@ -2901,21 +3053,7 @@ YEF_KB_draw = {
 		limit = {
 			has_country_flag = kb_active
 			NOT = { has_country_flag = kb_running }
-			OR = {
-				check_variable = { kb_mode = 0 }
-				AND = {
-					check_variable = { kb_stake = 5 }
-					NOT = { has_political_power < 5 }
-				}
-				AND = {
-					check_variable = { kb_stake = 10 }
-					NOT = { has_political_power < 10 }
-				}
-				AND = {
-					check_variable = { kb_stake = 20 }
-					NOT = { has_political_power < 20 }
-				}
-			}
+			YEF_KB_can_buy = yes
 		}
 		YEF_KB_roll = yes
 		if = {
@@ -2923,6 +3061,7 @@ YEF_KB_draw = {
 				check_variable = { kb_pick = 1 }
 			}
 			set_variable = { kb_place = kb_rank1 }
+			set_variable = { kb_movement = kb_style1 }
 			set_variable = { kb_wo = kb_winpay1 }
 			set_variable = { kb_po = kb_placepay1 }
 		}
@@ -2931,6 +3070,7 @@ YEF_KB_draw = {
 				check_variable = { kb_pick = 2 }
 			}
 			set_variable = { kb_place = kb_rank2 }
+			set_variable = { kb_movement = kb_style2 }
 			set_variable = { kb_wo = kb_winpay2 }
 			set_variable = { kb_po = kb_placepay2 }
 		}
@@ -2939,6 +3079,7 @@ YEF_KB_draw = {
 				check_variable = { kb_pick = 3 }
 			}
 			set_variable = { kb_place = kb_rank3 }
+			set_variable = { kb_movement = kb_style3 }
 			set_variable = { kb_wo = kb_winpay3 }
 			set_variable = { kb_po = kb_placepay3 }
 		}
@@ -2947,6 +3088,7 @@ YEF_KB_draw = {
 				check_variable = { kb_pick = 4 }
 			}
 			set_variable = { kb_place = kb_rank4 }
+			set_variable = { kb_movement = kb_style4 }
 			set_variable = { kb_wo = kb_winpay4 }
 			set_variable = { kb_po = kb_placepay4 }
 		}
@@ -2955,6 +3097,7 @@ YEF_KB_draw = {
 				check_variable = { kb_pick = 5 }
 			}
 			set_variable = { kb_place = kb_rank5 }
+			set_variable = { kb_movement = kb_style5 }
 			set_variable = { kb_wo = kb_winpay5 }
 			set_variable = { kb_po = kb_placepay5 }
 		}
@@ -2963,6 +3106,7 @@ YEF_KB_draw = {
 				check_variable = { kb_pick = 6 }
 			}
 			set_variable = { kb_place = kb_rank6 }
+			set_variable = { kb_movement = kb_style6 }
 			set_variable = { kb_wo = kb_winpay6 }
 			set_variable = { kb_po = kb_placepay6 }
 		}
@@ -2985,6 +3129,14 @@ YEF_KB_draw = {
 			set_variable = { kb_net = 0 }
 		}
 		subtract_from_variable = { kb_net = kb_stake }
+		if = {
+			limit = { check_variable = { kb_stake = 40 } }
+			multiply_variable = { kb_net = 2 }
+		}
+		else_if = {
+			limit = { check_variable = { kb_stake = 80 } }
+			multiply_variable = { kb_net = 4 }
+		}
 		set_variable = { kb_debit = kb_stake }
 		multiply_variable = { kb_debit = -1 }
 		if = {
@@ -4256,11 +4408,31 @@ YEF_KB_roll = {
 	clr_country_flag = kb_crown
 	if = {
 		limit = { NOT = { has_country_flag = kb_practice } }
+		add_to_variable = { kb_starts^kb_id1 = 1 }
+		if = { limit = { check_variable = { kb_rank1 = 1 } } add_to_variable = { kb_wins^kb_id1 = 1 } }
+		if = { limit = { check_variable = { kb_rank1 < 4 } } add_to_variable = { kb_podium^kb_id1 = 1 } }
+		add_to_variable = { kb_starts^kb_id2 = 1 }
+		if = { limit = { check_variable = { kb_rank2 = 1 } } add_to_variable = { kb_wins^kb_id2 = 1 } }
+		if = { limit = { check_variable = { kb_rank2 < 4 } } add_to_variable = { kb_podium^kb_id2 = 1 } }
+		add_to_variable = { kb_starts^kb_id3 = 1 }
+		if = { limit = { check_variable = { kb_rank3 = 1 } } add_to_variable = { kb_wins^kb_id3 = 1 } }
+		if = { limit = { check_variable = { kb_rank3 < 4 } } add_to_variable = { kb_podium^kb_id3 = 1 } }
+		add_to_variable = { kb_starts^kb_id4 = 1 }
+		if = { limit = { check_variable = { kb_rank4 = 1 } } add_to_variable = { kb_wins^kb_id4 = 1 } }
+		if = { limit = { check_variable = { kb_rank4 < 4 } } add_to_variable = { kb_podium^kb_id4 = 1 } }
+		add_to_variable = { kb_starts^kb_id5 = 1 }
+		if = { limit = { check_variable = { kb_rank5 = 1 } } add_to_variable = { kb_wins^kb_id5 = 1 } }
+		if = { limit = { check_variable = { kb_rank5 < 4 } } add_to_variable = { kb_podium^kb_id5 = 1 } }
+		add_to_variable = { kb_starts^kb_id6 = 1 }
+		if = { limit = { check_variable = { kb_rank6 = 1 } } add_to_variable = { kb_wins^kb_id6 = 1 } }
+		if = { limit = { check_variable = { kb_rank6 < 4 } } add_to_variable = { kb_podium^kb_id6 = 1 } }
+
 		if = {
 			limit = {
 				check_variable = { kb_race = 1 }
 			}
 			set_variable = { kb_haruten_1938 = kb_win }
+			set_variable = { kb_spring_id_1938 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4293,6 +4465,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 6 }
 			}
 			set_variable = { kb_haruten_1939 = kb_win }
+			set_variable = { kb_spring_id_1939 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4333,6 +4506,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 11 }
 			}
 			set_variable = { kb_haruten_1940 = kb_win }
+			set_variable = { kb_spring_id_1940 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4373,6 +4547,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 16 }
 			}
 			set_variable = { kb_haruten_1941 = kb_win }
+			set_variable = { kb_spring_id_1941 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4413,6 +4588,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 21 }
 			}
 			set_variable = { kb_haruten_1942 = kb_win }
+			set_variable = { kb_spring_id_1942 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4453,6 +4629,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 26 }
 			}
 			set_variable = { kb_haruten_1943 = kb_win }
+			set_variable = { kb_spring_id_1943 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4493,6 +4670,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 31 }
 			}
 			set_variable = { kb_haruten_1944 = kb_win }
+			set_variable = { kb_spring_id_1944 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4533,6 +4711,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 36 }
 			}
 			set_variable = { kb_haruten_1945 = kb_win }
+			set_variable = { kb_spring_id_1945 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4573,6 +4752,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 41 }
 			}
 			set_variable = { kb_haruten_1946 = kb_win }
+			set_variable = { kb_spring_id_1946 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4613,6 +4793,7 @@ YEF_KB_roll = {
 				check_variable = { kb_race = 46 }
 			}
 			set_variable = { kb_haruten_1947 = kb_win }
+			set_variable = { kb_spring_id_1947 = kb_winner_id }
 		}
 		if = {
 			limit = {
@@ -4657,6 +4838,15 @@ YEF_KB_finish = {
 		set_variable = { kb_return = kb_net }
 		add_to_variable = { kb_return = kb_stake }
 		add_political_power = kb_return
+		if = {
+			limit = { check_variable = { kb_net < 0 } check_variable = { kb_stake > 20 } has_political_power < 0 }
+			if = { limit = { has_idea = YEF_KB_debt } remove_ideas = YEF_KB_debt }
+			if = {
+				limit = { check_variable = { kb_stake = 80 } }
+				add_timed_idea = { idea = YEF_KB_debt days = 60 }
+			}
+			else = { add_timed_idea = { idea = YEF_KB_debt days = 30 } }
+		}
 		if = {
 			limit = {
 				OR = {
@@ -4706,6 +4896,11 @@ YEF_KB_finish = {
 
 # 清场及逾期兑付
 YEF_KB_reset = {
+	if = {
+		limit = { has_country_flag = kb_active has_country_flag = kb_crown NOT = { has_country_flag = kb_practice } }
+		set_variable = { kb_laureate = kb_winner_id }
+		country_event = { id = YEFJAPflavor.4 }
+	}
 	clear_array = kb_heat
 	if = {
 		limit = { has_active_mission = YEF_KB_meeting }
@@ -10717,5 +10912,281 @@ YEF_KB_end_practice = {
 	if = {
 		limit = { has_country_flag = kb_practice }
 		YEF_KB_reset = yes
+	}
+}
+
+# 海外赛独立于国内的 kb_race、kb_done、奖金和马池。
+# kb_arc_year 为 0 时使用国策完成后首个具备两场选拔赛战绩的九月。
+YEF_KB_arc_calendar = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = kb_arc_invited }
+			OR = {
+				AND = { date > 1938.08.31 date < 1938.09.02 }
+				AND = { date > 1939.08.31 date < 1939.09.02 }
+				AND = { date > 1940.08.31 date < 1940.09.02 }
+				AND = { date > 1941.08.31 date < 1941.09.02 }
+				AND = { date > 1942.08.31 date < 1942.09.02 }
+				AND = { date > 1943.08.31 date < 1943.09.02 }
+				AND = { date > 1944.08.31 date < 1944.09.02 }
+				AND = { date > 1945.08.31 date < 1945.09.02 }
+				AND = { date > 1946.08.31 date < 1946.09.02 }
+				AND = { date > 1947.08.31 date < 1947.09.02 }
+			}
+			has_completed_focus = JAP_Far_Friends_No_Matter_Colors
+		}
+		if = {
+			limit = {
+				date > 1938.08.31 date < 1938.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1938 } }
+				check_variable = { kb_nderby_id_1938 > 0 }
+				check_variable = { kb_spring_id_1938 > 0 }
+			}
+			set_variable = { kb_arc_season = 1938 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1938 }
+			set_variable = { kb_arc_spring = kb_spring_id_1938 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1939.08.31 date < 1939.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1939 } }
+				check_variable = { kb_nderby_id_1939 > 0 }
+				check_variable = { kb_spring_id_1939 > 0 }
+			}
+			set_variable = { kb_arc_season = 1939 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1939 }
+			set_variable = { kb_arc_spring = kb_spring_id_1939 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1940.08.31 date < 1940.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1940 } }
+				check_variable = { kb_nderby_id_1940 > 0 }
+				check_variable = { kb_spring_id_1940 > 0 }
+			}
+			set_variable = { kb_arc_season = 1940 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1940 }
+			set_variable = { kb_arc_spring = kb_spring_id_1940 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1941.08.31 date < 1941.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1941 } }
+				check_variable = { kb_nderby_id_1941 > 0 }
+				check_variable = { kb_spring_id_1941 > 0 }
+			}
+			set_variable = { kb_arc_season = 1941 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1941 }
+			set_variable = { kb_arc_spring = kb_spring_id_1941 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1942.08.31 date < 1942.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1942 } }
+				check_variable = { kb_nderby_id_1942 > 0 }
+				check_variable = { kb_spring_id_1942 > 0 }
+			}
+			set_variable = { kb_arc_season = 1942 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1942 }
+			set_variable = { kb_arc_spring = kb_spring_id_1942 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1943.08.31 date < 1943.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1943 } }
+				check_variable = { kb_nderby_id_1943 > 0 }
+				check_variable = { kb_spring_id_1943 > 0 }
+			}
+			set_variable = { kb_arc_season = 1943 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1943 }
+			set_variable = { kb_arc_spring = kb_spring_id_1943 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1944.08.31 date < 1944.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1944 } }
+				check_variable = { kb_nderby_id_1944 > 0 }
+				check_variable = { kb_spring_id_1944 > 0 }
+			}
+			set_variable = { kb_arc_season = 1944 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1944 }
+			set_variable = { kb_arc_spring = kb_spring_id_1944 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1945.08.31 date < 1945.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1945 } }
+				check_variable = { kb_nderby_id_1945 > 0 }
+				check_variable = { kb_spring_id_1945 > 0 }
+			}
+			set_variable = { kb_arc_season = 1945 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1945 }
+			set_variable = { kb_arc_spring = kb_spring_id_1945 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1946.08.31 date < 1946.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1946 } }
+				check_variable = { kb_nderby_id_1946 > 0 }
+				check_variable = { kb_spring_id_1946 > 0 }
+			}
+			set_variable = { kb_arc_season = 1946 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1946 }
+			set_variable = { kb_arc_spring = kb_spring_id_1946 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+		if = {
+			limit = {
+				date > 1947.08.31 date < 1947.09.02
+				OR = { check_variable = { kb_arc_year = 0 } check_variable = { kb_arc_year = 1947 } }
+				check_variable = { kb_nderby_id_1947 > 0 }
+				check_variable = { kb_spring_id_1947 > 0 }
+			}
+			set_variable = { kb_arc_season = 1947 }
+			set_variable = { kb_arc_derby = kb_nderby_id_1947 }
+			set_variable = { kb_arc_spring = kb_spring_id_1947 }
+			set_country_flag = kb_arc_invited
+			clr_country_flag = kb_arc_trial
+			clr_country_flag = kb_arc_open
+			set_country_flag = kb_arc_pending
+			country_event = { id = YEFJAPflavor.2 }
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = kb_arc_pending
+			OR = {
+				AND = { check_variable = { kb_arc_season = 1938 } date > 1938.09.30 }
+				AND = { check_variable = { kb_arc_season = 1939 } date > 1939.09.30 }
+				AND = { check_variable = { kb_arc_season = 1940 } date > 1940.09.30 }
+				AND = { check_variable = { kb_arc_season = 1941 } date > 1941.09.30 }
+				AND = { check_variable = { kb_arc_season = 1942 } date > 1942.09.30 }
+				AND = { check_variable = { kb_arc_season = 1943 } date > 1943.09.30 }
+				AND = { check_variable = { kb_arc_season = 1944 } date > 1944.09.30 }
+				AND = { check_variable = { kb_arc_season = 1945 } date > 1945.09.30 }
+				AND = { check_variable = { kb_arc_season = 1946 } date > 1946.09.30 }
+				AND = { check_variable = { kb_arc_season = 1947 } date > 1947.09.30 }
+			}
+		}
+		clr_country_flag = kb_arc_pending
+		clr_country_flag = kb_arc_open
+		if = {
+			limit = { has_country_flag = kb_arc_entered }
+			YEF_KB_arc_run = yes
+			country_event = { id = YEFJAPflavor.3 }
+		}
+	}
+}
+
+YEF_KB_arc_show = {
+	set_variable = { kb_arc_id = kb_arc_derby }
+	set_variable = { kb_arc_plan = 1 }
+	YEF_KB_arc_profile = yes
+	set_country_flag = kb_arc_open
+}
+
+YEF_KB_arc_profile = {
+	set_variable = { kb_identity = kb_arc_id }
+	YEF_KB_profile = yes
+	set_variable = { kb_arc_speed = kb_speed }
+	set_variable = { kb_arc_stamina = kb_stamina }
+	set_variable = { kb_arc_kick = kb_kick }
+}
+
+YEF_KB_arc_run = {
+	random_list = {
+		55 = { set_variable = { kb_arc_wet = 0 } }
+		45 = { set_variable = { kb_arc_wet = 1 } }
+	}
+	set_variable = { kb_arc_score = kb_arc_speed }
+	add_to_variable = { kb_arc_score = kb_arc_stamina }
+	add_to_variable = { kb_arc_score = kb_arc_kick }
+	if = {
+		limit = { check_variable = { kb_arc_wet = 1 } }
+		add_to_variable = { kb_arc_score = kb_arc_stamina }
+		if = { limit = { check_variable = { kb_arc_plan = 2 } } add_to_variable = { kb_arc_score = 4 } }
+	}
+	else = {
+		add_to_variable = { kb_arc_score = kb_arc_kick }
+		if = { limit = { check_variable = { kb_arc_plan = 1 } } add_to_variable = { kb_arc_score = 3 } }
+	}
+	random_list = {
+		5 = {
+			modifier = { factor = 2 check_variable = { kb_arc_score > 27 } }
+			modifier = { factor = 2 check_variable = { kb_arc_score > 31 } }
+			modifier = { factor = 2 check_variable = { kb_arc_score > 35 } }
+			set_variable = { kb_arc_place = 1 }
+		}
+		15 = {
+			modifier = { factor = 2 check_variable = { kb_arc_score > 29 } }
+			random_list = {
+				1 = { set_variable = { kb_arc_place = 2 } }
+				1 = { set_variable = { kb_arc_place = 3 } }
+			}
+		}
+		80 = {
+			random_list = {
+				1 = { set_variable = { kb_arc_place = 4 } }
+				1 = { set_variable = { kb_arc_place = 5 } }
+				1 = { set_variable = { kb_arc_place = 6 } }
+				1 = { set_variable = { kb_arc_place = 7 } }
+				1 = { set_variable = { kb_arc_place = 8 } }
+				1 = { set_variable = { kb_arc_place = 9 } }
+				1 = { set_variable = { kb_arc_place = 10 } }
+				1 = { set_variable = { kb_arc_place = 11 } }
+				1 = { set_variable = { kb_arc_place = 12 } }
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { has_country_flag = kb_arc_trial } }
+		add_to_variable = { kb_starts^kb_arc_id = 1 }
+		if = { limit = { check_variable = { kb_arc_place = 1 } } add_to_variable = { kb_wins^kb_arc_id = 1 } }
+		if = { limit = { check_variable = { kb_arc_place < 4 } } add_to_variable = { kb_podium^kb_arc_id = 1 } }
+		set_country_flag = kb_arc_finished
 	}
 }

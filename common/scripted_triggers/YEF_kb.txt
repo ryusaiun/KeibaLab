@@ -1,0 +1,10 @@
+YEF_KB_can_buy = {
+	OR = {
+		check_variable = { kb_mode = 0 }
+		AND = { check_variable = { kb_stake = 5 } NOT = { has_political_power < 5 } }
+		AND = { check_variable = { kb_stake = 10 } NOT = { has_political_power < 10 } }
+		AND = { check_variable = { kb_stake = 20 } NOT = { has_political_power < 20 } }
+		AND = { check_variable = { kb_stake = 40 } NOT = { has_political_power < 40 } }
+		AND = { check_variable = { kb_stake = 80 } NOT = { has_political_power < 80 } }
+	}
+}
