@@ -2,14 +2,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_KB_panel"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		iconType = {
-			name = "kb_track"
-			alwaystransparent = yes
+		background = {
+			name = "Background"
 			spriteType = "GFX_kb_track"
-			position = { x = 0 y = 0 }
 		}
 		iconType = {
 			name = "idle0"
@@ -165,6 +164,7 @@ guiTypes = {
 			text = "kb_date"
 			maxWidth = 240
 			maxHeight = 28
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "title"
@@ -173,6 +173,7 @@ guiTypes = {
 			text = "kb_title"
 			maxWidth = 340
 			maxHeight = 28
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "place"
@@ -181,6 +182,7 @@ guiTypes = {
 			text = "kb_place"
 			maxWidth = 224
 			maxHeight = 28
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "edition"
@@ -262,14 +264,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_KB_archive"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		iconType = {
-			name = "kb_bookbg"
-			alwaystransparent = yes
+		background = {
+			name = "Background"
 			spriteType = "GFX_kb_book"
-			position = { x = 0 y = 0 }
 		}
 		instantTextBoxType = {
 			name = "kb_bookhead"
@@ -278,6 +279,7 @@ guiTypes = {
 			text = "kb_bookhead"
 			maxWidth = 330
 			maxHeight = 30
+			alwaystransparent = yes
 		}
 		buttonType = {
 			name = "YEF_KB_go_hall"
@@ -302,6 +304,7 @@ guiTypes = {
 			text = "kb_bookyear"
 			maxWidth = 173
 			maxHeight = 30
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "kb_bookhint"
@@ -488,14 +491,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_KB_results"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		iconType = {
-			name = "kb_finishbg"
-			alwaystransparent = yes
+		background = {
+			name = "Background"
 			spriteType = "GFX_kb_book"
-			position = { x = 0 y = 0 }
 		}
 		instantTextBoxType = {
 			name = "kb_resulttitle"
@@ -504,6 +506,7 @@ guiTypes = {
 			text = "kb_resulttitle"
 			maxWidth = 425
 			maxHeight = 30
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "kb_bonuslabel"
@@ -512,6 +515,7 @@ guiTypes = {
 			text = "kb_bonuslabel"
 			maxWidth = 450
 			maxHeight = 30
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "kb_col0"
@@ -813,14 +817,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_KB_arc"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		iconType = {
-			name = "arc_bg"
+		background = {
+			name = "Background"
 			spriteType = "GFX_YEF_arc"
-			alwaystransparent = yes
-			position = { x = 0 y = 0 }
 		}
 		instantTextBoxType = {
 			name = "YEF_arc_head"
@@ -829,6 +832,7 @@ guiTypes = {
 			text = "YEF_arc_head"
 			maxWidth = 850
 			maxHeight = 28
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_arc_city"
@@ -1015,10 +1019,14 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_Arc_race"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -350 }
 		size = { width = 900 height = 700 }
-		iconType = { name = "arc_grass" spriteType = "GFX_YEF_Arc_course" position = { x = 0 y = 0 } alwaystransparent = yes }
+		background = {
+			name = "Background"
+			spriteType = "GFX_YEF_Arc_course"
+		}
 		instantTextBoxType = {
 			name = "arc_event"
 			position = { x = 23 y = 17 }
@@ -1026,6 +1034,7 @@ guiTypes = {
 			text = "YEF_arc_event"
 			maxWidth = 380
 			maxHeight = 26
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "arc_segment"
@@ -1034,6 +1043,7 @@ guiTypes = {
 			text = "YEF_arc_segment"
 			maxWidth = 235
 			maxHeight = 26
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "arc_weather"
@@ -1042,6 +1052,7 @@ guiTypes = {
 			text = "YEF_arc_weather"
 			maxWidth = 255
 			maxHeight = 26
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "arc_tote"
@@ -1572,14 +1583,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_KB_hall_panel"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		iconType = {
-			name = "YEF_KB_hall_bg"
+		background = {
+			name = "Background"
 			spriteType = "GFX_YEF_KB_hall"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_KB_hall_heading"
@@ -1588,6 +1598,7 @@ guiTypes = {
 			text = "YEF_KB_hall_heading"
 			maxWidth = 400
 			maxHeight = 27
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_KB_hall_date"
@@ -1596,6 +1607,7 @@ guiTypes = {
 			text = "YEF_KB_hall_date"
 			maxWidth = 300
 			maxHeight = 27
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_KB_hall_col1"
@@ -1904,14 +1916,13 @@ guiTypes = {
 	containerWindowType = {
 		name = "YEF_KB_ledger_panel"
 		moveable = yes
+		click_to_front = yes
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		iconType = {
-			name = "YEF_KB_ledger_bg"
+		background = {
+			name = "Background"
 			spriteType = "GFX_YEF_KB_ledger"
-			position = { x = 0 y = 0 }
-			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_KB_ledger_heading"
@@ -1920,6 +1931,7 @@ guiTypes = {
 			text = "YEF_KB_ledger_heading"
 			maxWidth = 400
 			maxHeight = 27
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_KB_ledger_type"
@@ -1928,6 +1940,7 @@ guiTypes = {
 			text = "YEF_KB_ledger_type"
 			maxWidth = 320
 			maxHeight = 27
+			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "YEF_KB_ledger_k_spent"
