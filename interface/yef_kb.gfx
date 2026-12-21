@@ -12319,10 +12319,10 @@ spriteTypes = {
 	spriteType = { name = "GFX_YEF_KB_ranch_summer" texturefile = "gfx/interface/YEF_KB_ranch_summer.png" effectFile = "gfx/FX/YEF_KB_ranch_summer.shader" }
 	spriteType = { name = "GFX_YEF_KB_ranch_autumn" texturefile = "gfx/interface/YEF_KB_ranch_autumn.png" effectFile = "gfx/FX/YEF_KB_ranch_autumn.shader" }
 	spriteType = { name = "GFX_YEF_KB_ranch_winter" texturefile = "gfx/interface/YEF_KB_ranch_winter.png" effectFile = "gfx/FX/YEF_KB_ranch_winter.shader" }
-	spriteType = { name = "GFX_YEF_KB_auction_spring" texturefile = "gfx/interface/YEF_KB_auction.png" effectFile = "gfx/FX/YEF_KB_auction_spring.shader" }
-	spriteType = { name = "GFX_YEF_KB_auction_summer" texturefile = "gfx/interface/YEF_KB_auction.png" effectFile = "gfx/FX/YEF_KB_auction_summer.shader" }
-	spriteType = { name = "GFX_YEF_KB_auction_autumn" texturefile = "gfx/interface/YEF_KB_auction.png" effectFile = "gfx/FX/YEF_KB_auction_autumn.shader" }
-	spriteType = { name = "GFX_YEF_KB_auction_winter" texturefile = "gfx/interface/YEF_KB_auction.png" effectFile = "gfx/FX/YEF_KB_auction_winter.shader" }
+	spriteType = { name = "GFX_YEF_KB_auction_spring" texturefile = "gfx/interface/YEF_KB_auction_stage.png" effectFile = "gfx/FX/YEF_KB_auction_spring.shader" }
+	spriteType = { name = "GFX_YEF_KB_auction_summer" texturefile = "gfx/interface/YEF_KB_auction_stage.png" effectFile = "gfx/FX/YEF_KB_auction_summer.shader" }
+	spriteType = { name = "GFX_YEF_KB_auction_autumn" texturefile = "gfx/interface/YEF_KB_auction_stage.png" effectFile = "gfx/FX/YEF_KB_auction_autumn.shader" }
+	spriteType = { name = "GFX_YEF_KB_auction_winter" texturefile = "gfx/interface/YEF_KB_auction_stage.png" effectFile = "gfx/FX/YEF_KB_auction_winter.shader" }
 	spriteType = { name = "GFX_YEF_KB_office_spring" texturefile = "gfx/interface/YEF_KB_office.png" effectFile = "gfx/FX/YEF_KB_office_spring.shader" }
 	spriteType = { name = "GFX_YEF_KB_office_summer" texturefile = "gfx/interface/YEF_KB_office.png" effectFile = "gfx/FX/YEF_KB_office_summer.shader" }
 	spriteType = { name = "GFX_YEF_KB_office_autumn" texturefile = "gfx/interface/YEF_KB_office.png" effectFile = "gfx/FX/YEF_KB_office_autumn.shader" }
@@ -12333,10 +12333,11 @@ spriteTypes = {
 	spriteType = { name = "GFX_YEF_KB_row" texturefile = "gfx/interface/YEF_KB_row.png" }
 	spriteType = { name = "GFX_YEF_KB_tab" texturefile = "gfx/interface/YEF_KB_tab.png" }
 	spriteType = { name = "GFX_YEF_KB_active" texturefile = "gfx/interface/YEF_KB_active.png" }
-	spriteType = { name = "GFX_YEF_KB_rosette" texturefile = "gfx/interface/YEF_KB_rosette.png" }
-	spriteType = { name = "GFX_YEF_KB_cup" texturefile = "gfx/interface/YEF_KB_cup.png" }
-	spriteType = { name = "GFX_YEF_KB_shed" texturefile = "gfx/interface/YEF_KB_shed.png" }
-	spriteType = { name = "GFX_YEF_KB_stud" texturefile = "gfx/interface/YEF_KB_stud.png" }
+	spriteType = { name = "GFX_YEF_KB_rosette" texturefile = "gfx/interface/YEF_KB_honor_triple.png" }
+	spriteType = { name = "GFX_YEF_KB_cup" texturefile = "gfx/interface/YEF_KB_honor_arc.png" }
+	spriteType = { name = "GFX_YEF_KB_shed" texturefile = "gfx/interface/YEF_KB_stable_annex.png" }
+	spriteType = { name = "GFX_YEF_KB_shed_snow" texturefile = "gfx/interface/YEF_KB_stable_annex_snow.png" }
+	spriteType = { name = "GFX_YEF_KB_stud" texturefile = "gfx/interface/YEF_KB_stallion.png" effectFile = "gfx/FX/YEF_KB_stallion_idle.shader" }
 	frameAnimatedSpriteType = {
 		name = "GFX_YEF_KB_mare_0"
 		texturefile = "gfx/interface/YEF_KB_mare.png"
@@ -12473,4 +12474,16 @@ spriteTypes = {
 	spriteType = { name = "GFX_YEF_KB_port_spring" texturefile = "gfx/interface/YEF_KB_fund.png" effectFile = "gfx/FX/YEF_KB_port_spring.shader" }
 	spriteType = { name = "GFX_YEF_KB_port_summer" texturefile = "gfx/interface/YEF_KB_fund.png" effectFile = "gfx/FX/YEF_KB_port_summer.shader" }
 	spriteType = { name = "GFX_YEF_KB_port_winter" texturefile = "gfx/interface/YEF_KB_fund.png" effectFile = "gfx/FX/YEF_KB_port_winter.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_adult_c0" texturefile = "gfx/interface/YEF_KB_pasture_adult_c0.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_adult_c1" texturefile = "gfx/interface/YEF_KB_pasture_adult_c1.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_adult_c2" texturefile = "gfx/interface/YEF_KB_pasture_adult_c2.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_adult_c3" texturefile = "gfx/interface/YEF_KB_pasture_adult_c3.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_adult_c4" texturefile = "gfx/interface/YEF_KB_pasture_adult_c4.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_adult_c5" texturefile = "gfx/interface/YEF_KB_pasture_adult_c5.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_foal_c0" texturefile = "gfx/interface/YEF_KB_pasture_foal_c0.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_foal_c1" texturefile = "gfx/interface/YEF_KB_pasture_foal_c1.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_foal_c2" texturefile = "gfx/interface/YEF_KB_pasture_foal_c2.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_foal_c3" texturefile = "gfx/interface/YEF_KB_pasture_foal_c3.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_foal_c4" texturefile = "gfx/interface/YEF_KB_pasture_foal_c4.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
+	spriteType = { name = "GFX_YEF_KB_pasture_foal_c5" texturefile = "gfx/interface/YEF_KB_pasture_foal_c5.png" effectFile = "gfx/FX/YEF_KB_pasture_idle.shader" }
 }

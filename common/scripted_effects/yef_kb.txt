@@ -15965,6 +15965,7 @@ YEF_KB_list_page = {
 }
 
 YEF_KB_preview_yard = {
+	set_variable = { kb_second_id = 0 }
 	if = {
 		limit = {
 			check_variable = { kb_sheet = 4 }
@@ -15977,6 +15978,7 @@ YEF_KB_preview_yard = {
 			}
 			set_variable = { kb_identity = kb_string^1 }
 		}
+		set_variable = { kb_second_id = kb_identity }
 		YEF_KB_assign_coat = yes
 		set_variable = { kb_second_look = kb_coat }
 	}

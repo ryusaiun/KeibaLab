@@ -24,7 +24,7 @@ PixelShader = {
   float y = p.y;
   float t = floor(Time*10.0)*0.1;
   float4 c = tex2D(MapTexture,v.uv);
-  if (y<73.0 && (x<43.0 || (x>252.0 && x<347.0) || (x>583.0 && x<720.0) || x>828.0) && c.g>c.r && c.g>0.38) {
+  if (y<76.0 && (x<44.0 || (x>253.0 && x<347.0) || (x>399.0 && x<503.0) || (x>549.0 && x<645.0) || (x>697.0 && x<790.0) || x>850.0) && c.g>c.r && c.g>0.38) {
    if(c.g>c.b)c.rgb=lerp(c.rgb,float3(1.0,0.69,0.82),0.58);
      float2 q = floor(p/2.0);
   float lane = floor(q.x/36.0);
@@ -35,16 +35,10 @@ PixelShader = {
   if (abs(dx)<0.5 && abs(dy)<0.5) c.rgb = float3(1.0,0.78,0.87);
   if (dx==1.0 && dy==floor(1.5*sin(seed+t*4.0))) c.rgb=float3(1.0,0.88,0.55);
   }
-  if (x>214.0 && x<249.0 && y>52.0 && y<112.0) {
-   float lift=floor(4.0+4.0*sin(t*2.1));
-   c=tex2D(MapTexture,v.uv+float2(0.0,lift/146.0));
-  }
-  if(x>144.0 && x<181.0 && y<43.0){
-   float hit=saturate(1.0-abs(frac(t/4.0)-0.7)*13.0);
-   float2 off=float2(x-145.0,y-34.0);
-   float2 src=float2(145.0,34.0)+float2(off.x*cos(hit)-off.y*(-sin(hit)),off.y*cos(hit)-off.x*sin(hit));
-   if(x<174.0 && y<32.0 && (c.r<0.54 || c.g>0.56))c.rgb=float3(0.75,0.42,0.19);
-   if(src.x>145.0 && src.x<177.0 && src.y>0.0 && src.y<34.0)c=tex2D(MapTexture,(floor(src)+0.5)/float2(876.0,146.0));
+  // Warm lamps gently flicker. Auctioneer, paddles and spectators remain aligned.
+  if(y<35.0 && c.r>0.80 && c.g>0.60 && c.b<0.62) {
+   float glow=0.975+0.025*sin(1.8*t+floor(x/80.0)*2.1);
+   c.rgb*=glow;
   }
   return c*Color;
   }

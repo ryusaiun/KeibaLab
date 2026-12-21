@@ -17778,3 +17778,13 @@ defined_text = {
 	text = { trigger = { YEF_KB_autumn = yes } localization_key = "GFX_YEF_KB_fund" }
 	text = { localization_key = "GFX_YEF_KB_port_winter" }
 }
+
+defined_text = {
+	name = YEFKbLookName
+	text = { trigger = { check_variable = { kb_look = 1 } } localization_key = YEF_KB_color_1 }
+	text = { trigger = { check_variable = { kb_look = 2 } } localization_key = YEF_KB_color_2 }
+	text = { trigger = { check_variable = { kb_look = 3 } } localization_key = YEF_KB_color_3 }
+	text = { trigger = { check_variable = { kb_look = 4 } } localization_key = YEF_KB_color_4 }
+	text = { trigger = { check_variable = { kb_look = 5 } } localization_key = YEF_KB_color_5 }
+	text = { localization_key = YEF_KB_color_0 }
+}

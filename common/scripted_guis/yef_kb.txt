@@ -526,6 +526,7 @@ scripted_gui = {
 			arc_turn_visible = { check_variable = { arc_phase = 2 } }
 			arc_wire_visible = { check_variable = { arc_phase = 3 } }
 			arc_final_visible = { check_variable = { arc_phase = 4 } }
+			arc_final_bill_visible = { check_variable = { arc_phase = 4 } }
 			arc_form1_visible = { check_variable = { arc_phase = 0 } }
 			arc_price1_visible = { check_variable = { arc_phase = 0 } }
 			arc_rank1_visible = { check_variable = { arc_phase = 4 } }
@@ -1069,8 +1070,6 @@ scripted_gui = {
 			YEF_KB_art_ranch = { image = "[YEFKbScene_ranch]" }
 			YEF_KB_art_auction = { image = "[YEFKbScene_auction]" }
 			YEF_KB_art_office = { image = "[YEFKbScene_office]" }
-			YEF_KB_pasture_horse = { image = "[YEFKbMareSkin]" }
-			YEF_KB_pasture_young = { image = "[YEFKbFoalSkin]" }
 		}
 		triggers = {
 			YEF_KB_cap_visible = { NOT = { has_country_flag = kb_yard_trial } }
@@ -1080,12 +1079,49 @@ scripted_gui = {
 			YEF_KB_art_ranch_visible = { check_variable = { kb_sheet = 4 } }
 			YEF_KB_art_auction_visible = { check_variable = { kb_sheet = 5 } }
 			YEF_KB_art_office_visible = { check_variable = { kb_sheet = 6 } }
-			YEF_KB_farm_shed_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_ranch }
+			YEF_KB_farm_shed_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_ranch OR = { YEF_KB_spring = yes YEF_KB_summer = yes YEF_KB_autumn = yes } }
+			YEF_KB_farm_shed_snow_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_ranch NOT = { OR = { YEF_KB_spring = yes YEF_KB_summer = yes YEF_KB_autumn = yes } } }
 			YEF_KB_farm_stud_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_stud }
 			YEF_KB_farm_crown_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_my_crown }
+			YEF_KB_farm_crown_label_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_my_crown }
 			YEF_KB_farm_paris_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_my_paris }
-			YEF_KB_pasture_horse_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } }
-			YEF_KB_pasture_young_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_headcount > 1 } }
+			YEF_KB_farm_paris_label_visible = { check_variable = { kb_sheet = 4 } has_country_flag = kb_my_paris }
+			YEF_KB_pasture_1_adult_c0_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 0 } NOT = { check_variable = { kb_focus_id = kb_foal } } }
+			YEF_KB_pasture_1_adult_c1_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 1 } NOT = { check_variable = { kb_focus_id = kb_foal } } }
+			YEF_KB_pasture_1_adult_c2_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 2 } NOT = { check_variable = { kb_focus_id = kb_foal } } }
+			YEF_KB_pasture_1_adult_c3_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 3 } NOT = { check_variable = { kb_focus_id = kb_foal } } }
+			YEF_KB_pasture_1_adult_c4_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 4 } NOT = { check_variable = { kb_focus_id = kb_foal } } }
+			YEF_KB_pasture_1_adult_c5_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 5 } NOT = { check_variable = { kb_focus_id = kb_foal } } }
+			YEF_KB_pasture_1_foal_c0_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 0 } check_variable = { kb_focus_id = kb_foal } }
+			YEF_KB_pasture_1_foal_c1_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 1 } check_variable = { kb_focus_id = kb_foal } }
+			YEF_KB_pasture_1_foal_c2_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 2 } check_variable = { kb_focus_id = kb_foal } }
+			YEF_KB_pasture_1_foal_c3_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 3 } check_variable = { kb_focus_id = kb_foal } }
+			YEF_KB_pasture_1_foal_c4_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 4 } check_variable = { kb_focus_id = kb_foal } }
+			YEF_KB_pasture_1_foal_c5_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 5 } check_variable = { kb_focus_id = kb_foal } }
+			YEF_KB_pasture_2_adult_c0_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 0 } NOT = { check_variable = { kb_second_id = kb_foal } } }
+			YEF_KB_pasture_2_adult_c1_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 1 } NOT = { check_variable = { kb_second_id = kb_foal } } }
+			YEF_KB_pasture_2_adult_c2_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 2 } NOT = { check_variable = { kb_second_id = kb_foal } } }
+			YEF_KB_pasture_2_adult_c3_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 3 } NOT = { check_variable = { kb_second_id = kb_foal } } }
+			YEF_KB_pasture_2_adult_c4_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 4 } NOT = { check_variable = { kb_second_id = kb_foal } } }
+			YEF_KB_pasture_2_adult_c5_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 5 } NOT = { check_variable = { kb_second_id = kb_foal } } }
+			YEF_KB_pasture_2_foal_c0_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 0 } check_variable = { kb_second_id = kb_foal } }
+			YEF_KB_pasture_2_foal_c1_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 1 } check_variable = { kb_second_id = kb_foal } }
+			YEF_KB_pasture_2_foal_c2_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 2 } check_variable = { kb_second_id = kb_foal } }
+			YEF_KB_pasture_2_foal_c3_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 3 } check_variable = { kb_second_id = kb_foal } }
+			YEF_KB_pasture_2_foal_c4_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 4 } check_variable = { kb_second_id = kb_foal } }
+			YEF_KB_pasture_2_foal_c5_visible = { check_variable = { kb_sheet = 4 } check_variable = { kb_second_id > 0 } check_variable = { kb_second_look = 5 } check_variable = { kb_second_id = kb_foal } }
+			YEF_KB_auction_adult_c0_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 0 } has_country_flag = kb_contract }
+			YEF_KB_auction_adult_c1_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 1 } has_country_flag = kb_contract }
+			YEF_KB_auction_adult_c2_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 2 } has_country_flag = kb_contract }
+			YEF_KB_auction_adult_c3_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 3 } has_country_flag = kb_contract }
+			YEF_KB_auction_adult_c4_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 4 } has_country_flag = kb_contract }
+			YEF_KB_auction_adult_c5_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 5 } has_country_flag = kb_contract }
+			YEF_KB_auction_foal_c0_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 0 } NOT = { has_country_flag = kb_contract } }
+			YEF_KB_auction_foal_c1_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 1 } NOT = { has_country_flag = kb_contract } }
+			YEF_KB_auction_foal_c2_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 2 } NOT = { has_country_flag = kb_contract } }
+			YEF_KB_auction_foal_c3_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 3 } NOT = { has_country_flag = kb_contract } }
+			YEF_KB_auction_foal_c4_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 4 } NOT = { has_country_flag = kb_contract } }
+			YEF_KB_auction_foal_c5_visible = { check_variable = { kb_sheet = 5 } check_variable = { kb_focus_id > 0 } check_variable = { kb_look = 5 } NOT = { has_country_flag = kb_contract } }
 			YEF_KB_page_yard_visible = { NOT = { check_variable = { kb_sheet = 4 } } }
 			YEF_KB_page_yard_on_visible = { check_variable = { kb_sheet = 4 } }
 			YEF_KB_page_yard_sel_visible = { check_variable = { kb_sheet = 4 } }
