@@ -1,0 +1,257 @@
+category = {
+	name = "YEF Keiba"
+	soundeffects = {
+		YEF_KB_sfx_select
+		YEF_KB_sfx_mode
+		YEF_KB_sfx_stake
+		YEF_KB_sfx_back
+		YEF_KB_sfx_leaf
+		YEF_KB_sfx_till
+		YEF_KB_sfx_open
+		YEF_KB_sfx_paris
+		YEF_KB_sfx_hall
+		YEF_KB_sfx_gate
+		YEF_KB_sfx_break
+		YEF_KB_sfx_press
+		YEF_KB_sfx_hold
+		YEF_KB_sfx_sprint
+		YEF_KB_sfx_payout
+		YEF_KB_sfx_miss
+		YEF_KB_sfx_wire
+		YEF_KB_sfx_cup
+	}
+}
+
+sound = {
+	name = "YEF_KB_sfx_select"
+	file = "YEF_KB/YEF_KB_sfx_select.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_select"
+	volume = 0.235
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_select" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_mode"
+	file = "YEF_KB/YEF_KB_sfx_mode.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_mode"
+	volume = 0.24
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_mode" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_stake"
+	file = "YEF_KB/YEF_KB_sfx_stake.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_stake"
+	volume = 0.235
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_stake" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_back"
+	file = "YEF_KB/YEF_KB_sfx_back.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_back"
+	volume = 0.22
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_back" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_leaf"
+	file = "YEF_KB/YEF_KB_sfx_leaf.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_leaf"
+	volume = 0.28
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_leaf" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_till"
+	file = "YEF_KB/YEF_KB_sfx_till.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_till"
+	volume = 0.27
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_till" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_open"
+	file = "YEF_KB/YEF_KB_sfx_open.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_open"
+	volume = 0.29
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_open" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_paris"
+	file = "YEF_KB/YEF_KB_sfx_paris.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_paris"
+	volume = 0.3
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_paris" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_hall"
+	file = "YEF_KB/YEF_KB_sfx_hall.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_hall"
+	volume = 0.28
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_hall" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_gate"
+	file = "YEF_KB/YEF_KB_sfx_gate.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_gate"
+	volume = 0.42
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_gate" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_break"
+	file = "YEF_KB/YEF_KB_sfx_break.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_break"
+	volume = 0.39
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_break" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_press"
+	file = "YEF_KB/YEF_KB_sfx_press.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_press"
+	volume = 0.35
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_press" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_hold"
+	file = "YEF_KB/YEF_KB_sfx_hold.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_hold"
+	volume = 0.32
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_hold" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_sprint"
+	file = "YEF_KB/YEF_KB_sfx_sprint.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_sprint"
+	volume = 0.4
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_sprint" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_payout"
+	file = "YEF_KB/YEF_KB_sfx_payout.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_payout"
+	volume = 0.29
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_payout" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_miss"
+	file = "YEF_KB/YEF_KB_sfx_miss.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_miss"
+	volume = 0.205
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_miss" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_wire"
+	file = "YEF_KB/YEF_KB_sfx_wire.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_wire"
+	volume = 0.24
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_wire" }
+}
+
+sound = {
+	name = "YEF_KB_sfx_cup"
+	file = "YEF_KB/YEF_KB_sfx_cup.wav"
+	always_load = no
+}
+soundeffect = {
+	name = "YEF_KB_sfx_cup"
+	volume = 0.33
+	max_audible = 1
+	max_audible_behaviour = fail
+	sounds = { sound = "YEF_KB_sfx_cup" }
+}

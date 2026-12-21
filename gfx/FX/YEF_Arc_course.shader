@@ -45,7 +45,18 @@ PixelShader = {
     delta.y = floor(1.0+0.99*sin(floor(Time*7.0)+floor(x/7.0)*8.1+floor(y/17.0)));
    }
   }
-  return tex2D(MapTexture,v.uv+delta/size)*Color;
+  float4 c=tex2D(MapTexture,v.uv+delta/size);
+  if(x>=12.0 && x<888.0 && y>=49.0 && y<191.0) {
+   float t=floor(Time*9.0)/9.0;
+   float2 local=floor((p-float2(frac(t/44.0)*1240.0-130.0,66.0+3.0*sin(t*0.4)))/2.0);
+   if(abs(local.x)<15.0 && abs(local.y)<4.0 && local.x*local.x+local.y*local.y*17.0<217.0)
+    c.rgb=local.y<0.0?float3(1.0,0.93,0.76):float3(0.63,0.44,0.47);
+   if((abs(local.x)<4.0 && local.y==4.0)||(local.x<-11.0 && local.x>-16.0 && abs(local.y)<5.0))c.rgb=float3(0.29,0.19,0.30);
+   float seed=floor(x/82.0);
+   float fall=frac(t*0.15+seed*1.57);
+   if(abs(fmod(x,82.0)-40.0-24.0*sin(seed+fall*7.0))<2.5 && abs(y-50.0-139.0*fall)<2.0)c.rgb=float3(1.0,0.64,0.16);
+  }
+  return c*Color;
  }
  ]]
 }

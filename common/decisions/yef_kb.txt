@@ -12,7 +12,7 @@ political_actions = {
 		is_good = yes
 		days_mission_timeout = var:kb_days
 		fire_only_once = no
-		complete_effect = { set_country_flag = kb_open }
+		complete_effect = { set_country_flag = kb_open scoped_sound_effect = "YEF_KB_sfx_open" }
 		timeout_effect = { }
 		ai_will_do = { factor = 0 }
 	}
@@ -29,7 +29,7 @@ political_actions = {
 		}
 		cost = 0
 		fire_only_once = no
-		complete_effect = { set_country_flag = kb_open }
+		complete_effect = { set_country_flag = kb_open scoped_sound_effect = "YEF_KB_sfx_open" }
 		ai_will_do = { factor = 0 }
 	}
 	YEF_KB_records = {
@@ -85,13 +85,34 @@ political_actions = {
 				set_variable = { kb_year = 1947 }
 			}
 			YEF_KB_book = yes
+			scoped_sound_effect = "YEF_KB_sfx_leaf"
 		}
 		ai_will_do = { factor = 0 }
 	}
-	YEF_KB_debug = {
+	YEF_KB_yard_debug = {
 		allowed = { original_tag = JAP }
 		visible = {
 			is_ai = no
+			date < 1947.11.29
+			NOT = { has_country_flag = kb_yard_trial }
+			NOT = { has_country_flag = kb_active }
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = kb_owner_inviting }
+			NOT = { has_country_flag = YEFkb_book }
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = { YEF_KB_lab_start = yes }
+		ai_will_do = { factor = 0 }
+	}
+		YEF_KB_debug = {
+		allowed = { original_tag = JAP }
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = kb_subscribed NOT = { has_country_flag = kb_invited } }
+			NOT = { has_country_flag = YEFkb_book }
 			NOT = { has_country_flag = kb_arc_open }
 			NOT = { has_country_flag = kb_arc_live }
 			NOT = { has_country_flag = kb_active }
@@ -99,7 +120,7 @@ political_actions = {
 		}
 		cost = 0
 		fire_only_once = no
-		complete_effect = { YEF_KB_debug_setup = yes }
+		complete_effect = { YEF_KB_debug_setup = yes scoped_sound_effect = "YEF_KB_sfx_open" }
 		ai_will_do = { factor = 0 }
 	}
 	YEF_KB_arc_entry = {
@@ -120,11 +141,12 @@ political_actions = {
 		allowed = { original_tag = JAP }
 		visible = {
 			is_ai = no
+			OR = { has_country_flag = kb_subscribed NOT = { has_country_flag = kb_invited } }
+			NOT = { has_country_flag = YEFkb_book }
 			NOT = { has_country_flag = kb_arc_invited }
 			NOT = { has_country_flag = kb_arc_open }
 			NOT = { has_country_flag = kb_arc_live }
 			NOT = { has_country_flag = kb_open }
-			NOT = { has_country_flag = YEFkb_book }
 		}
 		cost = 0
 		complete_effect = {
@@ -133,6 +155,133 @@ political_actions = {
 			set_variable = { kb_arc_spring = 175 }
 			YEF_KB_arc_show = yes
 		}
+		ai_will_do = { factor = 0 }
+	}
+	YEF_KB_assets = {
+		allowed = { original_tag = JAP }
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = kb_subscribed check_variable = { kb_funds > 0 } }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = YEFkb_book }
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			set_variable = { kb_year = 1938 }
+			if = { limit = { date > 1938.12.31 } set_variable = { kb_year = 1939 } }
+			if = { limit = { date > 1939.12.31 } set_variable = { kb_year = 1940 } }
+			if = { limit = { date > 1940.12.31 } set_variable = { kb_year = 1941 } }
+			if = { limit = { date > 1941.12.31 } set_variable = { kb_year = 1942 } }
+			if = { limit = { date > 1942.12.31 } set_variable = { kb_year = 1943 } }
+			if = { limit = { date > 1943.12.31 } set_variable = { kb_year = 1944 } }
+			if = { limit = { date > 1944.12.31 } set_variable = { kb_year = 1945 } }
+			if = { limit = { date > 1945.12.31 } set_variable = { kb_year = 1946 } }
+			if = { limit = { date > 1946.12.31 } set_variable = { kb_year = 1947 } }
+			set_country_flag = YEFkb_book
+			YEF_KB_open_fund = yes
+			scoped_sound_effect = "YEF_KB_sfx_till"
+		}
+		ai_will_do = { factor = 0 }
+	}
+	YEF_KB_subscribe = {
+		allowed = { original_tag = JAP }
+		visible = {
+			is_ai = no
+			has_country_flag = kb_invited
+			OR = {
+				has_country_flag = kb_declined
+				has_country_flag = kb_stopped
+			}
+			NOT = { has_country_flag = kb_subscribed }
+			NOT = { has_country_flag = kb_active }
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = YEFkb_book }
+			NOT = { has_country_flag = kb_arc_pending }
+			NOT = { has_country_flag = kb_owner_inviting }
+			date < 1947.11.29
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = { set_country_flag = kb_subscribed YEF_KB_calendar = yes }
+		ai_will_do = { factor = 0 }
+	}
+	YEF_KB_stop = {
+		allowed = { original_tag = JAP }
+		visible = {
+			is_ai = no
+			has_country_flag = kb_subscribed
+			NOT = { has_country_flag = kb_active }
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = YEFkb_book }
+			NOT = { has_country_flag = kb_arc_pending }
+			NOT = { has_country_flag = kb_owner_inviting }
+			date < 1947.11.29
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = { set_country_flag = kb_stopped clr_country_flag = kb_subscribed }
+		ai_will_do = { factor = 0 }
+	}
+	YEF_KB_apply = {
+		allowed = { original_tag = JAP }
+		visible = {
+			is_ai = no
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = YEFkb_book }
+			NOT = { has_country_flag = kb_owner_inviting }
+			NOT = { has_country_flag = kb_running }
+			has_country_flag = kb_subscribed
+			has_country_flag = kb_owner_declined
+			NOT = { has_country_flag = kb_owner }
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = { set_country_flag = kb_owner_inviting country_event = { id = YEFJAPflavor.5 } }
+		ai_will_do = { factor = 0 }
+	}
+	YEF_KB_resume = {
+		allowed = { original_tag = JAP }
+		visible = {
+			is_ai = no
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = YEFkb_book }
+			NOT = { has_country_flag = kb_owner_inviting }
+			NOT = { has_country_flag = kb_running }
+			has_country_flag = kb_subscribed
+			has_country_flag = kb_owner_paused
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = { clr_country_flag = kb_owner_paused YEF_KB_owner_sync = yes }
+		ai_will_do = { factor = 0 }
+	}
+	YEF_KB_yard = {
+		allowed = { original_tag = JAP }
+		visible = {
+			NOT = { has_country_flag = kb_practice }
+			is_ai = no
+			NOT = { has_country_flag = kb_open }
+			NOT = { has_country_flag = kb_arc_live }
+			NOT = { has_country_flag = kb_arc_open }
+			NOT = { has_country_flag = YEFkb_book }
+			NOT = { has_country_flag = kb_owner_inviting }
+			NOT = { has_country_flag = kb_running }
+			YEF_KB_owner_active = yes
+		}
+		cost = 0
+		fire_only_once = no
+		complete_effect = { set_country_flag = YEFkb_book YEF_KB_open_ranch = yes }
 		ai_will_do = { factor = 0 }
 	}
 }

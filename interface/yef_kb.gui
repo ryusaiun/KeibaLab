@@ -10,6 +10,7 @@ guiTypes = {
 			name = "Background"
 			spriteType = "GFX_kb_track"
 		}
+		iconType = { name = "YEF_KB_season_banner" spriteType = "GFX_YEF_KB_track_spring" position = { x = 12 y = 48 } alwaystransparent = yes }
 		iconType = {
 			name = "idle0"
 			spriteType = "GFX_kb_idle0"
@@ -51,7 +52,7 @@ guiTypes = {
 			position = { x = 14 y = 231 }
 			quadTextureSprite = "GFX_kb_key0"
 			buttonText = "YEF_KB_1"
-			pdx_tooltip = "YEF_KB_1"
+			pdx_tooltip = "YEF_KB_inspect_1"
 			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
@@ -59,7 +60,7 @@ guiTypes = {
 			position = { x = 14 y = 275 }
 			quadTextureSprite = "GFX_kb_key1"
 			buttonText = "YEF_KB_2"
-			pdx_tooltip = "YEF_KB_2"
+			pdx_tooltip = "YEF_KB_inspect_2"
 			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
@@ -67,7 +68,7 @@ guiTypes = {
 			position = { x = 14 y = 319 }
 			quadTextureSprite = "GFX_kb_key2"
 			buttonText = "YEF_KB_3"
-			pdx_tooltip = "YEF_KB_3"
+			pdx_tooltip = "YEF_KB_inspect_3"
 			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
@@ -75,7 +76,7 @@ guiTypes = {
 			position = { x = 14 y = 363 }
 			quadTextureSprite = "GFX_kb_key3"
 			buttonText = "YEF_KB_4"
-			pdx_tooltip = "YEF_KB_4"
+			pdx_tooltip = "YEF_KB_inspect_4"
 			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
@@ -83,7 +84,7 @@ guiTypes = {
 			position = { x = 14 y = 407 }
 			quadTextureSprite = "GFX_kb_key4"
 			buttonText = "YEF_KB_5"
-			pdx_tooltip = "YEF_KB_5"
+			pdx_tooltip = "YEF_KB_inspect_5"
 			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
@@ -91,7 +92,7 @@ guiTypes = {
 			position = { x = 14 y = 451 }
 			quadTextureSprite = "GFX_kb_key5"
 			buttonText = "YEF_KB_6"
-			pdx_tooltip = "YEF_KB_6"
+			pdx_tooltip = "YEF_KB_inspect_6"
 			buttonFont = "hoi_18mbs"
 		}
 		instantTextBoxType = {
@@ -152,6 +153,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "leave"
+			clicksound = "YEF_KB_sfx_back"
 			position = { x = 756 y = 508 }
 			quadTextureSprite = "GFX_kb_key7"
 			buttonText = "YEF_KB_exit"
@@ -202,6 +204,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "mode"
+			clicksound = "YEF_KB_sfx_mode"
+			pdx_tooltip = "YEF_KB_types"
 			position = { x = 14 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_mode"
@@ -209,53 +213,58 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "stake"
+			clicksound = "YEF_KB_sfx_stake"
 			pdx_tooltip = "YEF_KB_risk"
 			position = { x = 155 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_stake"
 			buttonFont = "hoi_18mbs"
 		}
-		buttonType = {
-			name = "confirm"
-			position = { x = 14 y = 508 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonText = "kb_yes"
-			buttonFont = "hoi_18mbs"
-		}
-		buttonType = {
-			name = "cancel"
-			position = { x = 756 y = 508 }
-			quadTextureSprite = "GFX_kb_key7"
-			buttonText = "kb_no"
-			buttonFont = "hoi_18mbs"
-		}
-		instantTextBoxType = {
-			name = "kb_asktext"
-			position = { x = 207 y = 516 }
-			font = "hoi_18mbs"
-			text = "kb_asktext"
-			maxWidth = 540
-			maxHeight = 30
-		}
 		instantTextBoxType = {
 			name = "kb_runningtext"
 			position = { x = 184 y = 516 }
 			font = "hoi_18mbs"
 			text = "kb_runningtext"
-			maxWidth = 590
+			maxWidth = 400
 			maxHeight = 30
 		}
+		iconType = { name = "kb_auto1" spriteType = "GFX_YEF_KB_placebadge1" position = { x = 158 y = 236 } alwaystransparent = yes }
+		iconType = { name = "kb_auto2" spriteType = "GFX_YEF_KB_placebadge2" position = { x = 158 y = 280 } alwaystransparent = yes }
+		iconType = { name = "kb_auto3" spriteType = "GFX_YEF_KB_placebadge3" position = { x = 158 y = 324 } alwaystransparent = yes }
+		iconType = { name = "kb_auto4" spriteType = "GFX_YEF_KB_placebadge4" position = { x = 158 y = 368 } alwaystransparent = yes }
+		iconType = { name = "kb_auto5" spriteType = "GFX_YEF_KB_placebadge5" position = { x = 158 y = 412 } alwaystransparent = yes }
+		iconType = { name = "kb_auto6" spriteType = "GFX_YEF_KB_placebadge6" position = { x = 158 y = 456 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "kb_auto_net"
+			position = { x = 599 y = 516 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_wire_report"
+			maxWidth = 270
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = { name = "kb_timer" spriteType = "GFX_YEF_KB_clock" position = { x = 594 y = 512 } alwaystransparent = yes }
 		buttonType = {
 			name = "stats"
-			position = { x = 309 y = 508 }
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 296 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "YEF_KB_history"
 			pdx_tooltip = "YEF_KB_marks"
 			buttonFont = "hoi_18mbs"
 		}
 		buttonType = {
+			name = "pair_buy"
+			position = { x = 437 y = 508 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_KB_pair_buy"
+			pdx_tooltip = "YEF_KB_pair_tt"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
 			name = "openbook"
-			position = { x = 571 y = 508 }
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 578 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_bookbtn"
 			buttonFont = "hoi_18mbs"
@@ -268,35 +277,19 @@ guiTypes = {
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		background = {
-			name = "Background"
-			spriteType = "GFX_kb_book"
-		}
-		instantTextBoxType = {
-			name = "kb_bookhead"
-			position = { x = 25 y = 18 }
-			font = "hoi_18mbs"
-			text = "kb_bookhead"
-			maxWidth = 330
-			maxHeight = 30
-			alwaystransparent = yes
-		}
-		buttonType = {
-			name = "YEF_KB_go_hall"
-			position = { x = 364 y = 8 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_go_hall"
-			pdx_tooltip = "YEF_KB_go_hall_tip"
-		}
-		buttonType = {
-			name = "YEF_KB_go_ledger"
-			position = { x = 504 y = 8 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_go_ledger"
-			pdx_tooltip = "YEF_KB_go_ledger_tip"
-		}
+		background = { name = "Background" spriteType = "GFX_kb_book" }
+		iconType = { name = "YEF_KB_annual_scene" spriteType = "GFX_YEF_KB_track_spring" position = { x = 12 y = 48 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_gallery_bg" spriteType = "GFX_YEF_KB_hall" position = { x = 0 y = 0 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_gallery_art" spriteType = "GFX_YEF_KB_museum" position = { x = 12 y = 49 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_gallery_strip" spriteType = "GFX_YEF_KB_frieze" position = { x = 12 y = 195 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_gallery_strip_text" position = { x = 36 y = 201 } font = "hoi_18mbs" text = "YEF_KB_gallery_strip_text" maxWidth = 828 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_annual_title" position = { x = 25 y = 17 } font = "hoi_18mbs" text = "YEF_KB_annual_title" maxWidth = 228 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_record" position = { x = 275 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_record" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_record_on" spriteType = "GFX_YEF_KB_active" position = { x = 275 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_record_sel" position = { x = 305 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_record_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_hall" position = { x = 414 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_hall" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_hall_on" spriteType = "GFX_YEF_KB_active" position = { x = 414 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_hall_sel" position = { x = 444 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_hall_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
 		instantTextBoxType = {
 			name = "kb_bookyear"
 			position = { x = 698 y = 18 }
@@ -460,6 +453,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "bookprev"
+			clicksound = "YEF_KB_sfx_leaf"
 			position = { x = 14 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_prev"
@@ -467,6 +461,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "booknext"
+			clicksound = "YEF_KB_sfx_leaf"
 			position = { x = 150 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "kb_next"
@@ -477,16 +472,315 @@ guiTypes = {
 			position = { x = 299 y = 516 }
 			font = "hoi_18mbs"
 			text = "YEF_KB_arc_history"
-			maxWidth = 451
+			maxWidth = 302
 			maxHeight = 28
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_date"
+			position = { x = 572 y = 17 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_date"
+			maxWidth = 300
+			maxHeight = 27
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col1"
+			position = { x = 50 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col1"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col2"
+			position = { x = 184 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col2"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col3"
+			position = { x = 416 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col3"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col4"
+			position = { x = 626 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col4"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_col5"
+			position = { x = 756 y = 235 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_col5"
+			maxWidth = 130
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title1"
+			position = { x = 51 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title1"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule1"
+			position = { x = 183 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule1"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse1"
+			position = { x = 414 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse1"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record1"
+			position = { x = 619 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record1"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty1"
+			position = { x = 414 y = 275 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty1"
+			maxWidth = 191
+			maxHeight = 27
 		}
 		buttonType = {
-			name = "bookback"
-			position = { x = 756 y = 508 }
-			quadTextureSprite = "GFX_kb_key7"
-			buttonText = "kb_back"
+			name = "YEF_KB_hall_more1"
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 747 y = 266 }
+			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more1"
+			pdx_tooltip = "YEF_KB_hall_more1_tip"
 		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title2"
+			position = { x = 51 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title2"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule2"
+			position = { x = 183 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule2"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse2"
+			position = { x = 414 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse2"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record2"
+			position = { x = 619 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record2"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty2"
+			position = { x = 414 y = 322 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty2"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more2"
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 747 y = 313 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more2"
+			pdx_tooltip = "YEF_KB_hall_more2_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title3"
+			position = { x = 51 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title3"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule3"
+			position = { x = 183 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule3"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse3"
+			position = { x = 414 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse3"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record3"
+			position = { x = 619 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record3"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty3"
+			position = { x = 414 y = 369 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty3"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more3"
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 747 y = 360 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more3"
+			pdx_tooltip = "YEF_KB_hall_more3_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title4"
+			position = { x = 51 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title4"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule4"
+			position = { x = 183 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule4"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse4"
+			position = { x = 414 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse4"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record4"
+			position = { x = 619 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record4"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty4"
+			position = { x = 414 y = 416 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty4"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more4"
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 747 y = 407 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more4"
+			pdx_tooltip = "YEF_KB_hall_more4_tip"
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_title5"
+			position = { x = 51 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_title5"
+			maxWidth = 114
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_rule5"
+			position = { x = 183 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_rule5"
+			maxWidth = 214
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_horse5"
+			position = { x = 414 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_horse5"
+			maxWidth = 195
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_record5"
+			position = { x = 619 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_record5"
+			maxWidth = 115
+			maxHeight = 27
+		}
+		instantTextBoxType = {
+			name = "YEF_KB_hall_empty5"
+			position = { x = 414 y = 463 }
+			font = "hoi_18mbs"
+			text = "YEF_KB_hall_empty5"
+			maxWidth = 191
+			maxHeight = 27
+		}
+		buttonType = {
+			name = "YEF_KB_hall_more5"
+			clicksound = "YEF_KB_sfx_leaf"
+			position = { x = 747 y = 454 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_hall_more5"
+			pdx_tooltip = "YEF_KB_hall_more5_tip"
+		}
+		instantTextBoxType = { name = "YEF_KB_gallery_note" position = { x = 27 y = 517 } font = "hoi_18mbs" text = "YEF_KB_gallery_note" maxWidth = 550 maxHeight = 25 alwaystransparent = yes }
+		buttonType = {
+			name = "YEF_KB_go_ledger"
+			clicksound = "YEF_KB_sfx_till"
+			position = { x = 606 y = 507 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_KB_go_ledger"
+			pdx_tooltip = "YEF_KB_go_ledger_tip"
+		}
+		buttonType = { name = "YEF_KB_year_exit" position = { x = 753 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_year_exit" clicksound = "YEF_KB_sfx_back" }
 	}
 	containerWindowType = {
 		name = "YEF_KB_results"
@@ -499,6 +793,7 @@ guiTypes = {
 			name = "Background"
 			spriteType = "GFX_kb_book"
 		}
+		iconType = { name = "YEF_KB_season_banner" spriteType = "GFX_YEF_KB_track_spring" position = { x = 12 y = 48 } alwaystransparent = yes }
 		instantTextBoxType = {
 			name = "kb_resulttitle"
 			position = { x = 22 y = 17 }
@@ -807,6 +1102,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "finish"
+			clicksound = "YEF_KB_sfx_back"
 			position = { x = 756 y = 508 }
 			quadTextureSprite = "GFX_kb_key7"
 			buttonText = "kb_finish"
@@ -988,6 +1284,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_swap"
+			clicksound = "YEF_KB_sfx_select"
 			position = { x = 16 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "YEF_arc_swap"
@@ -995,6 +1292,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_plan"
+			clicksound = "YEF_KB_sfx_mode"
 			position = { x = 182 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "YEF_arc_plan"
@@ -1002,6 +1300,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_send"
+			clicksound = "YEF_KB_sfx_wire"
 			position = { x = 580 y = 508 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonText = "YEF_arc_send"
@@ -1009,6 +1308,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_close"
+			clicksound = "YEF_KB_sfx_back"
 			position = { x = 753 y = 508 }
 			quadTextureSprite = "GFX_kb_key7"
 			buttonText = "YEF_arc_close"
@@ -1083,7 +1383,7 @@ guiTypes = {
 			position = { x = 20 y = 630 }
 			font = "hoi_18mbs"
 			text = "YEF_arc_wire"
-			maxWidth = 865
+			maxWidth = 565
 			maxHeight = 26
 		}
 		instantTextBoxType = {
@@ -1110,13 +1410,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price1"
-			position = { x = 731 y = 202 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price1"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 197 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key1"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank1"
@@ -1143,13 +1444,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price2"
-			position = { x = 731 y = 238 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price2"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 233 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key2"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank2"
@@ -1176,13 +1478,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price3"
-			position = { x = 731 y = 274 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price3"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 269 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key3"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank3"
@@ -1209,13 +1512,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price4"
-			position = { x = 731 y = 310 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price4"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 305 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key4"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank4"
@@ -1242,13 +1546,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price5"
-			position = { x = 731 y = 346 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price5"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 341 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key5"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank5"
@@ -1275,13 +1580,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price6"
-			position = { x = 731 y = 382 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price6"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 377 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key6"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank6"
@@ -1308,13 +1614,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price7"
-			position = { x = 731 y = 418 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price7"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 413 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key7"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank7"
@@ -1341,13 +1648,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price8"
-			position = { x = 731 y = 454 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price8"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 449 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key8"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank8"
@@ -1374,13 +1682,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price9"
-			position = { x = 731 y = 490 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price9"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 485 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key9"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank9"
@@ -1407,13 +1716,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price10"
-			position = { x = 731 y = 526 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price10"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 521 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key10"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank10"
@@ -1440,13 +1750,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price11"
-			position = { x = 731 y = 562 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price11"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 557 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key11"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank11"
@@ -1473,13 +1784,14 @@ guiTypes = {
 			maxWidth = 474
 			maxHeight = 26
 		}
-		instantTextBoxType = {
+		buttonType = {
 			name = "arc_price12"
-			position = { x = 731 y = 598 }
-			font = "hoi_18mbs"
-			text = "YEF_arc_price12"
-			maxWidth = 74
-			maxHeight = 26
+			clicksound = "YEF_KB_sfx_select"
+			position = { x = 740 y = 593 }
+			quadTextureSprite = "GFX_YEF_Arc_tote_key"
+			buttonFont = "hoi_18mbs"
+			buttonText = "YEF_arc_key12"
+			pdx_tooltip = "YEF_arc_select_tt"
 		}
 		instantTextBoxType = {
 			name = "arc_rank12"
@@ -1491,7 +1803,26 @@ guiTypes = {
 		}
 		iconType = { name = "arc_mount12" spriteType = "GFX_YEF_Arc_idle12" position = { x = 182 y = 590 } alwaystransparent = yes }
 		buttonType = {
+			name = "arc_kind"
+			clicksound = "YEF_KB_sfx_mode"
+			position = { x = 306 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_arc_kind"
+			pdx_tooltip = "YEF_arc_kind_tt"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
+			name = "arc_clear"
+			clicksound = "YEF_KB_sfx_back"
+			position = { x = 18 y = 653 }
+			quadTextureSprite = "GFX_kb_key6"
+			buttonText = "YEF_arc_clear"
+			pdx_tooltip = "YEF_arc_clear_tt"
+			buttonFont = "hoi_18mbs"
+		}
+		buttonType = {
 			name = "arc_prev"
+			clicksound = "YEF_KB_sfx_select"
 			position = { x = 18 y = 653 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
@@ -1500,6 +1831,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_next"
+			clicksound = "YEF_KB_sfx_select"
 			position = { x = 159 y = 653 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
@@ -1508,7 +1840,8 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_stake"
-			position = { x = 362 y = 653 }
+			clicksound = "YEF_KB_sfx_stake"
+			position = { x = 454 y = 653 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
 			buttonText = "YEF_arc_stake"
@@ -1554,6 +1887,28 @@ guiTypes = {
 			buttonText = "YEF_arc_wide"
 			pdx_tooltip = "YEF_arc_wide_tt"
 		}
+		iconType = { name = "arc_auto1" spriteType = "GFX_YEF_Arc_placebadge1" position = { x = 194 y = 199 } alwaystransparent = yes }
+		iconType = { name = "arc_auto2" spriteType = "GFX_YEF_Arc_placebadge2" position = { x = 194 y = 235 } alwaystransparent = yes }
+		iconType = { name = "arc_auto3" spriteType = "GFX_YEF_Arc_placebadge3" position = { x = 194 y = 271 } alwaystransparent = yes }
+		iconType = { name = "arc_auto4" spriteType = "GFX_YEF_Arc_placebadge4" position = { x = 194 y = 307 } alwaystransparent = yes }
+		iconType = { name = "arc_auto5" spriteType = "GFX_YEF_Arc_placebadge5" position = { x = 194 y = 343 } alwaystransparent = yes }
+		iconType = { name = "arc_auto6" spriteType = "GFX_YEF_Arc_placebadge6" position = { x = 194 y = 379 } alwaystransparent = yes }
+		iconType = { name = "arc_auto7" spriteType = "GFX_YEF_Arc_placebadge7" position = { x = 194 y = 415 } alwaystransparent = yes }
+		iconType = { name = "arc_auto8" spriteType = "GFX_YEF_Arc_placebadge8" position = { x = 194 y = 451 } alwaystransparent = yes }
+		iconType = { name = "arc_auto9" spriteType = "GFX_YEF_Arc_placebadge9" position = { x = 194 y = 487 } alwaystransparent = yes }
+		iconType = { name = "arc_auto10" spriteType = "GFX_YEF_Arc_placebadge10" position = { x = 194 y = 523 } alwaystransparent = yes }
+		iconType = { name = "arc_auto11" spriteType = "GFX_YEF_Arc_placebadge11" position = { x = 194 y = 559 } alwaystransparent = yes }
+		iconType = { name = "arc_auto12" spriteType = "GFX_YEF_Arc_placebadge12" position = { x = 194 y = 595 } alwaystransparent = yes }
+		instantTextBoxType = {
+			name = "arc_auto_net"
+			position = { x = 601 y = 630 }
+			font = "hoi_18mbs"
+			text = "YEF_Arc_auto_result"
+			maxWidth = 270
+			maxHeight = 24
+			alwaystransparent = yes
+		}
+		iconType = { name = "arc_timer" spriteType = "GFX_YEF_Arc_clock" position = { x = 596 y = 626 } alwaystransparent = yes }
 		buttonType = {
 			name = "arc_photo_btn"
 			position = { x = 751 y = 653 }
@@ -1564,6 +1919,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_done"
+			clicksound = "YEF_KB_sfx_back"
 			position = { x = 751 y = 653 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
@@ -1572,344 +1928,12 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "arc_stop"
+			clicksound = "YEF_KB_sfx_back"
 			position = { x = 602 y = 653 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
 			buttonText = "YEF_arc_stop"
 			pdx_tooltip = "YEF_arc_stop_tt"
-		}
-	}
-
-	containerWindowType = {
-		name = "YEF_KB_hall_panel"
-		moveable = yes
-		click_to_front = yes
-		orientation = center
-		position = { x = -450 y = -280 }
-		size = { width = 900 height = 560 }
-		background = {
-			name = "Background"
-			spriteType = "GFX_YEF_KB_hall"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_heading"
-			position = { x = 30 y = 17 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_heading"
-			maxWidth = 400
-			maxHeight = 27
-			alwaystransparent = yes
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_date"
-			position = { x = 572 y = 17 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_date"
-			maxWidth = 300
-			maxHeight = 27
-			alwaystransparent = yes
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_col1"
-			position = { x = 50 y = 235 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_col1"
-			maxWidth = 130
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_col2"
-			position = { x = 184 y = 235 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_col2"
-			maxWidth = 130
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_col3"
-			position = { x = 416 y = 235 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_col3"
-			maxWidth = 130
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_col4"
-			position = { x = 626 y = 235 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_col4"
-			maxWidth = 130
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_col5"
-			position = { x = 756 y = 235 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_col5"
-			maxWidth = 130
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_title1"
-			position = { x = 51 y = 275 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_title1"
-			maxWidth = 114
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_rule1"
-			position = { x = 183 y = 275 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_rule1"
-			maxWidth = 214
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_horse1"
-			position = { x = 414 y = 275 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_horse1"
-			maxWidth = 195
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_record1"
-			position = { x = 619 y = 275 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_record1"
-			maxWidth = 115
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_empty1"
-			position = { x = 414 y = 275 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_empty1"
-			maxWidth = 191
-			maxHeight = 27
-		}
-		buttonType = {
-			name = "YEF_KB_hall_more1"
-			position = { x = 747 y = 266 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_more1"
-			pdx_tooltip = "YEF_KB_hall_more1_tip"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_title2"
-			position = { x = 51 y = 322 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_title2"
-			maxWidth = 114
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_rule2"
-			position = { x = 183 y = 322 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_rule2"
-			maxWidth = 214
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_horse2"
-			position = { x = 414 y = 322 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_horse2"
-			maxWidth = 195
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_record2"
-			position = { x = 619 y = 322 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_record2"
-			maxWidth = 115
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_empty2"
-			position = { x = 414 y = 322 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_empty2"
-			maxWidth = 191
-			maxHeight = 27
-		}
-		buttonType = {
-			name = "YEF_KB_hall_more2"
-			position = { x = 747 y = 313 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_more2"
-			pdx_tooltip = "YEF_KB_hall_more2_tip"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_title3"
-			position = { x = 51 y = 369 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_title3"
-			maxWidth = 114
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_rule3"
-			position = { x = 183 y = 369 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_rule3"
-			maxWidth = 214
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_horse3"
-			position = { x = 414 y = 369 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_horse3"
-			maxWidth = 195
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_record3"
-			position = { x = 619 y = 369 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_record3"
-			maxWidth = 115
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_empty3"
-			position = { x = 414 y = 369 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_empty3"
-			maxWidth = 191
-			maxHeight = 27
-		}
-		buttonType = {
-			name = "YEF_KB_hall_more3"
-			position = { x = 747 y = 360 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_more3"
-			pdx_tooltip = "YEF_KB_hall_more3_tip"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_title4"
-			position = { x = 51 y = 416 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_title4"
-			maxWidth = 114
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_rule4"
-			position = { x = 183 y = 416 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_rule4"
-			maxWidth = 214
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_horse4"
-			position = { x = 414 y = 416 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_horse4"
-			maxWidth = 195
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_record4"
-			position = { x = 619 y = 416 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_record4"
-			maxWidth = 115
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_empty4"
-			position = { x = 414 y = 416 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_empty4"
-			maxWidth = 191
-			maxHeight = 27
-		}
-		buttonType = {
-			name = "YEF_KB_hall_more4"
-			position = { x = 747 y = 407 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_more4"
-			pdx_tooltip = "YEF_KB_hall_more4_tip"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_title5"
-			position = { x = 51 y = 463 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_title5"
-			maxWidth = 114
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_rule5"
-			position = { x = 183 y = 463 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_rule5"
-			maxWidth = 214
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_horse5"
-			position = { x = 414 y = 463 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_horse5"
-			maxWidth = 195
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_record5"
-			position = { x = 619 y = 463 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_record5"
-			maxWidth = 115
-			maxHeight = 27
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_empty5"
-			position = { x = 414 y = 463 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_empty5"
-			maxWidth = 191
-			maxHeight = 27
-		}
-		buttonType = {
-			name = "YEF_KB_hall_more5"
-			position = { x = 747 y = 454 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_more5"
-			pdx_tooltip = "YEF_KB_hall_more5_tip"
-		}
-		buttonType = {
-			name = "YEF_KB_hall_money"
-			position = { x = 23 y = 507 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_money"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_hall_hint"
-			position = { x = 199 y = 516 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_hall_hint"
-			maxWidth = 525
-			maxHeight = 27
-		}
-		buttonType = {
-			name = "YEF_KB_hall_return"
-			position = { x = 747 y = 507 }
-			quadTextureSprite = "GFX_kb_key7"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_hall_return"
 		}
 	}
 
@@ -1920,19 +1944,17 @@ guiTypes = {
 		orientation = center
 		position = { x = -450 y = -280 }
 		size = { width = 900 height = 560 }
-		background = {
-			name = "Background"
-			spriteType = "GFX_YEF_KB_ledger"
-		}
-		instantTextBoxType = {
-			name = "YEF_KB_ledger_heading"
-			position = { x = 30 y = 17 }
-			font = "hoi_18mbs"
-			text = "YEF_KB_ledger_heading"
-			maxWidth = 400
-			maxHeight = 27
-			alwaystransparent = yes
-		}
+		background = { name = "Background" spriteType = "GFX_YEF_KB_ledger" }
+		iconType = { name = "YEF_KB_cashier_art" spriteType = "GFX_YEF_KB_cashier" position = { x = 12 y = 49 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_cashier_strip" spriteType = "GFX_YEF_KB_frieze" position = { x = 12 y = 195 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_cashier_strip_text" position = { x = 36 y = 201 } font = "hoi_18mbs" text = "YEF_KB_cashier_strip_text" maxWidth = 828 maxHeight = 25 alwaystransparent = yes }
+		iconType = { name = "YEF_KB_industry_bg" spriteType = "GFX_YEF_KB_fund" position = { x = 0 y = 0 } alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_ledger" position = { x = 19 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_ledger" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_ledger_on" spriteType = "GFX_YEF_KB_active" position = { x = 19 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_ledger_sel" position = { x = 49 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_ledger_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_industry" position = { x = 158 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_industry" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_industry_on" spriteType = "GFX_YEF_KB_active" position = { x = 158 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_industry_sel" position = { x = 188 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_industry_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
 		instantTextBoxType = {
 			name = "YEF_KB_ledger_type"
 			position = { x = 554 y = 17 }
@@ -2120,6 +2142,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "YEF_KB_ledger_pick0"
+			clicksound = "YEF_KB_sfx_stake"
 			position = { x = 20 y = 507 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
@@ -2128,6 +2151,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "YEF_KB_ledger_pick1"
+			clicksound = "YEF_KB_sfx_stake"
 			position = { x = 164 y = 507 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
@@ -2136,6 +2160,7 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "YEF_KB_ledger_pick2"
+			clicksound = "YEF_KB_sfx_stake"
 			position = { x = 308 y = 507 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
@@ -2144,25 +2169,120 @@ guiTypes = {
 		}
 		buttonType = {
 			name = "YEF_KB_ledger_pick3"
+			clicksound = "YEF_KB_sfx_stake"
 			position = { x = 452 y = 507 }
 			quadTextureSprite = "GFX_kb_key6"
 			buttonFont = "hoi_18mbs"
 			buttonText = "YEF_KB_ledger_pick3"
 			pdx_tooltip = "YEF_KB_ledger_pick3_tip"
 		}
-		buttonType = {
-			name = "YEF_KB_ledger_hall"
-			position = { x = 605 y = 507 }
-			quadTextureSprite = "GFX_kb_key6"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_ledger_hall"
-		}
-		buttonType = {
-			name = "YEF_KB_ledger_return"
-			position = { x = 747 y = 507 }
-			quadTextureSprite = "GFX_kb_key7"
-			buttonFont = "hoi_18mbs"
-			buttonText = "YEF_KB_ledger_return"
-		}
+		instantTextBoxType = { name = "YEF_KB_fund_cash" position = { x = 460 y = 17 } font = "hoi_18mbs" text = "YEF_KB_fund_cash" maxWidth = 416 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_fund_summary" position = { x = 24 y = 207 } font = "hoi_18mbs" text = "YEF_KB_fund_summary" maxWidth = 860 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_fund_hint" position = { x = 25 y = 240 } font = "hoi_18mbs" text = "YEF_KB_fund_hint" maxWidth = 424 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_fund_chain" position = { x = 462 y = 240 } font = "hoi_18mbs" text = "YEF_KB_fund_chain" maxWidth = 419 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_site" position = { x = 320 y = 9 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_site" pdx_tooltip = "YEF_KB_fund_site_tt" clicksound = "YEF_KB_sfx_leaf" }
+		instantTextBoxType = { name = "YEF_KB_order0_name" position = { x = 24 y = 278 } font = "hoi_18mbs" text = "YEF_KB_order0_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay0" position = { x = 314 y = 270 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay0" pdx_tooltip = "YEF_KB_fund_pay0_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order1_name" position = { x = 24 y = 323 } font = "hoi_18mbs" text = "YEF_KB_order1_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay1" position = { x = 314 y = 315 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay1" pdx_tooltip = "YEF_KB_fund_pay1_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order2_name" position = { x = 24 y = 368 } font = "hoi_18mbs" text = "YEF_KB_order2_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay2" position = { x = 314 y = 360 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay2" pdx_tooltip = "YEF_KB_fund_pay2_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order3_name" position = { x = 24 y = 413 } font = "hoi_18mbs" text = "YEF_KB_order3_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay3" position = { x = 314 y = 405 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay3" pdx_tooltip = "YEF_KB_fund_pay3_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order4_name" position = { x = 24 y = 458 } font = "hoi_18mbs" text = "YEF_KB_order4_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay4" position = { x = 314 y = 450 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay4" pdx_tooltip = "YEF_KB_fund_pay4_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order5_name" position = { x = 463 y = 278 } font = "hoi_18mbs" text = "YEF_KB_order5_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay5" position = { x = 753 y = 270 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay5" pdx_tooltip = "YEF_KB_fund_pay5_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order6_name" position = { x = 463 y = 323 } font = "hoi_18mbs" text = "YEF_KB_order6_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay6" position = { x = 753 y = 315 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay6" pdx_tooltip = "YEF_KB_fund_pay6_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order7_name" position = { x = 463 y = 368 } font = "hoi_18mbs" text = "YEF_KB_order7_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay7" position = { x = 753 y = 360 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay7" pdx_tooltip = "YEF_KB_fund_pay7_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order8_name" position = { x = 463 y = 413 } font = "hoi_18mbs" text = "YEF_KB_order8_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay8" position = { x = 753 y = 405 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay8" pdx_tooltip = "YEF_KB_fund_pay8_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_order9_name" position = { x = 463 y = 458 } font = "hoi_18mbs" text = "YEF_KB_order9_name" maxWidth = 286 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_fund_pay9" position = { x = 753 y = 450 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_pay9" pdx_tooltip = "YEF_KB_fund_pay9_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_fund_income" position = { x = 18 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_income" pdx_tooltip = "YEF_KB_fund_income_tt" clicksound = "YEF_KB_sfx_mode" }
+		buttonType = { name = "YEF_KB_fund_from" position = { x = 165 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_from" pdx_tooltip = "YEF_KB_fund_from_tt" clicksound = "YEF_KB_sfx_mode" }
+		buttonType = { name = "YEF_KB_fund_cashout" position = { x = 312 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_cashout" pdx_tooltip = "YEF_KB_fund_cashout_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_fund_ranch" position = { x = 459 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_fund_ranch" pdx_tooltip = "YEF_KB_fund_ranch_tt" clicksound = "YEF_KB_sfx_hall" }
+		buttonType = { name = "YEF_KB_annual_link" position = { x = 606 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_annual_link" clicksound = "YEF_KB_sfx_leaf" }
+		buttonType = { name = "YEF_KB_finance_exit" position = { x = 753 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_finance_exit" clicksound = "YEF_KB_sfx_back" }
 	}
+
+	containerWindowType = {
+		name = "YEF_KB_ranch_panel"
+		moveable = yes
+		click_to_front = yes
+		orientation = center
+		position = { x = -450 y = -280 }
+		size = { width = 900 height = 560 }
+		background = { name = "Background" spriteType = "GFX_YEF_KB_catalog" }
+		iconType = { name = "YEF_KB_art_ranch" spriteType = "GFX_YEF_KB_ranch_spring" position = { x = 12 y = 48 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_art_auction" spriteType = "GFX_YEF_KB_auction_spring" position = { x = 12 y = 48 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_art_office" spriteType = "GFX_YEF_KB_office_spring" position = { x = 12 y = 48 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_farm_shed" spriteType = "GFX_YEF_KB_shed" position = { x = 207 y = 111 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_farm_stud" spriteType = "GFX_YEF_KB_stud" position = { x = 657 y = 121 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_farm_crown" spriteType = "GFX_YEF_KB_rosette" position = { x = 36 y = 60 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_farm_paris" spriteType = "GFX_YEF_KB_cup" position = { x = 808 y = 62 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_pasture_horse" spriteType = "GFX_YEF_KB_mare" position = { x = 320 y = 71 } alwaystransparent = yes }
+		iconType = { name = "YEF_KB_pasture_young" spriteType = "GFX_YEF_KB_foal" position = { x = 496 y = 102 } alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_yard" position = { x = 18 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_yard" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_yard_on" spriteType = "GFX_YEF_KB_active" position = { x = 18 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_yard_sel" position = { x = 48 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_yard_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_bid" position = { x = 158 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_bid" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_bid_on" spriteType = "GFX_YEF_KB_active" position = { x = 158 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_bid_sel" position = { x = 188 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_bid_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_page_manage" position = { x = 298 y = 8 } quadTextureSprite = "GFX_YEF_KB_tab" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_page_manage" clicksound = "YEF_KB_sfx_leaf" }
+		iconType = { name = "YEF_KB_page_manage_on" spriteType = "GFX_YEF_KB_active" position = { x = 298 y = 8 } alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_page_manage_sel" position = { x = 328 y = 17 } font = "hoi_18mbs" text = "YEF_KB_page_manage_sel" maxWidth = 90 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_cap" position = { x = 458 y = 17 } font = "hoi_18mbs" text = "YEF_KB_cap" maxWidth = 416 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_index" position = { x = 31 y = 210 } font = "hoi_18mbs" text = "YEF_KB_index" maxWidth = 330 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_none_yard" position = { x = 37 y = 289 } font = "hoi_18mbs" text = "YEF_KB_none_yard" maxWidth = 820 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_row1" position = { x = 26 y = 244 } quadTextureSprite = "GFX_YEF_KB_row" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_row1" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_row2" position = { x = 26 y = 285 } quadTextureSprite = "GFX_YEF_KB_row" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_row2" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_row3" position = { x = 26 y = 326 } quadTextureSprite = "GFX_YEF_KB_row" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_row3" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_row4" position = { x = 26 y = 367 } quadTextureSprite = "GFX_YEF_KB_row" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_row4" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_row5" position = { x = 26 y = 408 } quadTextureSprite = "GFX_YEF_KB_row" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_row5" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_row6" position = { x = 26 y = 449 } quadTextureSprite = "GFX_YEF_KB_row" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_row6" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_previous" position = { x = 26 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_previous" clicksound = "YEF_KB_sfx_leaf" }
+		buttonType = { name = "YEF_KB_forward" position = { x = 166 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_forward" clicksound = "YEF_KB_sfx_leaf" }
+		instantTextBoxType = { name = "YEF_KB_info_name" position = { x = 390 y = 210 } font = "hoi_18mbs" text = "YEF_KB_info_name" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_lot" position = { x = 390 y = 210 } font = "hoi_18mbs" text = "YEF_KB_info_lot" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_stats" position = { x = 390 y = 257 } font = "hoi_18mbs" text = "YEF_KB_info_stats" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_wins" position = { x = 390 y = 297 } font = "hoi_18mbs" text = "YEF_KB_info_wins" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_entered" position = { x = 390 y = 337 } font = "hoi_18mbs" text = "YEF_KB_info_entered" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_desk_join" position = { x = 390 y = 370 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_join" pdx_tooltip = "YEF_KB_desk_join_tt" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_desk_remove1" position = { x = 390 y = 370 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_remove1" pdx_tooltip = "YEF_KB_desk_remove1_tt" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_desk_remove2" position = { x = 390 y = 370 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_remove2" pdx_tooltip = "YEF_KB_desk_remove2_tt" clicksound = "YEF_KB_sfx_select" }
+		instantTextBoxType = { name = "YEF_KB_info_training" position = { x = 390 y = 420 } font = "hoi_18mbs" text = "YEF_KB_info_training" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_ranch_op4" position = { x = 390 y = 451 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op4" pdx_tooltip = "YEF_KB_ranch_op4_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_ranch_op5" position = { x = 541 y = 451 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op5" pdx_tooltip = "YEF_KB_ranch_op5_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_ranch_op6" position = { x = 692 y = 451 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op6" pdx_tooltip = "YEF_KB_ranch_op6_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_info_price" position = { x = 390 y = 303 } font = "hoi_18mbs" text = "YEF_KB_info_price" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_contract" position = { x = 390 y = 303 } font = "hoi_18mbs" text = "YEF_KB_info_contract" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_hint" position = { x = 390 y = 351 } font = "hoi_18mbs" text = "YEF_KB_info_hint" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_info_about" position = { x = 390 y = 398 } font = "hoi_18mbs" text = "YEF_KB_info_about" maxWidth = 486 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_desk_pay" position = { x = 390 y = 443 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_pay" pdx_tooltip = "YEF_KB_desk_pay_tt" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_desk_buy" position = { x = 677 y = 443 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_buy" pdx_tooltip = "YEF_KB_desk_buy_tt" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_ranch_op0" position = { x = 677 y = 443 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op0" pdx_tooltip = "YEF_KB_ranch_op0_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_contract" position = { x = 315 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_contract" pdx_tooltip = "YEF_KB_contract_tt" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_back_bid" position = { x = 315 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_back_bid" clicksound = "YEF_KB_sfx_select" }
+		instantTextBoxType = { name = "YEF_KB_manage_title" position = { x = 30 y = 209 } font = "hoi_18mbs" text = "YEF_KB_manage_title" maxWidth = 839 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_manage_stock" position = { x = 35 y = 270 } font = "hoi_18mbs" text = "YEF_KB_manage_stock" maxWidth = 330 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_manage_care" position = { x = 390 y = 270 } font = "hoi_18mbs" text = "YEF_KB_manage_care" maxWidth = 450 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_ranch_op1" position = { x = 31 y = 316 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op1" pdx_tooltip = "YEF_KB_ranch_op1_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_ranch_op2" position = { x = 31 y = 316 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op2" pdx_tooltip = "YEF_KB_ranch_op2_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_ranch_op3" position = { x = 181 y = 316 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op3" pdx_tooltip = "YEF_KB_ranch_op3_tt" clicksound = "YEF_KB_sfx_till" }
+		buttonType = { name = "YEF_KB_ranch_op7" position = { x = 31 y = 378 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_ranch_op7" pdx_tooltip = "YEF_KB_ranch_op7_tt" clicksound = "YEF_KB_sfx_till" }
+		instantTextBoxType = { name = "YEF_KB_manage_ready" position = { x = 34 y = 328 } font = "hoi_18mbs" text = "YEF_KB_manage_ready" maxWidth = 143 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_desk_switch" position = { x = 390 y = 316 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_switch" pdx_tooltip = "YEF_KB_desk_switch_tt" clicksound = "YEF_KB_sfx_select" }
+		buttonType = { name = "YEF_KB_desk_pause" position = { x = 561 y = 316 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_desk_pause" pdx_tooltip = "YEF_KB_desk_pause_tt" clicksound = "YEF_KB_sfx_select" }
+		instantTextBoxType = { name = "YEF_KB_manage_log" position = { x = 390 y = 385 } font = "hoi_18mbs" text = "YEF_KB_manage_log" maxWidth = 473 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_manage_note" position = { x = 33 y = 452 } font = "hoi_18mbs" text = "YEF_KB_manage_note" maxWidth = 842 maxHeight = 25 alwaystransparent = yes }
+		instantTextBoxType = { name = "YEF_KB_lab_cap" position = { x = 453 y = 17 } font = "hoi_18mbs" text = "YEF_KB_lab_cap" maxWidth = 428 maxHeight = 25 alwaystransparent = yes }
+		buttonType = { name = "YEF_KB_lab_month" position = { x = 606 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_lab_month" pdx_tooltip = "YEF_KB_lab_month_tt" clicksound = "YEF_KB_sfx_leaf" }
+		buttonType = { name = "YEF_KB_back_money" position = { x = 606 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_back_money" clicksound = "YEF_KB_sfx_back" }
+		buttonType = { name = "YEF_KB_farm_exit" position = { x = 753 y = 507 } quadTextureSprite = "GFX_kb_key6" buttonFont = "hoi_18mbs" buttonText = "YEF_KB_farm_exit" clicksound = "YEF_KB_sfx_back" }
+	}
+
 }

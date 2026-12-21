@@ -1,6 +1,7 @@
 on_actions = {
 	on_daily_JAP = {
 		effect = {
+			if = { limit = { has_country_flag = kb_yard_trial date > 1938.04.30 } YEF_KB_lab_end = yes }
 			if = {
 				limit = { is_ai = no date > 1938.04.30 date < 1948.01.01 }
 				if = {
@@ -10,10 +11,20 @@ on_actions = {
 				}
 				if = {
 					limit = { has_country_flag = kb_subscribed }
+					if = { limit = { NOT = { has_country_flag = kb_owner } check_variable = { kb_headcount > 0 } } set_country_flag = kb_owner YEF_KB_owner_init = yes }
+					if = {
+						limit = { has_country_flag = YEFkb_book YEF_KB_owner_active = yes NOT = { has_country_flag = kb_catalog_v2 } OR = { check_variable = { kb_sheet = 4 } check_variable = { kb_sheet = 5 } } }
+						YEF_KB_open_ranch = yes
+					}
 					YEF_KB_tick = yes
 					YEF_KB_arc_calendar = yes
 				}
 			}
+		}
+	}
+	on_monthly_JAP = {
+		effect = {
+			if = { limit = { is_ai = no NOT = { has_country_flag = kb_yard_trial } YEF_KB_owner_active = yes date < 1948.01.01 } YEF_KB_owner_month = yes }
 		}
 	}
 }

@@ -22,7 +22,13 @@ ideas = {
 			picture = HABSBURG_cavalry
 			allowed = { original_tag = JAP }
 			removal_cost = -1
-			modifier = { stability_factor = 0.02 }
+			modifier = { cavalry_attack_factor = 0.05 supply_consumption_factor = -0.02 }
+		}
+		YEF_KB_remount = {
+			picture = HABSBURG_cavalry
+			allowed = { original_tag = JAP }
+			removal_cost = -1
+			modifier = { cavalry_defence_factor = 0.05 supply_consumption_factor = -0.03 }
 		}
 	}
 }

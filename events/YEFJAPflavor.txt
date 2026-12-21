@@ -18,7 +18,7 @@ country_event = {
 			YEF_KB_calendar = yes
 		}
 	}
-	option = { name = YEFJAPflavor.1.b }
+	option = { name = YEFJAPflavor.1.b set_country_flag = kb_declined }
 }
 
 country_event = {
@@ -52,4 +52,35 @@ country_event = {
 	desc = YEFJAPflavor.4.d
 	is_triggered_only = yes
 	option = { name = YEFJAPflavor.4.a }
+}
+
+country_event = {
+	id = YEFJAPflavor.5
+	title = YEFJAPflavor.5.t
+	desc = YEFJAPflavor.5.d
+	is_triggered_only = yes
+	option = {
+		name = YEFJAPflavor.5.a
+		custom_effect_tooltip = YEF_KB_owner_tt
+		hidden_effect = {
+			clr_country_flag = kb_owner_inviting
+			clr_country_flag = kb_owner_declined
+			set_country_flag = kb_owner
+			YEF_KB_owner_init = yes
+			if = {
+				limit = {
+					NOT = { has_country_flag = kb_arc_live }
+					NOT = { has_country_flag = kb_arc_open }
+					NOT = { has_country_flag = kb_running }
+				}
+				set_country_flag = YEFkb_book
+				YEF_KB_open_ranch = yes
+			}
+		}
+	}
+	option = {
+		name = YEFJAPflavor.5.b
+		clr_country_flag = kb_owner_inviting
+		set_country_flag = kb_owner_declined
+	}
 }
